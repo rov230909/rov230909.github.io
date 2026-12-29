@@ -1,1 +1,3084 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập GDKT &amp; PL — Thạch Mô Ra · Lớp 12D1</title>
+  <meta name="description" content="Bộ đề ôn tập Giáo dục Kinh tế &amp; Pháp luật 12 (Chủ đề 3 – 6): 80 câu trắc nghiệm, 32 ý Đúng/Sai, thi thử ngẫu nhiên, phím tắt và lưu tiến độ tự động." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231f5d40'/%3E%3Cpath%20d='M32%2015c-5-3.5-12-3.5-17-1.5v35c5-2%2012-2%2017%201.5%205-3.5%2012-3.5%2017-1.5v-35c-5-2-12-2-17%201.5z'%20fill='none'%20stroke='white'%20stroke-width='4'%20stroke-linejoin='round'/%3E%3Cpath%20d='M32%2015v35'%20stroke='white'%20stroke-width='4'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            paper: { 50: '#faf8f2', 100: '#f3efe4', 200: '#e7e1d1', 300: '#d3cab3', 400: '#b0a58a' },
+            ink: { 50: '#f6f5f2', 100: '#e9e7e0', 200: '#d4d1c7', 300: '#b3afa1', 400: '#8f8b7d', 500: '#6e6a5e', 600: '#524f45', 700: '#3b3931', 800: '#26251f', 900: '#191813', 950: '#111009' },
+            pine: { 50: '#eff7f1', 100: '#dcefe1', 200: '#bbdfc7', 300: '#8fc9a5', 400: '#5cad7f', 500: '#3a9163', 600: '#27754e', 700: '#1f5d40', 800: '#1a4a34', 900: '#163c2b' },
+            brass: { 50: '#fbf6ea', 100: '#f5ebd3', 200: '#ead6a5', 300: '#ddbd72', 400: '#cd9f45', 500: '#bd8527', 600: '#a06b1c', 700: '#7f531a', 800: '#68441c' },
+            clay: { 50: '#fbf1ec', 100: '#f6e0d6', 200: '#eec3b1', 300: '#e29c81', 400: '#d27454', 500: '#bd5734', 600: '#a24427', 700: '#863720', 800: '#6f2f1e' },
+          },
+          boxShadow: { card: '0 1px 2px rgba(17,16,9,.05), 0 10px 28px -16px rgba(17,16,9,.25)' },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    html { color-scheme: light; }
+    html.dark { color-scheme: dark; }
+    body {
+      background-image: radial-gradient(circle at 1px 1px, rgba(31, 93, 64, 0.07) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+    html.dark body {
+      background-image: radial-gradient(circle at 1px 1px, rgba(140, 201, 165, 0.05) 1px, transparent 0);
+    }
+    .fade-slide { animation: fadeSlide .28s ease-out; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .pop-in { animation: popIn .25s ease-out; }
+    @keyframes popIn { from { transform: scale(.96); opacity: .4; } to { transform: scale(1); opacity: 1; } }
+    .shake-x { animation: shakeX .3s ease-in-out; }
+    @keyframes shakeX { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+    .flash-card { animation: flashCard 1.3s ease-out; }
+    @keyframes flashCard { 0% { box-shadow: 0 0 0 3px rgba(58, 145, 99, .55); } 100% { box-shadow: 0 0 0 3px rgba(58, 145, 99, 0); } }
+    .confetti-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+    dialog { padding: 0; border: none; background: transparent; }
+    dialog::backdrop { background: rgba(17, 16, 9, .5); backdrop-filter: blur(3px); }
+    dialog[open] > div { animation: fadeSlide .22s ease-out; }
+    .kbd {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 1.7rem;
+      padding: .12rem .45rem; border-radius: .4rem; font-family: 'JetBrains Mono', monospace;
+      font-size: .72rem; font-weight: 600; line-height: 1.3;
+      border: 1px solid #d3cab3; border-bottom-width: 2.5px; background: #faf8f2; color: #3b3931;
+    }
+    html.dark .kbd { border-color: #3b3931; background: #191813; color: #e9e7e0; }
+    input[type="range"] { accent-color: #27754e; cursor: pointer; }
+    .flagdot { position: absolute; top: -4px; right: -4px; width: 8px; height: 8px; border-radius: 999px; background: #cd9f45; box-shadow: 0 0 0 2px #faf8f2; }
+    html.dark .flagdot { box-shadow: 0 0 0 2px #191813; }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(110, 106, 94, .35); border-radius: 999px; border: 2px solid transparent; background-clip: content-box; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(110, 106, 94, .55); border: 2px solid transparent; background-clip: content-box; }
+    :focus-visible { outline: 2px solid #3a9163; outline-offset: 2px; border-radius: 4px; }
+    ::selection { background: rgba(58, 145, 99, .25); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+  <style type="text/tailwindcss">
+    .card { @apply bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl shadow-card; }
+    .btn { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none; }
+    .btn-primary { @apply inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-pine-700 hover:bg-pine-800 text-white shadow-sm; }
+    .btn-outline { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-white dark:bg-ink-800 border border-ink-300 dark:border-ink-600 text-ink-700 dark:text-ink-200 hover:border-pine-500 hover:text-pine-700 dark:hover:text-pine-300; }
+    .btn-ghost { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none text-ink-600 dark:text-ink-300 hover:bg-ink-100 dark:hover:bg-ink-800; }
+    .btn-danger { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-clay-600 hover:bg-clay-700 text-white shadow-sm; }
+    .btn-brass { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300 border border-brass-300 dark:border-brass-700 hover:bg-brass-200 dark:hover:bg-brass-800/60; }
+    .chip { @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold; }
+    .eyebrow { @apply flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em] text-pine-700 dark:text-pine-300; }
+    .iconbtn { @apply w-9 h-9 rounded-xl bg-white dark:bg-ink-800 border border-ink-200 dark:border-ink-700 flex items-center justify-center text-ink-600 dark:text-ink-200 hover:bg-ink-100 dark:hover:bg-ink-700 transition cursor-pointer; }
+    .navcell { @apply h-9 rounded-lg border text-xs font-mono font-bold transition hover:scale-105 cursor-pointer relative; }
+    .seg { @apply px-2.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition select-none; }
+    .tfbtn { @apply px-4 py-2 min-h-[38px] rounded-lg border text-xs font-bold cursor-pointer transition select-none; }
+    .optbtn { @apply w-full text-left p-3 sm:p-3.5 rounded-xl border transition cursor-pointer flex items-start gap-3; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-paper-50 dark:bg-ink-950 text-ink-800 dark:text-ink-100 antialiased transition-colors duration-200">
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
 
+  <!-- ===== Header ===== -->
+  <header class="sticky top-0 z-40 border-b border-ink-200/80 dark:border-ink-800 bg-paper-50/90 dark:bg-ink-950/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pine-700 to-pine-500 text-white flex items-center justify-center shadow-sm shrink-0" title="Thạch Mô Ra">
+            <span data-icon="scale" data-icon-cls="w-5 h-5"></span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <h1 class="font-serif font-bold text-base sm:text-lg leading-tight text-ink-900 dark:text-white">Ôn tập GDKT &amp; PL</h1>
+              <span class="chip bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300"><span data-icon="badge" data-icon-cls="w-3 h-3"></span>Thạch Mô Ra</span>
+              <span class="chip bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300"><span data-icon="grad" data-icon-cls="w-3 h-3"></span>Lớp 12D1</span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-ink-500 dark:text-ink-400 truncate">Chủ đề 3 – 6 · 80 trắc nghiệm + 32 ý Đúng/Sai · Phím tắt A–D, Đ/S</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 ml-auto">
+          <div id="streakPill" title="Chuỗi câu trả lời đúng liên tiếp" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-brass-50 dark:bg-brass-800/30 border border-brass-200 dark:border-brass-700 text-brass-700 dark:text-brass-300 text-xs font-bold">
+            <span data-icon="flame" data-icon-cls="w-4 h-4"></span><span id="streakValue" class="font-mono">0</span>
+          </div>
+
+          <div id="timerWrap" class="hidden">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 text-xs font-mono font-semibold">
+              <span id="timerIcon"></span><span id="timerValue">00:00</span>
+            </div>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700" role="group" aria-label="Chế độ làm bài">
+            <button id="modeInstantBtn" type="button" data-action="set-mode" data-mode="instant" class="seg">Xem đáp án ngay</button>
+            <button id="modeExamBtn" type="button" data-action="set-mode" data-mode="exam" class="seg">Chế độ thi</button>
+          </div>
+
+          <div class="relative">
+            <button id="soundToggleBtn" type="button" data-action="toggle-volume-ui" aria-label="Âm lượng" title="Âm lượng" class="iconbtn">
+              <span id="soundOnIcon" data-icon="volume" data-icon-cls="w-4 h-4"></span>
+              <span id="soundOffIcon" class="hidden text-ink-400" data-icon="volumeOff" data-icon-cls="w-4 h-4"></span>
+            </button>
+            <div id="volumePop" class="hidden absolute right-0 top-full mt-2 w-48 card p-3 z-50">
+              <div class="flex items-center justify-between text-xs font-semibold mb-2">
+                <span>Âm lượng</span>
+                <span id="volLabel" class="font-mono text-ink-500 dark:text-ink-400">70%</span>
+              </div>
+              <input id="volumeRange" type="range" min="0" max="100" step="5" value="70" aria-label="Mức âm lượng" />
+              <div class="flex items-center justify-between mt-2.5">
+                <button type="button" data-action="test-sound" class="btn-ghost !px-2.5 !py-1"><span data-icon="play" data-icon-cls="w-3.5 h-3.5"></span>Nghe thử</button>
+                <button type="button" data-action="toggle-sound" class="btn-ghost !px-2.5 !py-1" id="muteBtn"><span data-icon="volumeOff" data-icon-cls="w-3.5 h-3.5"></span>Tắt tiếng</button>
+              </div>
+            </div>
+          </div>
+
+          <button id="focusToggleBtn" type="button" data-action="toggle-focus" aria-label="Chế độ tập trung" title="Chế độ tập trung" class="iconbtn"><span data-icon="focus" data-icon-cls="w-4 h-4"></span></button>
+          <button id="themeToggleBtn" type="button" data-action="toggle-theme" aria-label="Sáng / tối" title="Giao diện sáng / tối" class="iconbtn">
+            <span data-icon="sun" data-icon-cls="w-4 h-4 hidden dark:block text-brass-400"></span>
+            <span data-icon="moon" data-icon-cls="w-4 h-4 block dark:hidden"></span>
+          </button>
+          <button type="button" data-action="toggle-help" aria-label="Phím tắt" title="Phím tắt và hướng dẫn" class="iconbtn"><span data-icon="help" data-icon-cls="w-4 h-4"></span></button>
+        </div>
+      </div>
+
+      <nav id="mainTabs" class="flex items-center gap-1.5 overflow-x-auto pb-2 -mx-1 px-1" aria-label="Điều hướng chính"></nav>
+    </div>
+    <div class="h-0.5 w-full bg-ink-200/60 dark:bg-ink-800 overflow-hidden">
+      <div id="globalProgressBar" class="h-full bg-gradient-to-r from-pine-700 via-pine-500 to-brass-400 transition-all duration-500" style="width: 0%"></div>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main class="max-w-6xl w-full mx-auto px-3 sm:px-5 py-5 flex-1">
+    <div id="toastBanner" role="status" aria-live="polite" class="hidden mb-4 px-4 py-3 rounded-xl border text-sm font-medium flex items-start gap-2.5 fade-slide">
+      <span id="toastIcon" class="shrink-0 mt-0.5"></span>
+      <span id="toastText" class="flex-1 leading-relaxed"></span>
+      <button type="button" data-action="hide-toast" aria-label="Đóng thông báo" class="shrink-0 opacity-60 hover:opacity-100 cursor-pointer"><span data-icon="x" data-icon-cls="w-4 h-4"></span></button>
+    </div>
+    <div id="appView" class="fade-slide"></div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="border-t border-ink-200 dark:border-ink-800 bg-white dark:bg-ink-900/60 mt-10">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-500 dark:text-ink-400">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-6 h-6 rounded-lg bg-gradient-to-br from-pine-700 to-pine-500 text-white flex items-center justify-center shrink-0"><span data-icon="scale" data-icon-cls="w-3.5 h-3.5"></span></span>
+        <span><strong class="text-ink-700 dark:text-ink-200">Thạch Mô Ra</strong> · Bộ đề GDKT &amp; PL 12 (Chủ đề 3 – 6) của lớp 12D1</span>
+      </div>
+      <div class="flex items-center gap-1.5"><span data-icon="clock" data-icon-cls="w-3.5 h-3.5"></span>Tiến độ được lưu tự động trên trình duyệt này</div>
+    </div>
+  </footer>
+
+  <!-- ===== Dialogs ===== -->
+  <dialog id="confirmModal" class="w-[calc(100%-2rem)] max-w-md">
+    <div class="card !shadow-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-xl bg-clay-50 dark:bg-clay-800/30 text-clay-600 dark:text-clay-300 flex items-center justify-center shrink-0"><span data-icon="alert" data-icon-cls="w-5 h-5"></span></div>
+        <div class="min-w-0">
+          <h3 id="confirmTitle" class="font-serif font-bold text-base text-ink-900 dark:text-white"></h3>
+          <p id="confirmMessage" class="text-sm text-ink-600 dark:text-ink-300 mt-1 leading-relaxed"></p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 mt-5">
+        <button type="button" data-action="confirm-cancel" class="btn-outline">Hủy bỏ</button>
+        <button type="button" data-action="confirm-ok" id="confirmOkBtn" class="btn-danger">Đồng ý</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="helpModal" class="w-[calc(100%-2rem)] max-w-lg">
+    <div class="card !shadow-xl p-5 sm:p-6">
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <h3 class="font-serif font-bold text-lg text-ink-900 dark:text-white flex items-center gap-2"><span data-icon="keyboard" data-icon-cls="w-5 h-5 text-pine-600 dark:text-pine-400"></span>Phím tắt</h3>
+        <button type="button" data-action="toggle-help" aria-label="Đóng" class="iconbtn !w-8 !h-8"><span data-icon="x" data-icon-cls="w-4 h-4"></span></button>
+      </div>
+      <div class="space-y-2 text-sm">
+        <div class="flex items-center justify-between gap-3"><span>Chọn đáp án A – D của câu đang tập trung</span><span class="flex gap-1"><kbd class="kbd">A</kbd><kbd class="kbd">B</kbd><kbd class="kbd">C</kbd><kbd class="kbd">D</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chọn đáp án Đúng / Sai</span><span class="flex gap-1"><kbd class="kbd">Đ</kbd><kbd class="kbd">T</kbd><kbd class="kbd">S</kbd><kbd class="kbd">F</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Đánh dấu / bỏ đánh dấu câu xem lại</span><span class="flex gap-1"><kbd class="kbd">M</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chuyển đến câu trước / sau</span><span class="flex gap-1"><kbd class="kbd">←</kbd><kbd class="kbd">→</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chuyển chủ đề</span><span class="flex gap-1"><kbd class="kbd">Shift</kbd><kbd class="kbd">←</kbd><kbd class="kbd">→</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Mở bảng phím tắt này</span><span class="flex gap-1"><kbd class="kbd">H</kbd></span></div>
+      </div>
+      <div class="mt-4 p-3 rounded-xl bg-pine-50 dark:bg-pine-900/30 border border-pine-200 dark:border-pine-800 text-xs leading-relaxed text-pine-800 dark:text-pine-200 flex gap-2">
+        <span data-icon="bulb" data-icon-cls="w-4 h-4 shrink-0 mt-0.5"></span>
+        <span>Câu đang tập trung là câu có viền xanh gần đầu trang hoặc câu bạn vừa bấm vào. Ở chế độ thi, đáp án sẽ ẩn đến khi bạn bấm «Nộp bài».</span>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div style="max-width:40rem;margin:3rem auto;padding:1.5rem;border:1px solid #d3cab3;border-radius:1rem;font-family:sans-serif;text-align:center">
+      Ứng dụng cần JavaScript để chạy. Vui lòng bật JavaScript rồi tải lại trang.
+    </div>
+  </noscript>
+
+  <script>
+    'use strict';
+    const byId = (id) => document.getElementById(id);
+
+    // =========================================================================
+    // 1. BỘ ICON SVG (LUCKONE-STYLE, KHÔNG DÙNG EMOJI)
+    // =========================================================================
+    const SVG_PATHS = {
+      flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+      timer: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>',
+      hourglass: '<path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/>',
+      volume: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>',
+      volumeOff: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
+      focus: '<circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/>',
+      sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+      moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+      help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+      check: '<path d="M20 6 9 17l-5-5"/>',
+      x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+      bookmark: '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
+      search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+      filter: '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>',
+      shuffle: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>',
+      reset: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+      trophy: '<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',
+      target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+      book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+      bookOpen: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+      scale: '<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+      leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+      landmark: '<line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/>',
+      house: '<path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M10 21v-6h4v6"/>',
+      wallet: '<path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>',
+      shield: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+      clipboard: '<rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>',
+      handshake: '<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>',
+      users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+      grad: '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
+      download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
+      upload: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/>',
+      play: '<polygon points="6 3 20 12 6 21 6 3"/>',
+      send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+      chevL: '<path d="m15 18-6-6 6-6"/>',
+      chevR: '<path d="m9 18 6-6-6-6"/>',
+      list: '<path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/>',
+      award: '<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>',
+      star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+      info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+      alert: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+      clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+      bulb: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+      fileText: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+      badge: '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/>',
+      gauge: '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+      keyboard: '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.01"/><path d="M10 8h.01"/><path d="M14 8h.01"/><path d="M18 8h.01"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/><path d="M7 16h10"/>',
+    };
+    function ic(name, cls) {
+      const p = SVG_PATHS[name] || SVG_PATHS.info;
+      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="' + (cls || 'w-4 h-4') + '" aria-hidden="true">' + p + '</svg>';
+    }
+
+    // =========================================================================
+    // 2. DỮ LIỆU BỘ ĐỀ (GDKT & PL 12 — CHỦ ĐỀ 3 → 6)
+    // =========================================================================
+    const TOPICS_DATA = [
+      {
+        "id": "cd3",
+        "shortTitle": "Chủ đề 3",
+        "subtitle": "Bảo hiểm & An sinh xã hội (Bài 3, 4)",
+        "color": "from-pine-700 to-pine-500",
+        "mcq": [
+          {
+            "id": 1,
+            "q": "Loại hình bảo hiểm nào do Nhà nước tổ chức thực hiện mà người lao động và người sử dụng lao động phải tham gia theo quy định của pháp luật nhằm bảo đảm thay thế hoặc bù đắp một phần thu nhập của người lao động khi họ bị giảm hoặc mất thu nhập?",
+            "opts": [
+              "Bảo hiểm thương mại.",
+              "Bảo hiểm xã hội bắt buộc.",
+              "Bảo hiểm nhân thọ tự nguyện.",
+              "Bảo hiểm trách nhiệm dân sự."
+            ],
+            "ans": 1,
+            "exp": "Bảo hiểm xã hội bắt buộc do Nhà nước tổ chức, người lao động và người sử dụng lao động bắt buộc phải tham gia theo quy định pháp luật."
+          },
+          {
+            "id": 2,
+            "q": "Hệ thống các chính sách can thiệp của Nhà nước và các lực lượng xã hội thực hiện nhằm giảm mức độ nghèo đói, nâng cao năng lực tự bảo vệ của người dân và xã hội trước những rủi ro hay nguy cơ giảm hoặc mất thu nhập được gọi là",
+            "opts": [
+              "tăng trưởng kinh tế.",
+              "an sinh xã hội.",
+              "kế hoạch kinh doanh.",
+              "quản lí tài chính công."
+            ],
+            "ans": 1,
+            "exp": "Đây là định nghĩa chính xác của an sinh xã hội."
+          },
+          {
+            "id": 3,
+            "q": "Chính sách nào dưới đây thuộc hệ thống các chính sách an sinh xã hội cơ bản ở nước ta hiện nay?",
+            "opts": [
+              "Chính sách bảo hộ độc quyền doanh nghiệp.",
+              "Chính sách kiểm soát tỉ giá hối đoái ngoại tệ.",
+              "Chính sách hỗ trợ việc làm, thu nhập và giảm nghèo.",
+              "Chính sách mở rộng đầu tư chứng khoán."
+            ],
+            "ans": 2,
+            "exp": "Hệ thống ASXH ở Việt Nam gồm: việc làm - thu nhập - giảm nghèo, bảo hiểm xã hội, trợ giúp xã hội và dịch vụ xã hội cơ bản."
+          },
+          {
+            "id": 4,
+            "q": "Việc nhà nước đầu tư kinh phí để phát triển hệ thống nhà ở xã hội cho người thu nhập thấp là góp phần thực hiện chính sách an sinh xã hội nào dưới đây?",
+            "opts": [
+              "Chính sách bảo hiểm xã hội.",
+              "Chính sách trợ giúp xã hội.",
+              "Chính sách dịch vụ xã hội cơ bản.",
+              "Chính sách giải quyết việc làm."
+            ],
+            "ans": 2,
+            "exp": "Nhà ở tối thiểu, y tế, giáo dục, nước sạch... thuộc nhóm chính sách bảo đảm dịch vụ xã hội cơ bản."
+          },
+          {
+            "id": 5,
+            "q": "Ở nước ta hiện nay, chính sách nào dưới đây không thuộc hệ thống chính sách an sinh xã hội cơ bản?",
+            "opts": [
+              "Chính sách hỗ trợ giảm nghèo.",
+              "Chính sách thu hút vốn đầu tư nước ngoài.",
+              "Chính sách trợ giúp xã hội.",
+              "Chính sách bảo đảm các dịch vụ xã hội."
+            ],
+            "ans": 1,
+            "exp": "Thu hút vốn đầu tư nước ngoài là chính sách kinh tế đối ngoại, không phải chính sách an sinh xã hội."
+          },
+          {
+            "id": 6,
+            "q": "Về mặt kinh tế, một trong những vai trò của bảo hiểm góp phần giúp các cá nhân và tổ chức tham gia bảo hiểm",
+            "opts": [
+              "ngày càng lệ thuộc vào nhau.",
+              "ổn định được nguồn tài chính.",
+              "chiếm đoạt tài sản của nhau.",
+              "thu được nhiều lợi nhuận."
+            ],
+            "ans": 1,
+            "exp": "Bảo hiểm giúp bù đắp tổn thất tài chính khi gặp rủi ro, từ đó ổn định nguồn tài chính cho người tham gia."
+          },
+          {
+            "id": 7,
+            "q": "Việc nhà nước có chính sách hỗ trợ gạo từ nguồn ngân sách nhà nước cho nhân dân các vùng khó khăn dịp Tết nguyên đán là thực hiện chính sách an sinh xã hội nào dưới đây?",
+            "opts": [
+              "Chính sách hỗ trợ thu nhập.",
+              "Chính sách trợ giúp xã hội.",
+              "Chính sách trợ giúp việc làm.",
+              "Chính sách hỗ trợ bảo hiểm."
+            ],
+            "ans": 1,
+            "exp": "Hỗ trợ đột xuất lương thực, tiền mặt cho người dân vùng khó khăn thuộc chính sách trợ giúp xã hội."
+          },
+          {
+            "id": 8,
+            "q": "Hệ thống các chính sách can thiệp của Nhà nước và các lực lượng xã hội thực hiện nhằm giảm mức độ nghèo đói, nâng cao năng lực tự bảo vệ của người dân và xã hội trước những rủi ro hay nguy cơ giảm hoặc mất thu nhập, bảo đảm ổn định, phát triển và công bằng xã hội là nội dung của khái niệm nào dưới đây?",
+            "opts": [
+              "Chất lượng cuộc sống.",
+              "Bảo hiểm xã hội.",
+              "An sinh xã hội.",
+              "Thượng tầng xã hội."
+            ],
+            "ans": 2,
+            "exp": "Khái niệm an sinh xã hội hướng tới bảo đảm ổn định, phát triển và công bằng xã hội."
+          },
+          {
+            "id": 9,
+            "q": "Loại hình bảo hiểm do Nhà nước tổ chức nhằm bảo đảm thay thế hoặc bù đắp một phần thu nhập của người lao động khi họ bị giảm hoặc mất thu nhập do ốm, đau, thai sản, tai nạn lao động, bệnh nghề nghiệp, hết tuổi lao động dựa trên cơ sở mức đóng vào quỹ bảo hiểm xã hội của người lao động trước đó là loại hình bảo hiểm nào dưới đây?",
+            "opts": [
+              "Bảo hiểm dân sự.",
+              "Bảo hiểm con người.",
+              "Bảo hiểm xã hội.",
+              "Bảo hiểm thương mại."
+            ],
+            "ans": 2,
+            "exp": "Đây là các chế độ cốt lõi của Bảo hiểm xã hội."
+          },
+          {
+            "id": 10,
+            "q": "Bảo hiểm y tế là hình thức bảo hiểm thuộc lĩnh vực chăm sóc sức khỏe cộng đồng gồm những loại hình nào dưới đây?",
+            "opts": [
+              "Bắt buộc và vận động.",
+              "Tự nguyện và cưỡng chế.",
+              "Vận động và tự nguyện.",
+              "Tự nguyện và bắt buộc."
+            ],
+            "ans": 3,
+            "exp": "Bảo hiểm y tế có 2 hình thức: bắt buộc và tự nguyện."
+          },
+          {
+            "id": 11,
+            "q": "Đối với sự phát triển kinh tế xã hội, chính sách an sinh xã hội có vai trò nào dưới đây?",
+            "opts": [
+              "Khắc phục rủi ro gặp phải.",
+              "Nâng cao chất lượng đời sống.",
+              "Giải quyết các vấn đề xã hội.",
+              "Nâng cao vị thế của cá nhân."
+            ],
+            "ans": 2,
+            "exp": "Đối với sự phát triển kinh tế - xã hội, ASXH đóng vai trò giải quyết các vấn đề xã hội và bảo đảm công bằng."
+          },
+          {
+            "id": 12,
+            "q": "Một trong những đặc điểm của loại hình bảo hiểm thương mại là dựa trên nguyên tắc nào dưới đây giữa người tham gia bảo hiểm và tổ chức tiến hành bảo hiểm?",
+            "opts": [
+              "Quyền uy.",
+              "Bắt buộc.",
+              "Cưỡng chế.",
+              "Tự nguyện."
+            ],
+            "ans": 3,
+            "exp": "Bảo hiểm thương mại hoạt động dựa trên nguyên tắc thỏa thuận, tự nguyện."
+          },
+          {
+            "id": 13,
+            "q": "Loại hình dịch vụ trong đó có sự cam kết bồi thường giữa bên cung cấp bảo hiểm với bên tham gia bảo hiểm về những rủi ro, thiệt hại khi xảy ra sự kiện bảo hiểm nhằm mục đích ổn định kinh tế cho người tham gia và hướng tới đảm bảo an sinh xã hội là nội dung của khái niệm nào dưới đây?",
+            "opts": [
+              "Tăng trưởng kinh tế.",
+              "Thất nghiệp.",
+              "Phát triển kinh tế.",
+              "Bảo hiểm."
+            ],
+            "ans": 3,
+            "exp": "Đây là định nghĩa của bảo hiểm."
+          },
+          {
+            "id": 14,
+            "q": "Phát biểu nào dưới đây là sai về khái niệm bảo hiểm?",
+            "opts": [
+              "Bảo hiểm thương mại là loại hình bảo hiểm mang tính kinh doanh.",
+              "Bảo hiểm được thành lập dựa trên đóng góp tự nguyện của xã hội.",
+              "Bảo hiểm hoạt động theo nguyên tắc “số đông bù số ít”.",
+              "Bảo hiểm xã hội, bảo hiểm y tế không mang tính kinh doanh."
+            ],
+            "ans": 1,
+            "exp": "Phát biểu sai vì bảo hiểm có cả loại hình bắt buộc (BHXH, BHYT bắt buộc), không phải chỉ dựa trên đóng góp tự nguyện."
+          },
+          {
+            "id": 15,
+            "q": "Ở nước ta hiện nay, chính sách nào dưới đây là nội dung cơ bản của hệ thống an sinh xã hội?",
+            "opts": [
+              "Chính sách gia tăng dân số.",
+              "Chính sách khoa học và công nghệ.",
+              "Chính sách giáo dục và đào tạo.",
+              "Chính sách hỗ trợ việc làm."
+            ],
+            "ans": 3,
+            "exp": "Chính sách hỗ trợ việc làm (thu nhập, giảm nghèo) là một trong các trụ cột của ASXH."
+          },
+          {
+            "id": 16,
+            "q": "Việc nhà nước có chính sách hỗ trợ thường xuyên đối với các đối tượng như trẻ mồ côi, người khuyết tật để giúp họ ổn định cuộc sống thể hiện nội dung của chính sách an sinh xã hội nào dưới đây?",
+            "opts": [
+              "Chính sách giảm nghèo.",
+              "Chính sách hỗ trợ xã hội.",
+              "Chính sách hỗ trợ giáo dục.",
+              "Chính sách việc làm, thu nhập."
+            ],
+            "ans": 1,
+            "exp": "Hỗ trợ thường xuyên cho đối tượng yếu thế (trẻ mồ côi, người khuyết tật) là chính sách trợ giúp/hỗ trợ xã hội."
+          },
+          {
+            "id": 17,
+            "q": "Một trong những vai trò của an sinh xã hội là góp phần giúp các đối tượng được hưởng chính sách an sinh xã hội có thể chủ động, ngăn ngừa và giảm bớt",
+            "opts": [
+              "lợi nhuận.",
+              "rủi ro.",
+              "quyền lợi.",
+              "phạm tội."
+            ],
+            "ans": 1,
+            "exp": "ASXH giúp người dân chủ động ngăn ngừa và giảm bớt rủi ro trong cuộc sống."
+          },
+          {
+            "id": 18,
+            "q": "Khi tham gia bảo hiểm y tế, người dân sẽ nhận được lợi ích thiết thực nào sau đây khi không may bị ốm đau, bệnh tật?",
+            "opts": [
+              "Được quỹ bảo hiểm y tế chi trả một phần hoặc toàn bộ chi phí khám, chữa bệnh theo quy định.",
+              "Được nhận lương hưu hằng tháng ngay sau khi xuất viện điều trị bệnh.",
+              "Được miễn toàn bộ tiền đóng học phí và chi phí sinh hoạt cho cả gia đình.",
+              "Được cơ quan bảo hiểm hoàn trả lại toàn bộ số tiền phí đã đóng nếu không đi khám bệnh."
+            ],
+            "ans": 0,
+            "exp": "Lợi ích trực tiếp của BHYT là được quỹ BHYT chi trả một phần hoặc toàn bộ chi phí khám chữa bệnh."
+          },
+          {
+            "id": 19,
+            "q": "Việc Nhà nước thực hiện chính sách trợ giúp xã hội thường xuyên cho người cao tuổi cô đơn, người khuyết tật nặng và trẻ em có hoàn cảnh đặc biệt khó khăn thể hiện vai trò nào của an sinh xã hội?",
+            "opts": [
+              "Tạo nguồn thu ngân sách chủ yếu để đầu tư xây dựng các khu công nghiệp lớn.",
+              "Thúc đẩy cạnh tranh giữa các doanh nghiệp xuất khẩu hàng hóa ra nước ngoài.",
+              "Loại bỏ hoàn toàn mọi rủi ro thiên tai, dịch bệnh trong đời sống xã hội.",
+              "Bảo đảm mức sống tối thiểu, ổn định đời sống và thực hiện công bằng xã hội."
+            ],
+            "ans": 3,
+            "exp": "Trợ giúp xã hội giúp bảo đảm mức sống tối thiểu và thực hiện công bằng xã hội."
+          },
+          {
+            "id": 20,
+            "q": "Chính sách bảo hiểm xã hội trong hệ thống an sinh xã hội góp phần giúp người lao động giảm thiểu rủi ro tài chính chủ yếu thông qua cơ chế nào sau đây?",
+            "opts": [
+              "Cấp phát tiền mặt miễn phí hằng tháng cho tất cả công dân trong độ tuổi lao động.",
+              "Chia sẻ rủi ro giữa số đông người tham gia để bù đắp thu nhập khi gặp biến cố.",
+              "Cho người lao động vay vốn kinh doanh không lãi suất và không cần hoàn trả.",
+              "Bắt buộc doanh nghiệp phải tăng gấp đôi tiền lương mỗi năm cho toàn bộ nhân viên."
+            ],
+            "ans": 1,
+            "exp": "BHXH vận hành theo cơ chế đóng - hưởng và chia sẻ rủi ro theo nguyên tắc số đông bù số ít."
+          }
+        ],
+        "tf": [
+          {
+            "id": 1,
+            "title": "Câu 1: Ông H đóng BHXH tự nguyện",
+            "passage": "Ông H, ở Thành phố K, sau khi dừng tham gia BHXH bắt buộc đã bỏ số tiền hơn 44 triệu đồng đóng BHXH tự nguyện những năm còn thiếu để được hưởng lương hưu tâm sự, chia sẻ: “Lúc trước làm việc, tôi cũng có tham gia BHXH, do điều kiện tôi xin nghỉ và đã hưởng một lần. Số tiền nhận khi đó cũng giúp tôi làm được một số việc nhưng cũng chẳng được bao lâu. Đến khi sau này đi làm lại và tham gia BHXH, lúc gần nghỉ việc do hết tuổi lao động, quá trình tham gia BHXH của mình chỉ được 18 năm 02 tháng chưa đủ điều kiện để hưởng chế độ hưu trí. Tôi đã suy nghĩ, rút kinh nghiệm lần trước nên đã quyết định đóng BHXH tự nguyện số năm còn thiếu để hưởng lương hưu”. Tiền lương hưu hàng tháng cũng đủ trang trải cho cuộc sống hàng ngày, mình còn được cấp thẻ BHYT quyền lợi cao hơn so với lúc đi làm để đi khám bệnh, mà lớn tuổi rồi sức khỏe xuống có khi ở bệnh viện nhiều hơn ở nhà. Nên tính ra việc nhận lương hưu nó bảo đảm hơn cho bản thân mình khi về già”.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Ông H quyết định đóng một lần số năm còn thiếu để hưởng chế độ hưu trí là phù hợp.",
+                "ans": true,
+                "exp": "Đúng vì ông H đã hết tuổi lao động lại đã có trên 18 năm nên số năm còn lại đóng 1 lần là khá ít trong khi nếu đóng đủ ông sẽ được hưởng chế độ hưu trí ngay."
+              },
+              {
+                "key": "b",
+                "text": "Việc rút bảo hiểm xã hội một lần là việc cần cân nhắc kỹ lưỡng với mọi công dân vì quyền lợi lâu dài.",
+                "ans": true,
+                "exp": "Đúng vì rút một lần sẽ chỉ giải quyết cái lợi trước mắt."
+              },
+              {
+                "key": "c",
+                "text": "Ngoài chế độ hưu trí, ông H còn được hưởng trợ cấp ốm đau và chế độ bảo hiểm y tế.",
+                "ans": false,
+                "exp": "Sai, ông H chỉ được hưởng chế độ bảo hiểm y tế."
+              },
+              {
+                "key": "d",
+                "text": "Việc linh hoạt đóng chế độ bảo hiểm xã hội tự nguyện thể hiện chính sách ưu việt của nhà nước.",
+                "ans": true,
+                "exp": "Đúng vì như vậy sẽ phù hợp với nhiều đối tượng người lao động."
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "title": "Câu 2: Chương trình giảm nghèo bền vững tỉnh T",
+            "passage": "Thực hiện Chương trình mục tiêu quốc gia giảm nghèo bền vững giai đoạn 2021 – 2025, tỉnh T đã triển khai đồng bộ nhiều chính sách an sinh xã hội như: cấp thẻ bảo hiểm y tế miễn phí cho 100% người thuộc hộ nghèo, hộ cận nghèo và đồng bào dân tộc thiểu số vùng đặc biệt khó khăn; hỗ trợ vay vốn tín dụng ưu đãi để phát triển sinh kế; tổ chức đào tạo nghề miễn phí và kết nối việc làm cho lao động nông thôn. Nhờ đó, tỉ lệ hộ nghèo toàn tỉnh giảm bình quân 2,5%/năm, đời sống vật chất và tinh thần của người dân ngày càng được cải thiện rõ rệt.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Chính sách cấp thẻ bảo hiểm y tế miễn phí và hỗ trợ vay vốn tạo việc làm cho hộ nghèo là nội dung thuộc hệ thống an sinh xã hội của nước ta.",
+                "ans": true,
+                "exp": "BHYT và hỗ trợ việc làm, giảm nghèo là các chính sách an sinh xã hội cơ bản của Nhà nước."
+              },
+              {
+                "key": "b",
+                "text": "Thực hiện tốt chính sách an sinh xã hội góp phần thu hẹp khoảng cách giàu nghèo và bảo đảm ổn định chính trị – xã hội.",
+                "ans": true,
+                "exp": "ASXH giúp giảm nghèo bền vững, thu hẹp bất bình đẳng và giữ vững ổn định xã hội."
+              },
+              {
+                "key": "c",
+                "text": "Chính sách an sinh xã hội chỉ hướng tới mục tiêu trợ cấp tiền mặt trực tiếp mà không hỗ trợ người dân nâng cao năng lực tự tạo việc làm.",
+                "ans": false,
+                "exp": "ASXH không chỉ trợ cấp trực tiếp mà còn hỗ trợ đào tạo nghề, vay vốn tạo sinh kế bền vững."
+              },
+              {
+                "key": "d",
+                "text": "Học sinh THPT có thể góp phần thực hiện an sinh xã hội bằng việc tích cực tham gia các hoạt động thiện nguyện, quyên góp ủng hộ đồng bào vùng thiên tai và tuyên truyền người thân tham gia bảo hiểm y tế.",
+                "ans": true,
+                "exp": "Tham gia thiện nguyện và tuyên truyền chính sách bảo hiểm là hành động thiết thực của học sinh."
+              }
+            ]
+          }
+        ],
+        "numeral": "Chủ đề 3",
+        "icon": "shield"
+      },
+      {
+        "id": "cd4",
+        "shortTitle": "Chủ đề 4",
+        "subtitle": "Kế hoạch kinh doanh (Bài 5)",
+        "color": "from-brass-700 to-brass-400",
+        "mcq": [
+          {
+            "id": 1,
+            "q": "Việc các chủ thể kinh tế xác định các vấn đề như kinh doanh mặt hàng gì, đối tượng khách hàng là ai, họ có nhu cầu gì là thực hiện nội dung nào dưới đây của việc lập kế hoạch kinh doanh?",
+            "opts": [
+              "Xác định mục tiêu kinh doanh.",
+              "Xác định chiến lược kinh doanh.",
+              "Xác định ý tưởng kinh doanh.",
+              "Xác định điều kiện thực hiện."
+            ],
+            "ans": 2,
+            "exp": "Các câu hỏi kinh doanh mặt hàng gì, bán cho ai, nhu cầu gì thuộc bước xác định ý tưởng kinh doanh."
+          },
+          {
+            "id": 2,
+            "q": "Khi lập kế hoạch kinh doanh, các chủ thể cần thực hiện bước nào dưới đây?",
+            "opts": [
+              "Xác định ý tưởng kinh doanh.",
+              "Xác định thời gian hoàn thành.",
+              "Xác định mức lợi nhuận đạt được.",
+              "Xác định chủ thể sẽ đỡ đầu."
+            ],
+            "ans": 0,
+            "exp": "Xác định ý tưởng kinh doanh là một trong những bước cơ bản và đầu tiên khi lập kế hoạch kinh doanh."
+          },
+          {
+            "id": 3,
+            "q": "Để quá trình kinh doanh diễn ra hiệu quả, kế hoạch kinh doanh của các chủ thể cần xác định được",
+            "opts": [
+              "số thuế phải đóng.",
+              "ý tưởng kinh doanh.",
+              "số tiền sẽ thu lợi.",
+              "thời gian thành công."
+            ],
+            "ans": 1,
+            "exp": "Ý tưởng kinh doanh rõ ràng là nền tảng cốt lõi để xây dựng kế hoạch kinh doanh hiệu quả."
+          },
+          {
+            "id": 4,
+            "q": "Khi các chủ thể đặt ra những kế hoạch và mục tiêu cụ thể sẽ đạt được khi tiến hành kinh doanh là đã thực hiện nội dung nào dưới đây của lập kế hoạch kinh doanh?",
+            "opts": [
+              "Xác định điều kiện thực hiện.",
+              "Xác định ý tưởng kinh doanh.",
+              "Xác định chiến lược kinh doanh.",
+              "Xác định mục tiêu kinh doanh."
+            ],
+            "ans": 3,
+            "exp": "Việc đặt ra các đích đến cụ thể chính là xác định mục tiêu kinh doanh."
+          },
+          {
+            "id": 5,
+            "q": "Bước khởi đầu trong việc lập kế hoạch kinh doanh là các chủ thể phải xác định được",
+            "opts": [
+              "ý tưởng kinh doanh.",
+              "chiến lược kinh doanh.",
+              "các rủi ro gặp phải.",
+              "mục tiêu kinh doanh."
+            ],
+            "ans": 0,
+            "exp": "Xác định định hướng, ý tưởng kinh doanh là bước khởi đầu của quy trình lập kế hoạch kinh doanh."
+          },
+          {
+            "id": 6,
+            "q": "Khi phân tích yếu tố về khách hàng để lập kế hoạch kinh doanh, các chủ thể không cần quan tâm đến nội dung nào dưới đây?",
+            "opts": [
+              "Hành vi tiêu dùng.",
+              "Nguồn gốc xuất thân.",
+              "Nhu cầu khách hàng.",
+              "Độ tuổi khách hàng."
+            ],
+            "ans": 1,
+            "exp": "Nguồn gốc xuất thân thường không phải là yếu tố cần phân tích để xác định hành vi mua hàng."
+          },
+          {
+            "id": 7,
+            "q": "Khi xác định mục tiêu kinh doanh, các chủ thể không cần chú ý tới tiêu chí nào dưới đây?",
+            "opts": [
+              "Tính có thể đo lường.",
+              "Tính khả thi.",
+              "Tính vô thời hạn.",
+              "Tính cụ thể."
+            ],
+            "ans": 2,
+            "exp": "Theo nguyên tắc SMART, mục tiêu kinh doanh phải có thời hạn cụ thể, không phải vô thời hạn."
+          },
+          {
+            "id": 8,
+            "q": "Một trong những điều kiện thực hiện ý tưởng kinh doanh mà các chủ thể sản xuất cần phân tích để lập kế hoạch kinh doanh phù hợp là",
+            "opts": [
+              "yếu tố hội nhập.",
+              "yếu tố khách hàng.",
+              "yếu tố xuất thân.",
+              "yếu tố quốc tế."
+            ],
+            "ans": 1,
+            "exp": "Phân tích điều kiện thực hiện ý tưởng kinh doanh bao gồm các yếu tố như thị trường, khách hàng, sản phẩm..."
+          },
+          {
+            "id": 9,
+            "q": "Nội dung cơ bản của một bản kế hoạch kinh doanh gồm một chuỗi các biện pháp, cách thức của chủ thể kinh doanh nhằm đạt được hiệu quả tối ưu được gọi là",
+            "opts": [
+              "kế hoạch sản xuất.",
+              "kế hoạch tài chính.",
+              "chiến lược đàm phán.",
+              "chiến lược kinh doanh."
+            ],
+            "ans": 3,
+            "exp": "Chiến lược kinh doanh là chuỗi các biện pháp, cách thức để thực hiện mục tiêu kinh doanh đạt hiệu quả tối ưu."
+          },
+          {
+            "id": 10,
+            "q": "Lập kế hoạch kinh doanh giúp các chủ thể kinh doanh xác định được",
+            "opts": [
+              "lợi nhuận thực tế.",
+              "thời điểm thất bại.",
+              "thời gian thành công.",
+              "mục tiêu hướng tới."
+            ],
+            "ans": 3,
+            "exp": "Kế hoạch kinh doanh giúp định hướng và xác định rõ mục tiêu cần hướng tới."
+          },
+          {
+            "id": 11,
+            "q": "Nội dung nào dưới đây không thể hiện việc xác định ý tưởng kinh doanh khi lập kế hoạch kinh doanh?",
+            "opts": [
+              "Kinh doanh mặt hàng gì.",
+              "Đối tượng khách hàng là ai.",
+              "Tỷ suất lợi nhuận thu được.",
+              "Kinh doanh bằng cách nào."
+            ],
+            "ans": 2,
+            "exp": "Tỷ suất lợi nhuận thu được thuộc phần mục tiêu/tài chính, không phải câu hỏi xác định ý tưởng kinh doanh."
+          },
+          {
+            "id": 12,
+            "q": "Trong quá trình lập kế hoạch kinh doanh, một trong những điều kiện mà chủ thể cần phân tích là yếu tố",
+            "opts": [
+              "Nhà nước.",
+              "Quốc tế.",
+              "Thị trường.",
+              "Lợi nhuận."
+            ],
+            "ans": 2,
+            "exp": "Thị trường là điều kiện quan trọng bắt buộc phải phân tích khi lập kế hoạch kinh doanh."
+          },
+          {
+            "id": 13,
+            "q": "Bản tóm tắt kế hoạch kinh doanh không bao gồm nội dung nào dưới đây?",
+            "opts": [
+              "Thuận lợi và khó khăn.",
+              "Ý tưởng kinh doanh.",
+              "Tên kế hoạch kinh doanh.",
+              "Thời điểm thành công."
+            ],
+            "ans": 3,
+            "exp": "Không thể cam kết chính xác \"thời điểm thành công\" trong bản tóm tắt kế hoạch kinh doanh."
+          },
+          {
+            "id": 14,
+            "q": "Chị Q mở một cửa hàng quần áo và cho rằng phong cách thời trang mà chị Q yêu thích thì khách hàng cũng sẽ thích. Việc làm của chị Q đã bỏ qua bước nào trong lập kế hoạch kinh doanh?",
+            "opts": [
+              "Xác định ý tưởng kinh doanh.",
+              "Phân tích rủi ro tiềm ẩn và biện pháp xử lí.",
+              "Phân tích điều kiện thực hiện ý tưởng kinh doanh.",
+              "Xác định kế hoạch tài chính."
+            ],
+            "ans": 2,
+            "exp": "Chị Q đã áp đặt sở thích cá nhân mà bỏ qua bước phân tích điều kiện thực hiện (khảo sát nhu cầu khách hàng, thị trường)."
+          },
+          {
+            "id": 15,
+            "q": "Kế hoạch kinh doanh xác định rõ sứ mệnh, tầm nhìn, chiến lược, công việc dự định thực hiện và cách đạt được",
+            "opts": [
+              "trách nhiệm xã hội.",
+              "mục tiêu xã hội.",
+              "mục tiêu kinh doanh.",
+              "trách nhiệm kinh tế."
+            ],
+            "ans": 2,
+            "exp": "Mọi yếu tố trong bản kế hoạch kinh doanh đều hướng tới việc thực hiện thành công mục tiêu kinh doanh."
+          },
+          {
+            "id": 16,
+            "q": "Nội dung nào dưới đây không thể hiện mục đích của việc lập kế hoạch kinh doanh?",
+            "opts": [
+              "Xác định phương thức thực hiện.",
+              "Thống nhất cá nhân làm chủ.",
+              "Dự báo khó khăn, vướng mắc.",
+              "Huy động nguồn lực tham gia."
+            ],
+            "ans": 1,
+            "exp": "\"Thống nhất cá nhân làm chủ\" không phải là mục đích của việc lập kế hoạch kinh doanh."
+          },
+          {
+            "id": 17,
+            "q": "Lập kế hoạch kinh doanh giúp các chủ thể kinh doanh xác định được",
+            "opts": [
+              "số thuế có thể gian lận.",
+              "chiến lược kinh doanh.",
+              "thủ đoạn khách hàng.",
+              "đối tác cần loại bỏ."
+            ],
+            "ans": 1,
+            "exp": "Kế hoạch kinh doanh giúp xây dựng chiến lược kinh doanh phù hợp để phát triển bền vững."
+          },
+          {
+            "id": 18,
+            "q": "Kế hoạch kinh doanh là bản phác thảo quá trình kinh doanh trong một khoảng thời gian",
+            "opts": [
+              "không xác định.",
+              "chưa xác định.",
+              "mãi mãi.",
+              "nhất định."
+            ],
+            "ans": 3,
+            "exp": "Kế hoạch kinh doanh luôn gắn với một khoảng thời gian nhất định (ngắn hạn, trung hạn hoặc dài hạn)."
+          },
+          {
+            "id": 19,
+            "q": "Bản tổng hợp các nội dung cơ bản về định hướng mục tiêu, chiến lược, kế hoạch sản xuất, tiếp thị, tài chính, nhân sự nhằm xác định con đường phát triển của chủ thể kinh doanh trong một khoảng thời gian nhất định được gọi là",
+            "opts": [
+              "hợp đồng lao động tập thể.",
+              "dự toán ngân sách nhà nước.",
+              "kế hoạch kinh doanh.",
+              "báo cáo kiểm toán độc lập."
+            ],
+            "ans": 2,
+            "exp": "Đây là khái niệm đầy đủ về kế hoạch kinh doanh."
+          },
+          {
+            "id": 20,
+            "q": "Bước đầu tiên khi tiến hành lập kế hoạch kinh doanh là chủ thể kinh doanh cần thực hiện công việc nào sau đây?",
+            "opts": [
+              "Xác định định hướng, ý tưởng kinh doanh và mục tiêu kinh doanh cụ thể.",
+              "Thanh lí toàn bộ tài sản cố định để thu hồi vốn đầu tư ban đầu.",
+              "Tiến hành phân chia lợi nhuận cho các cổ đông góp vốn.",
+              "Đóng cửa cơ sở sản xuất để điều chỉnh lại toàn bộ dây chuyền công nghệ."
+            ],
+            "ans": 0,
+            "exp": "Bước đầu tiên là xác định định hướng, ý tưởng và mục tiêu kinh doanh cụ thể."
+          }
+        ],
+        "tf": [
+          {
+            "id": 1,
+            "title": "Câu 1: Anh H & chuỗi thực phẩm sạch huyện X",
+            "passage": "Với mong muốn xây dựng thành công chuỗi cửa hàng phân phối thực phẩm sạch trên địa bàn huyện X. Sau khi tham khảo một số mô hình cũng như kiến thức cơ bản về lĩnh vực kinh doanh này, anh H đã lên kế hoạch chi tiết để thực hiện ý tưởng kinh doanh của mình. Qua tìm hiểu thực tế anh nhận thấy, đây là sản phẩm đang có nhu cầu lớn, nếu chất lượng đảm bảo thì hoàn toàn có thể chiếm lĩnh được lòng tin của người tiêu dùng. Đặc biệt, qua tư vấn của bạn bè, anh H đã dự liệu được những rủi ro, khó khăn tiềm ẩn để có giải pháp khắc phục. Trên cơ sở tìm hiểu và đánh giá này, anh H đã lên kế hoạch chi tiết việc bán hàng, tiếp thị, quảng cáo để quảng bá giới thiệu sản phẩm đến khách hàng.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Anh H chưa biết phân tích các điều kiện thực hiện ý tưởng kinh doanh.",
+                "ans": false,
+                "exp": "Sai, anh H đã đánh giá nhu cầu thị trường và niềm tin người tiêu dùng."
+              },
+              {
+                "key": "b",
+                "text": "Giữa việc xác định mục tiêu và ý tưởng kinh doanh chưa có sự thống nhất.",
+                "ans": false,
+                "exp": "Sai, anh H luôn kiên định mục tiêu xây dựng chuỗi cửa hàng thực phẩm sạch."
+              },
+              {
+                "key": "c",
+                "text": "Anh H đã biết đánh giá cơ hội rủi ro và có biện pháp xử lý.",
+                "ans": true,
+                "exp": "Đúng, anh đã dự liệu được rủi ro, khó khăn tiềm ẩn để có giải pháp khắc phục."
+              },
+              {
+                "key": "d",
+                "text": "Anh H đã biết xác định chiến lược kinh doanh.",
+                "ans": true,
+                "exp": "Đúng, anh đã lên kế hoạch chi tiết việc bán hàng, tiếp thị, quảng cáo."
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "title": "Câu 2: Anh V & trung tâm đào tạo kỹ năng số",
+            "passage": "Sau khi tốt nghiệp đại học ngành Công nghệ thông tin, anh V nhận thấy nhu cầu học lập trình cơ bản và kĩ năng an toàn trên không gian mạng của học sinh phổ thông ngày càng tăng cao. Anh V quyết định thành lập trung tâm đào tạo kĩ năng số cho thanh thiếu niên. Trước khi khai trương, anh V đã xây dựng bản kế hoạch kinh doanh chi tiết gồm: phân tích đối tượng học viên mục tiêu, dự trù nguồn vốn đầu tư phòng máy tính, xây dựng chương trình học thực hành sinh động, phương án truyền thông tuyển sinh và dự kiến doanh thu – chi phí trong năm đầu tiên.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Việc anh V lập kế hoạch kinh doanh giúp xác định rõ mục tiêu, nguồn lực cần thiết và các giải pháp thực hiện để hạn chế rủi ro khi khởi nghiệp.",
+                "ans": true,
+                "exp": "Đúng, lập kế hoạch giúp định hướng mục tiêu, phân bổ nguồn lực và hạn chế rủi ro."
+              },
+              {
+                "key": "b",
+                "text": "Nội dung kế hoạch kinh doanh của anh V đã bao quát các yếu tố quan trọng như khách hàng mục tiêu, sản phẩm dịch vụ, tài chính và tiếp thị.",
+                "ans": true,
+                "exp": "Đúng, kế hoạch đã đầy đủ khách hàng, sản phẩm, tài chính và tiếp thị."
+              },
+              {
+                "key": "c",
+                "text": "Để lập được một kế hoạch kinh doanh khả thi, người lập kế hoạch cần phân tích kĩ cả điều kiện nội tại của bản thân lẫn nhu cầu thực tế của thị trường.",
+                "ans": true,
+                "exp": "Đúng, kết hợp nội tại và nhu cầu thị trường bảo đảm tính khả thi."
+              },
+              {
+                "key": "d",
+                "text": "Sau khi đã lập xong bản kế hoạch kinh doanh, chủ thể kinh doanh tuyệt đối không được phép điều chỉnh bất kì nội dung nào dù thị trường thay đổi.",
+                "ans": false,
+                "exp": "Sai, kế hoạch kinh doanh cần được theo dõi và điều chỉnh linh hoạt khi thị trường biến động."
+              }
+            ]
+          }
+        ],
+        "numeral": "Chủ đề 4",
+        "icon": "clipboard"
+      },
+      {
+        "id": "cd5",
+        "shortTitle": "Chủ đề 5",
+        "subtitle": "Trách nhiệm xã hội của DN (Bài 6)",
+        "color": "from-teal-700 to-teal-500",
+        "mcq": [
+          {
+            "id": 1,
+            "q": "Khi tiến hành hoạt động kinh doanh, các doanh nghiệp thực hiện tốt trách nhiệm pháp lý khi chủ động",
+            "opts": [
+              "bài trừ quyền tự do tín ngưỡng.",
+              "làm trái thỏa ước lao động tập thể.",
+              "tham gia bảo vệ an ninh quốc gia.",
+              "tuyển dụng lao động trực tuyến."
+            ],
+            "ans": 2,
+            "exp": "Tham gia bảo vệ an ninh quốc gia, tuân thủ Hiến pháp và pháp luật là trách nhiệm pháp lý."
+          },
+          {
+            "id": 2,
+            "q": "Nội dung nào dưới đây thể hiện trách nhiệm kinh tế của doanh nghiệp?",
+            "opts": [
+              "Sản xuất hàng giả để thu lợi ích.",
+              "Khuyến mại hàng kém chất lượng.",
+              "Sản xuất hàng hóa giá cả hợp lý.",
+              "Giới thiệu sai chất lượng sản phẩm."
+            ],
+            "ans": 2,
+            "exp": "Sản xuất hàng hóa chất lượng với giá cả hợp lý là trách nhiệm kinh tế."
+          },
+          {
+            "id": 3,
+            "q": "Nội dung nào dưới đây thể hiện trách nhiệm pháp lý của các doanh nghiệp khi tiến hành hoạt động kinh doanh?",
+            "opts": [
+              "Nâng cao đời sống vật chất nhân dân.",
+              "Thực hiện chính sách, giảm nghèo.",
+              "Nộp thuế đầy đủ theo quy định.",
+              "Thực hiện chính sách an sinh xã hội."
+            ],
+            "ans": 2,
+            "exp": "Nộp thuế đầy đủ theo quy định của Nhà nước là nghĩa vụ thuộc trách nhiệm pháp lý."
+          },
+          {
+            "id": 4,
+            "q": "Đối với doanh nghiệp, nội dung nào dưới đây thể hiện ý nghĩa của việc thực hiện trách nhiệm xã hội của doanh nghiệp?",
+            "opts": [
+              "Tăng lợi thế và khả năng cạnh tranh.",
+              "Góp phần bảo vệ môi trường sống.",
+              "Giúp ổn định cuộc sống cộng đồng.",
+              "Hỗ trợ cộng đồng vượt qua khó khăn."
+            ],
+            "ans": 0,
+            "exp": "Tăng lợi thế và khả năng cạnh tranh là lợi ích trực tiếp đối với bản thân doanh nghiệp."
+          },
+          {
+            "id": 5,
+            "q": "Theo quy định của pháp luật, khi tiến hành kinh doanh, mọi doanh nghiệp đều phải thực hiện nghĩa vụ tuân thủ pháp luật về môi trường là đã thực hiện trách nhiệm xã hội của doanh nghiệp ở hình thức nào dưới đây?",
+            "opts": [
+              "Trách nhiệm kinh tế.",
+              "Trách nhiệm pháp lý.",
+              "Trách nhiệm kinh doanh.",
+              "Trách nhiệm từ thiện."
+            ],
+            "ans": 1,
+            "exp": "Tuân thủ các quy định của pháp luật (bao gồm môi trường) là trách nhiệm pháp lý."
+          },
+          {
+            "id": 6,
+            "q": "Nội dung nào dưới đây không thể hiện ý nghĩa của việc thực hiện trách nhiệm xã hội của doanh nghiệp?",
+            "opts": [
+              "Bảo vệ môi trường sống.",
+              "Tránh rủi ro và khủng hoảng.",
+              "Gây thiệt hại người tiêu dùng.",
+              "Tăng năng suất lao động."
+            ],
+            "ans": 2,
+            "exp": "Gây thiệt hại người tiêu dùng là hành vi vi phạm trách nhiệm xã hội."
+          },
+          {
+            "id": 7,
+            "q": "Doanh nghiệp hoạt động hiệu quả, có lợi nhuận, tạo ra việc làm có mức lương tương xứng là thể hiện hình thức trách nhiệm xã hội nào của doanh nghiệp?",
+            "opts": [
+              "Nhân văn.",
+              "Đạo đức.",
+              "Pháp lý.",
+              "Kinh tế."
+            ],
+            "ans": 3,
+            "exp": "Hoạt động hiệu quả, có lợi nhuận, tạo việc làm là nội dung của trách nhiệm kinh tế."
+          },
+          {
+            "id": 8,
+            "q": "Việc các chủ thể kinh tế thực hiện tốt trách nhiệm xã hội của mình khi kinh doanh sẽ đem lại lợi ích nào dưới đây đối với sự phát triển bền vững?",
+            "opts": [
+              "Bảo vệ bất bình đẳng xã hội.",
+              "Bảo vệ môi trường sống.",
+              "Gây rối loạn thị trường.",
+              "Cạnh tranh không lành mạnh."
+            ],
+            "ans": 1,
+            "exp": "Bảo vệ môi trường sống góp phần trực tiếp vào sự phát triển bền vững."
+          },
+          {
+            "id": 9,
+            "q": "Tạo việc làm, thu nhập và cơ hội phát triển cho người lao động, cung ứng nhiều sản phẩm có chất lượng cho người tiêu dùng là thể hiện hình thức trách nhiệm xã hội nào của doanh nghiệp?",
+            "opts": [
+              "Đạo đức.",
+              "Nhân văn.",
+              "Kinh tế.",
+              "Pháp lý."
+            ],
+            "ans": 2,
+            "exp": "Tạo việc làm, thu nhập và cung ứng sản phẩm chất lượng là trách nhiệm kinh tế."
+          },
+          {
+            "id": 10,
+            "q": "Việc doanh nghiệp thực hiện tốt những chính sách và việc làm cụ thể nhằm mang lại ảnh hưởng tích cực đến xã hội đóng góp cho các mục tiêu xã hội và sự phát triển bền vững của đất nước là thể hiện nội dung nào dưới đây của doanh nghiệp?",
+            "opts": [
+              "Trách nhiệm tiêu dùng.",
+              "Trách nhiệm sản xuất.",
+              "Trách nhiệm xã hội.",
+              "Trách nhiệm phân phối."
+            ],
+            "ans": 2,
+            "exp": "Đây là định nghĩa của trách nhiệm xã hội của doanh nghiệp."
+          },
+          {
+            "id": 11,
+            "q": "Thực hiện tốt trách nhiệm xã hội sẽ đem lại lợi ích nào dưới đây đối với doanh nghiệp?",
+            "opts": [
+              "Xây dựng thương hiệu tích cực.",
+              "Giảm khả năng cạnh tranh.",
+              "Được nhà nước hỗ trợ thuế.",
+              "Thúc đẩy nguy cơ phá sản."
+            ],
+            "ans": 0,
+            "exp": "Thực hiện tốt trách nhiệm xã hội giúp doanh nghiệp xây dựng thương hiệu tích cực, uy tín."
+          },
+          {
+            "id": 12,
+            "q": "Nội dung nào dưới đây thể hiện trách nhiệm kinh tế của doanh nghiệp?",
+            "opts": [
+              "Tạo việc làm hợp pháp cho công nhân.",
+              "Gian lận chế độ của người lao động.",
+              "Kìm hãm người lao động phát triển.",
+              "Hỗ trợ công nhân vi phạm pháp luật."
+            ],
+            "ans": 0,
+            "exp": "Tạo việc làm hợp pháp cho người lao động là biểu hiện của trách nhiệm kinh tế."
+          },
+          {
+            "id": 13,
+            "q": "Trong quá trình sản xuất kinh doanh, giám đốc công ty M luôn chỉ đạo nhân viên không ngừng cải tiến kỹ thuật, hợp lý hóa sản xuất để tạo ra những sản phẩm chất lượng, an toàn là đã góp phần thực hiện trách nhiệm xã hội của doanh nghiệp ở hình thức nào dưới đây?",
+            "opts": [
+              "Trách nhiệm pháp lý.",
+              "Trách nhiệm đạo đức.",
+              "Trách nhiệm kinh tế.",
+              "Trách nhiệm nhân văn."
+            ],
+            "ans": 2,
+            "exp": "Cải tiến kỹ thuật, nâng cao năng suất và chất lượng sản phẩm là trách nhiệm kinh tế."
+          },
+          {
+            "id": 14,
+            "q": "Công dân hoàn thiện đầy đủ điều kiện theo quy định của pháp luật trước khi tiến hành các hoạt động kinh doanh là đã thực hiện trách nhiệm xã hội của doanh nghiệp ở hình thức nào dưới đây?",
+            "opts": [
+              "Trách nhiệm pháp lý.",
+              "Trách nhiệm kinh doanh.",
+              "Trách nhiệm nhân văn.",
+              "Trách nhiệm từ thiện."
+            ],
+            "ans": 0,
+            "exp": "Tuân thủ đầy đủ điều kiện đăng ký, cấp phép theo pháp luật là trách nhiệm pháp lý."
+          },
+          {
+            "id": 15,
+            "q": "Bên cạnh việc phát triển sản xuất, các doanh nghiệp tích cực tham gia các hoạt động từ thiện là đã thể hiện trách nhiệm nào dưới đây của doanh nghiệp?",
+            "opts": [
+              "Trách nhiệm pháp lý.",
+              "Trách nhiệm nhân văn.",
+              "Trách nhiệm sản xuất.",
+              "Trách nhiệm kinh tế."
+            ],
+            "ans": 1,
+            "exp": "Tham gia hoạt động từ thiện, nhân đạo tự nguyện là trách nhiệm nhân văn."
+          },
+          {
+            "id": 16,
+            "q": "Nội dung nào dưới đây không thể hiện ý nghĩa của việc thực hiện trách nhiệm xã hội của doanh nghiệp đối với xã hội?",
+            "opts": [
+              "Giúp ổn định cuộc sống cộng đồng.",
+              "Tăng lợi thế cạnh tranh cho doanh nghiệp.",
+              "Góp phần bảo vệ môi trường sống.",
+              "Hỗ trợ giải quyết những khó khăn của cộng đồng."
+            ],
+            "ans": 1,
+            "exp": "Tăng lợi thế cạnh tranh là ý nghĩa đối với doanh nghiệp, không phải đối với xã hội."
+          },
+          {
+            "id": 17,
+            "q": "Việc làm nào dưới đây thể hiện trách nhiệm nhân văn của doanh nghiệp?",
+            "opts": [
+              "Từ chối bảo vệ người tiêu dùng.",
+              "Ủng hộ quỹ nhân đạo.",
+              "Chấp hành việc bảo vệ môi trường.",
+              "Tuân thủ nghĩa vụ thuế."
+            ],
+            "ans": 1,
+            "exp": "Ủng hộ quỹ nhân đạo là hành động tự nguyện thuộc trách nhiệm nhân văn."
+          },
+          {
+            "id": 18,
+            "q": "Nội dung nào dưới đây thể hiện ý nghĩa của việc thực hiện trách nhiệm xã hội của doanh nghiệp đối với doanh nghiệp?",
+            "opts": [
+              "Góp phần bảo vệ môi trường sống.",
+              "Hỗ trợ giải quyết những khó khăn của cộng đồng.",
+              "Nâng cao thương hiệu và uy tín doanh nghiệp.",
+              "Giúp ổn định cuộc sống cộng đồng."
+            ],
+            "ans": 2,
+            "exp": "Nâng cao thương hiệu và uy tín là lợi ích trực tiếp của doanh nghiệp."
+          },
+          {
+            "id": 19,
+            "q": "Khi tiến hành hoạt động kinh doanh, các doanh nghiệp thực hiện tốt trách nhiệm pháp lý khi chủ động",
+            "opts": [
+              "nhập khẩu nguyên liệu tự nhiên.",
+              "kinh doanh đúng ngành nghề đăng ký.",
+              "tham gia xây nhà tình nghĩa.",
+              "tuyển dụng chuyên gia cao cấp."
+            ],
+            "ans": 1,
+            "exp": "Kinh doanh đúng ngành nghề đăng ký là tuân thủ quy định pháp luật."
+          },
+          {
+            "id": 20,
+            "q": "Tuân thủ các quy định về thuế, bảo vệ môi trường, bảo vệ người tiêu dùng thể hiện hình thức trách nhiệm xã hội nào của doanh nghiệp?",
+            "opts": [
+              "Pháp lý.",
+              "Kinh tế.",
+              "Đạo đức.",
+              "Nhân văn."
+            ],
+            "ans": 0,
+            "exp": "Tuân thủ pháp luật về thuế, môi trường, người tiêu dùng thuộc trách nhiệm pháp lý."
+          }
+        ],
+        "tf": [
+          {
+            "id": 1,
+            "title": "Câu 1: Giám đốc S và công ty sản xuất",
+            "passage": "Ông S là giám đốc công ty cổ phần sản xuất hàng công nghiệp. Trong quá trình sản xuất, ông đã chỉ đạo công ty làm mọi cách để giảm chi phí sản xuất nhằm tăng lợi nhuận cho công ty, kể cả việc bỏ qua trách nhiệm về bảo vệ môi trường như thải khí thải vượt quá mức quy định và xả nước thải chưa qua xử lí vào nguồn nước. Khi sản phẩm có chỗ đứng trong thị trường, ông S chỉ đạo thay đổi linh kiện giá rẻ hơn để lắp ráp. Đối với người lao động, công ty ký hợp đồng thời vụ để không phải đóng bảo hiểm xã hội.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Giám đốc S chưa thực hiện tốt trách nhiệm pháp lý và trách nhiệm đạo đức trong quá trình hoạt động sản xuất kinh doanh.",
+                "ans": true,
+                "exp": "Đúng, ông S vi phạm pháp luật môi trường và đạo đức kinh doanh."
+              },
+              {
+                "key": "b",
+                "text": "Việc bỏ qua yếu tố về môi trường cũng như lắp ráp sản phẩm có giá rẻ hơn để tối ưu hóa lợi nhuận là phù hợp với trách nhiệm kinh tế của doanh nghiệp.",
+                "ans": false,
+                "exp": "Sai, đây là hành vi vi phạm đạo đức và trách nhiệm kinh tế của doanh nghiệp."
+              },
+              {
+                "key": "c",
+                "text": "Việc tạo điều kiện để người lao động ký hợp đồng thời vụ và không phải đóng bảo hiểm xã hội là thể hiện trách nhiệm đạo đức của doanh nghiệp.",
+                "ans": false,
+                "exp": "Sai, đây là hành vi vừa vi phạm pháp lý vừa vi phạm đạo đức kinh doanh."
+              },
+              {
+                "key": "d",
+                "text": "Để xây dựng uy tín và thương hiệu cho công ty, ông S nên trích lợi nhuận để tham gia các hoạt động từ thiện nhân đạo.",
+                "ans": false,
+                "exp": "Sai, trước tiên công ty phải thực hiện tốt trách nhiệm pháp lý, chất lượng sản phẩm và nghĩa vụ với người lao động."
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "title": "Câu 2: Công ty H và chính sách đãi ngộ",
+            "passage": "Là doanh nghiệp hoạt động trong lĩnh vực sản xuất hàng tiêu dùng, công ty H luôn tạo mọi điều kiện để nhân viên công ty được làm việc trong một môi trường an toàn, thân thiện. Công ty đã xây dựng các chính sách đãi ngộ hợp lí, thoả đáng cho đội ngũ nhân viên, như chế độ lương thưởng kịp thời, chế độ bảo hiểm xã hội, thăm hỏi nhân viên và thân nhân của họ, đảm bảo đầy đủ quyền lợi của người lao động.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Việc xây dựng chính sách đãi ngộ hợp lý, thỏa đáng cho đội ngũ nhân viên là thể hiện khả năng lập kế hoạch kinh doanh của công ty H.",
+                "ans": false,
+                "exp": "Sai, đây là trách nhiệm xã hội của doanh nghiệp."
+              },
+              {
+                "key": "b",
+                "text": "Việc thăm hỏi nhân viên và người thân của họ là thể hiện trách nhiệm pháp lý của các doanh nghiệp.",
+                "ans": false,
+                "exp": "Sai, đây là trách nhiệm đạo đức và nhân văn."
+              },
+              {
+                "key": "c",
+                "text": "Thông qua việc xây dựng môi trường an toàn, thân thiện cho nhân viên, công ty H đã thực hiện tốt trách nhiệm kinh tế khi kinh doanh.",
+                "ans": false,
+                "exp": "Sai, đây là trách nhiệm pháp lý về luật lao động và an toàn vệ sinh lao động."
+              },
+              {
+                "key": "d",
+                "text": "Chính sách đãi ngộ hợp lý và thỏa đáng cho nhân viên vừa thể hiện chính sách an sinh xã hội vừa thể hiện trách nhiệm xã hội của doanh nghiệp.",
+                "ans": true,
+                "exp": "Đúng, giúp nhân viên và người thân ổn định cuộc sống."
+              }
+            ]
+          }
+        ],
+        "numeral": "Chủ đề 5",
+        "icon": "handshake"
+      },
+      {
+        "id": "cd6",
+        "shortTitle": "Chủ đề 6",
+        "subtitle": "Quản lí thu, chi trong gia đình (Bài 7)",
+        "color": "from-clay-700 to-clay-400",
+        "mcq": [
+          {
+            "id": 1,
+            "q": "Phát biểu nào dưới đây là đúng về sự cần thiết phải quản lý thu chi trong gia đình?",
+            "opts": [
+              "Lập kế hoạch thu chi trong gia đình giúp mỗi thành viên chi tiêu không giới hạn.",
+              "Lập kế hoạch thu chi trong gia đình giúp hạn chế các thói quen chi tiêu tích cực.",
+              "Lập kế hoạch thu chi trong gia đình là giải pháp để cân bằng tài chính gia đình.",
+              "Lập kế hoạch thu chi trong gia đình nhằm kiểm soát nguồn chi tiêu của người vợ."
+            ],
+            "ans": 2,
+            "exp": "Lập kế hoạch thu chi là giải pháp để cân bằng tài chính gia đình."
+          },
+          {
+            "id": 2,
+            "q": "Một trong những mục đích của việc thực hiện quản lý thu, chi trong gia đình là nhằm",
+            "opts": [
+              "kiểm soát các nguồn thu trong gia đình.",
+              "kiểm soát các khoản thu của con.",
+              "kiểm soát các khoản chi của con.",
+              "kiểm soát các khoản chi của người chồng."
+            ],
+            "ans": 0,
+            "exp": "Mục đích là kiểm soát các nguồn thu và chi chung của gia đình."
+          },
+          {
+            "id": 3,
+            "q": "Thực hiện việc quản lý thu chi trong gia đình giúp mỗi gia đình chủ động thực hiện được kế hoạch tài chính",
+            "opts": [
+              "dòng họ.",
+              "gia đình.",
+              "cá nhân.",
+              "nhà nước."
+            ],
+            "ans": 1,
+            "exp": "Giúp chủ động thực hiện kế hoạch tài chính gia đình."
+          },
+          {
+            "id": 4,
+            "q": "Nội dung nào dưới đây không phản ánh sự cần thiết phải quản lí thu, chi trong gia đình?",
+            "opts": [
+              "Tăng số tiền mặt cho hoạt động mua sắm hằng ngày.",
+              "Tăng chất lượng cuộc sống của gia đình.",
+              "Kiểm soát được nguồn thu, chi trong gia đình.",
+              "Dự phòng cho các trường hợp khẩn cấp và tương lai."
+            ],
+            "ans": 0,
+            "exp": "Quản lý thu, chi không nhằm tăng số tiền mặt cho hoạt động mua sắm hằng ngày."
+          },
+          {
+            "id": 5,
+            "q": "Nội dung nào dưới đây không thể hiện việc xác định mục tiêu tài chính trong gia đình?",
+            "opts": [
+              "Mục tiêu tài chính ngắn hạn.",
+              "Mục tiêu tài chính dài hạn.",
+              "Mục tiêu tài chính trung hạn.",
+              "Mục tiêu tài chính vô hạn."
+            ],
+            "ans": 3,
+            "exp": "Không có khái niệm \"mục tiêu tài chính vô hạn\"."
+          },
+          {
+            "id": 6,
+            "q": "Việc xác định các nguồn thu nhập trong gia đình sẽ giúp mỗi gia đình biết được nội dung nào dưới đây?",
+            "opts": [
+              "Mối quan hệ giữa các thành viên.",
+              "Tình hình việc làm và thu nhập.",
+              "Tình hình tài chính hiện tại.",
+              "Tình trạng hôn nhân gia đình."
+            ],
+            "ans": 2,
+            "exp": "Giúp gia đình nắm rõ tình hình tài chính hiện tại."
+          },
+          {
+            "id": 7,
+            "q": "Mục đích của quản lí thu, chi trong gia đình biểu hiện ở nội dung nào dưới đây?",
+            "opts": [
+              "Chủ động kiểm soát chi tiêu của bản thân.",
+              "Chủ động thực hiện kế hoạch tài chính của gia đình.",
+              "Đảm bảo ổn định dòng tiền cho việc mua sắm của gia đình.",
+              "Tối ưu hoá sử dụng khoản thu của bản thân."
+            ],
+            "ans": 1,
+            "exp": "Chủ động thực hiện kế hoạch tài chính của gia đình."
+          },
+          {
+            "id": 8,
+            "q": "Thực hiện việc quản lý thu chi trong gia đình không mang lại lợi ích nào dưới đây?",
+            "opts": [
+              "Kiểm soát thu chi hiệu quả.",
+              "Giúp cân bằng tài chính.",
+              "Hạn chế quan hệ gia đình.",
+              "Vượt qua rủi ro tài chính."
+            ],
+            "ans": 2,
+            "exp": "Quản lý thu chi không làm hạn chế quan hệ gia đình."
+          },
+          {
+            "id": 9,
+            "q": "Nội dung nào dưới đây thể hiện việc thực hiện các khoản thu chi trong gia đình theo kế hoạch?",
+            "opts": [
+              "Thống nhất tỷ lệ phân chia các khoản.",
+              "Ghi chép các khoản chi tiêu hàng ngày.",
+              "Chủ động tìm kiếm nguồn thu nhập.",
+              "Xác định khoản chi tiêu thiết yếu."
+            ],
+            "ans": 1,
+            "exp": "Ghi chép các khoản chi tiêu hàng ngày là bước thực hiện kế hoạch."
+          },
+          {
+            "id": 10,
+            "q": "Khi thống nhất tỷ lệ phân chia các khoản chi tiêu, các gia đình không cần phân chia tỷ lệ cho nội dung nào dưới đây?",
+            "opts": [
+              "Chi thiết yếu.",
+              "Chi nộp thuế nhà đất.",
+              "Chi không thiết yếu.",
+              "Chi tiết kiệm."
+            ],
+            "ans": 1,
+            "exp": "Các nhóm phân chia cơ bản là thiết yếu, không thiết yếu và tiết kiệm."
+          },
+          {
+            "id": 11,
+            "q": "Thông qua việc thực hiện quản lý thu, chi trong gia đình góp phần theo dõi và điều chỉnh những hành vi nào dưới đây để đạt được các mục tiêu tài chính trong gia đình?",
+            "opts": [
+              "Thói quen chi tiêu hợp lí.",
+              "Thói quen chi tiêu tích cực.",
+              "Thói quen chi tiêu không tích cực.",
+              "Thói quen chi tiêu tiết kiệm."
+            ],
+            "ans": 2,
+            "exp": "Giúp điều chỉnh các thói quen chi tiêu không tích cực."
+          },
+          {
+            "id": 12,
+            "q": "Việc quản lý thu, chi trong gia đình sẽ giúp mỗi gia đình chủ động được",
+            "opts": [
+              "các khoản rủi ro khi chi tiêu.",
+              "các khoản nhà nước hỗ trợ.",
+              "các khoản thu nhập ngoài.",
+              "kế hoạch tài chính gia đình."
+            ],
+            "ans": 3,
+            "exp": "Chủ động được kế hoạch tài chính gia đình."
+          },
+          {
+            "id": 13,
+            "q": "Việc cân đối các khoản thu và chi nhằm đáp ứng nhu cầu vật chất, tinh thần của các thành viên sao cho phù hợp với các nguồn thu nhập của gia đình là nội dung của khái niệm nào dưới đây?",
+            "opts": [
+              "Quản lí thu, chi nội bộ.",
+              "Quản lí thu, chi đối ngoại.",
+              "Quản lí thu, chi đối nội.",
+              "Quản lí thu, chi trong gia đình."
+            ],
+            "ans": 3,
+            "exp": "Đây là khái niệm quản lí thu, chi trong gia đình."
+          },
+          {
+            "id": 14,
+            "q": "Nội dung nào dưới đây không thể hiện sự cần thiết phải quản lý thu, chi trong gia đình?",
+            "opts": [
+              "Điều chỉnh hành vi tiêu dùng.",
+              "Thiết lập mục tiêu tài chính.",
+              "Chi tiêu tự do mất kiểm soát.",
+              "Kiểm soát các nguồn thu nhập."
+            ],
+            "ans": 2,
+            "exp": "Chi tiêu tự do mất kiểm soát là hậu quả của việc không quản lý thu chi."
+          },
+          {
+            "id": 15,
+            "q": "Khi lập kế hoạch quản lý thu chi trong gia đình, việc thống nhất các khoản chi thiết yếu và không thiết yếu cần đảm bảo nguyên tắc nào dưới đây?",
+            "opts": [
+              "Ưu tiên cho khoản không thiết yếu.",
+              "Dành toàn bộ cho khoản không thiết yếu.",
+              "Dành toàn bộ cho khoản thiết yếu.",
+              "Ưu tiên cho khoản chi tiêu thiết yếu."
+            ],
+            "ans": 3,
+            "exp": "Luôn ưu tiên cho khoản chi tiêu thiết yếu trước."
+          },
+          {
+            "id": 16,
+            "q": "Nội dung nào dưới đây không phải là căn cứ để xây dựng kế hoạch quản lý thu, chi trong gia đình?",
+            "opts": [
+              "Các khoản chi tiêu trong gia đình.",
+              "Các mối quan hệ trong gia đình.",
+              "Mục tiêu tài chính trong gia đình.",
+              "Các nguồn thu nhập trong gia đình."
+            ],
+            "ans": 1,
+            "exp": "Các mối quan hệ trong gia đình không phải căn cứ tài chính để lập kế hoạch."
+          },
+          {
+            "id": 17,
+            "q": "Những khoản chi tiêu nào dưới đây trong gia đình là khoản chi tiêu không thiết yếu?",
+            "opts": [
+              "Chi phí điện nước.",
+              "Chi phí học tập.",
+              "Chi phí xem phim.",
+              "Chi phí ăn, mặc."
+            ],
+            "ans": 2,
+            "exp": "Chi phí xem phim là chi tiêu giải trí (không thiết yếu)."
+          },
+          {
+            "id": 18,
+            "q": "Kế hoạch quản lý thu chi trong gia đình không bao gồm nội dung nào dưới đây?",
+            "opts": [
+              "Xác định mục tiêu tài chính trong gia đình.",
+              "Xác định các nguồn thu nhập trong gia đình.",
+              "Xác định các khoản chi tiêu thiết yếu.",
+              "Xác định kế hoạch thu lợi nhuận kinh doanh."
+            ],
+            "ans": 3,
+            "exp": "Thu lợi nhuận kinh doanh thuộc kế hoạch kinh doanh, không phải thu chi gia đình."
+          },
+          {
+            "id": 19,
+            "q": "Để biết được tình hình tài chính hiện tại từ đó có cơ sở để xây dựng kế hoạch tài chính, mỗi gia đình cần xác định được",
+            "opts": [
+              "các vấn đề sẽ phát sinh sau hôn nhân.",
+              "các nguồn thu nhập trong gia đình.",
+              "các biện pháp thúc đẩy bình đẳng giới.",
+              "các mối quan hệ trong và ngoài gia đình."
+            ],
+            "ans": 1,
+            "exp": "Xác định các nguồn thu nhập giúp biết tình hình tài chính hiện tại."
+          },
+          {
+            "id": 20,
+            "q": "Gia đình bạn B (có 4 thành viên) đặt ra mục tiêu sau 3 tháng mua xe đạp điện, sau 3 năm tích luỹ học đại học, sau 10 năm mua chung cư. Mục tiêu tài chính nào dưới đây không được gia đình bạn B xác định?",
+            "opts": [
+              "Trung hạn.",
+              "Dài hạn.",
+              "Không thời hạn.",
+              "Ngắn hạn."
+            ],
+            "ans": 2,
+            "exp": "Không có mục tiêu tài chính \"không thời hạn\"."
+          }
+        ],
+        "tf": [
+          {
+            "id": 1,
+            "title": "Câu 1: Anh D và chị H lập kế hoạch thu chi",
+            "passage": "Sau khi cưới nhau, anh D và chị H dự định sau 3 năm sẽ mua nhà và ra ở riêng. Vợ chồng anh chị đồng thuận thực hiện kế hoạch quản lí thu, chi bằng sổ theo dõi hằng tháng sau khi bàn bạc thống nhất. Theo đó, vợ chồng chị sẽ dành 50% tổng thu nhập cho chi tiêu thiết yếu; 20% cho dự phòng, tiết kiệm, mua nhà; 30% cho giải trí, giao tiếp xã hội. Sau năm đầu, do có con nhỏ nên anh chị giảm số tiền giải trí để tăng sinh hoạt thiết yếu và mua bảo hiểm an sinh cho con.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Thực hiện kế hoạch thu chi bằng sổ theo dõi hàng tháng là thể hiện việc xác định mục tiêu tài chính trong gia đình.",
+                "ans": false,
+                "exp": "Sai, đây là thực hiện kế hoạch chi tiêu tài chính."
+              },
+              {
+                "key": "b",
+                "text": "Việc tham gia bảo hiểm an sinh cho con mình là biện pháp nhằm tăng nguồn thu nhập cho gia đình.",
+                "ans": false,
+                "exp": "Sai, đây là khoản chi tiêu phục vụ sức khỏe và đề phòng rủi ro."
+              },
+              {
+                "key": "c",
+                "text": "Kể từ khi có con nhỏ, anh D và chị H đã chủ động cắt giảm các khoản chi không thiết yếu là phù hợp.",
+                "ans": true,
+                "exp": "Đúng, giảm chi không thiết yếu để tập trung cho thiết yếu."
+              },
+              {
+                "key": "d",
+                "text": "Anh D và chị H xác định mục tiêu tài chính dài hạn là sau 3 năm kết hôn sẽ mua được nhà là chưa phù hợp.",
+                "ans": false,
+                "exp": "Sai, đã bàn bạc thống nhất, với thời gian 3 năm là phù hợp."
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "title": "Câu 2: Anh T mua nhà cũ cho thuê",
+            "passage": "Khi biết có một căn nhà cũ bán với giá rẻ, anh T liền lên kế hoạch dự trù tài chính, mua lại căn nhà đó để sửa chữa và cho thuê với giá hợp lí. Cách thức này vừa giúp gia đình anh có thêm nguồn thu nhập vừa giữ được tài sản hiện có của anh. Bên cạnh đó, anh T dành một khoản lớn thu nhập cho mục tiêu tiết kiệm, chi tiêu tối thiểu cho sinh hoạt thiết yếu và hạn chế giao tiếp xã hội để tránh các khoản chi không cần thiết.",
+            "items": [
+              {
+                "key": "a",
+                "text": "Việc phân chia các khoản chi tiêu thiết yếu và không thiết yếu của anh T là hoàn toàn phù hợp.",
+                "ans": false,
+                "exp": "Sai, dành quá nhiều cho tiết kiệm trong khi khoản thiết yếu còn quá ít."
+              },
+              {
+                "key": "b",
+                "text": "Hoạt động mua nhà rồi cho thuê lại là khoản thu nhập thụ động trong gia đình.",
+                "ans": true,
+                "exp": "Đúng, không cần dùng sức lao động trực tiếp để đem lại thu nhập."
+              },
+              {
+                "key": "c",
+                "text": "Mua nhà và mua xe đây là các mục tiêu tài chính trong gia đình của anh T.",
+                "ans": true,
+                "exp": "Đúng, đây là các mục tiêu anh T đang hướng tới."
+              },
+              {
+                "key": "d",
+                "text": "Việc hạn chế giao tiếp và không mở rộng quan hệ xã hội nhằm giảm các khoản chi tiêu thiết yếu của anh T là phù hợp.",
+                "ans": false,
+                "exp": "Sai, đây là các khoản chi tiêu không thiết yếu."
+              }
+            ]
+          }
+        ],
+        "numeral": "Chủ đề 6",
+        "icon": "wallet"
+      }
+    ];
+
+
+    // =========================================================================
+    // 3. TRẠNG THÁI & LƯU TRỮ (có phiên bản + kiểm tra an toàn)
+    // =========================================================================
+    const STORAGE_KEY = 'tmr_gdktpl_12d1_v5';
+    const LEGACY_KEYS = ['tmr_gdktpl_12d1_v4', 'thachmora_gdktpl_v3', 'thachmora_gdktpl_v2'];
+    const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+    const REDUCED_MOTION = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+    function defaultState() {
+      return {
+        v: 4,
+        darkMode: !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches),
+        soundEnabled: true,
+        volume: 0.7,
+        focusMode: false,
+        activeTab: 'overview',
+        subTab: 'mcq',
+        mode: 'instant',
+        filterMode: 'all',
+        searchQuery: '',
+        focusedQuestionKey: null,
+        streak: 0,
+        bestStreak: 0,
+        examElapsedSec: 0,
+        mcqOrder: {},
+        mcqAnswers: {},
+        tfAnswers: {},
+        flags: {},
+        wrongCounts: {},
+        submittedParts: {},
+        mock: null,
+        mockHistory: [],
+        bestMock: null,
+        showMobileNav: false,
+        onboarded: false,
+      };
+    }
+    function asMap(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; }
+    function normalizeState(obj) {
+      const s = defaultState();
+      if (!obj || typeof obj !== 'object') return s;
+      const validTabs = ['overview', 'mock'].concat(TOPICS_DATA.map(t => t.id));
+      s.darkMode = !!obj.darkMode;
+      s.soundEnabled = obj.soundEnabled !== false;
+      s.volume = Math.min(1, Math.max(0, Number(obj.volume) || 0.7));
+      s.focusMode = !!obj.focusMode;
+      s.activeTab = validTabs.indexOf(obj.activeTab) !== -1 ? obj.activeTab : 'overview';
+      s.subTab = obj.subTab === 'tf' ? 'tf' : 'mcq';
+      s.mode = obj.mode === 'exam' ? 'exam' : 'instant';
+      s.filterMode = ['all', 'wrong', 'unanswered', 'flagged'].indexOf(obj.filterMode) !== -1 ? obj.filterMode : 'all';
+      s.searchQuery = String(obj.searchQuery || '').slice(0, 120);
+      s.focusedQuestionKey = obj.focusedQuestionKey || null;
+      s.streak = Number(obj.streak) || 0;
+      s.bestStreak = Number(obj.bestStreak) || 0;
+      s.examElapsedSec = Number(obj.examElapsedSec) || 0;
+      s.mcqOrder = asMap(obj.mcqOrder);
+      s.mcqAnswers = asMap(obj.mcqAnswers);
+      s.tfAnswers = asMap(obj.tfAnswers);
+      s.flags = asMap(obj.flags);
+      s.wrongCounts = asMap(obj.wrongCounts);
+      s.submittedParts = asMap(obj.submittedParts);
+      s.mock = obj.mock && Array.isArray(obj.mock.items) && obj.mock.items.length ? obj.mock : null;
+      s.mockHistory = Array.isArray(obj.mockHistory) ? obj.mockHistory.filter(h => h && typeof h === 'object').slice(0, 8) : [];
+      s.bestMock = typeof obj.bestMock === 'number' ? obj.bestMock : null;
+      s.showMobileNav = !!obj.showMobileNav;
+      s.onboarded = !!obj.onboarded;
+      return s;
+    }
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return normalizeState(JSON.parse(raw));
+        // Chuyển thiết lập từ các bản cũ; đáp án cũ không khớp bộ đề nên không giữ lại
+        for (const key of LEGACY_KEYS) {
+          const legacy = localStorage.getItem(key);
+          if (!legacy) continue;
+          const old = JSON.parse(legacy);
+          const s = defaultState();
+          s.darkMode = !!old.darkMode;
+          s.soundEnabled = old.soundEnabled !== false;
+          if (typeof old.volume === 'number') s.volume = Math.min(1, Math.max(0, old.volume));
+          return s;
+        }
+      } catch (e) { /* localStorage không dùng được: chạy theo phiên làm việc */ }
+      return defaultState();
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+    let state = loadState();
+    let pendingConfirm = null;
+    let toastTimer = null;
+    let lastAutoSave = 0;
+
+    // =========================================================================
+    // 4. ÂM THANH PHẢN HỒI (WEB AUDIO API — không cần tệp ngoài)
+    // =========================================================================
+    const SoundEngine = (() => {
+      let ctx = null, master = null;
+      function ready() {
+        if (!state.soundEnabled || state.volume <= 0) return null;
+        try {
+          if (!ctx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return null;
+            ctx = new AC();
+            master = ctx.createGain();
+            master.gain.value = state.volume;
+            master.connect(ctx.destination);
+          }
+          if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+          return ctx;
+        } catch (e) { return null; }
+      }
+      function tone(freq, o) {
+        o = o || {};
+        const c = ready(); if (!c) return;
+        const dur = o.dur || 0.12, type = o.type || 'sine', delay = o.delay || 0, gain = o.gain || 0.1;
+        const t = c.currentTime + delay;
+        const osc = c.createOscillator(), g = c.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, t);
+        if (o.slide) osc.frequency.exponentialRampToValueAtTime(o.slide, t + dur);
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(gain, t + 0.015);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+        osc.connect(g); g.connect(master);
+        osc.start(t); osc.stop(t + dur + 0.05);
+      }
+      function noise(o) {
+        o = o || {};
+        const c = ready(); if (!c) return;
+        const dur = o.dur || 0.08, delay = o.delay || 0, gain = o.gain || 0.05, freq = o.freq || 1600;
+        const t = c.currentTime + delay;
+        const len = Math.max(1, Math.floor(c.sampleRate * dur));
+        const buf = c.createBuffer(1, len, c.sampleRate);
+        const d = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+        const src = c.createBufferSource(); src.buffer = buf;
+        const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 1.4;
+        const g = c.createGain(); g.gain.value = gain;
+        src.connect(f); f.connect(g); g.connect(master);
+        src.start(t);
+      }
+      const LADDER = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51];
+      return {
+        applyVolume() { if (master) master.gain.value = state.volume; },
+        tap() { tone(660, { dur: 0.05, type: 'triangle', gain: 0.045 }); },
+        select() { tone(440, { dur: 0.07, gain: 0.06 }); tone(660, { dur: 0.05, delay: 0.055, gain: 0.045 }); },
+        correct(combo) {
+          const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 2);
+          tone(LADDER[i], { dur: 0.13, gain: 0.1 });
+          tone(LADDER[i + 2], { dur: 0.2, delay: 0.085, gain: 0.09 });
+        },
+        wrong() {
+          tone(220, { dur: 0.2, type: 'sawtooth', gain: 0.045, slide: 150 });
+          tone(110, { dur: 0.16, delay: 0.02, gain: 0.07 });
+        },
+        flag() { tone(988, { dur: 0.06, type: 'triangle', gain: 0.06 }); },
+        unflag() { tone(740, { dur: 0.06, type: 'triangle', gain: 0.05 }); },
+        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.16, type: 'triangle', delay: i * 0.07, gain: 0.08 })); },
+        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.2, delay: i * 0.08, gain: 0.09 })); },
+        complete() {
+          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.26, type: 'triangle', delay: i * 0.09, gain: 0.09 }));
+          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.016 });
+        },
+        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.05 }); },
+        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.2, type: 'sawtooth', delay: i * 0.24, gain: 0.05 })); },
+        tab() { noise({ dur: 0.08, freq: 900, gain: 0.025 }); tone(520, { dur: 0.06, delay: 0.03, gain: 0.04 }); },
+        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.04 })); },
+        reset() { tone(620, { dur: 0.28, type: 'triangle', gain: 0.06, slide: 200 }); },
+        dialog() { tone(330, { dur: 0.06, gain: 0.045 }); },
+      };
+    })();
+
+    // =========================================================================
+    // 5. THỐNG KÊ & TÍNH ĐIỂM
+    // =========================================================================
+    function getTopic(id) { return TOPICS_DATA.find(t => t.id === id) || TOPICS_DATA[0]; }
+    function mcqKey(topicId, qId) { return topicId + '_' + qId; }
+    function tfKey(topicId, pId, k) { return topicId + '_' + pId + '_' + k; }
+    function getMcqOrder(topic) {
+      const ex = state.mcqOrder[topic.id];
+      if (Array.isArray(ex) && ex.length === topic.mcq.length) return ex;
+      const order = topic.mcq.map(q => q.id);
+      state.mcqOrder[topic.id] = order;
+      return order;
+    }
+    function getTopicStats(topic) {
+      let mcqAnswered = 0, mcqCorrect = 0, mcqFlagged = 0;
+      topic.mcq.forEach(q => {
+        const k = mcqKey(topic.id, q.id);
+        if (state.flags[k]) mcqFlagged++;
+        const val = state.mcqAnswers[k];
+        if (val !== undefined) { mcqAnswered++; if (val === q.ans) mcqCorrect++; }
+      });
+      let tfAnswered = 0, tfCorrect = 0, tfTotal = 0, tfFlagged = 0;
+      topic.tf.forEach(p => p.items.forEach(it => {
+        tfTotal++;
+        const k = tfKey(topic.id, p.id, it.key);
+        if (state.flags[k]) tfFlagged++;
+        const val = state.tfAnswers[k];
+        if (val !== undefined) { tfAnswered++; if (val === it.ans) tfCorrect++; }
+      }));
+      const mcqTotal = topic.mcq.length;
+      const totalItems = mcqTotal + tfTotal;
+      const totalAnswered = mcqAnswered + tfAnswered;
+      const totalCorrect = mcqCorrect + tfCorrect;
+      return {
+        mcqAnswered, mcqCorrect, mcqTotal,
+        mcqPct: mcqTotal ? Math.round(mcqCorrect / mcqTotal * 100) : 0,
+        tfAnswered, tfCorrect, tfTotal,
+        tfPct: tfTotal ? Math.round(tfCorrect / tfTotal * 100) : 0,
+        flagged: mcqFlagged + tfFlagged,
+        totalAnswered, totalCorrect, totalItems,
+        pct: totalItems ? Math.round(totalCorrect / totalItems * 100) : 0,
+      };
+    }
+    function getGlobalStats() {
+      let totalItems = 0, totalAnswered = 0, totalCorrect = 0, flagged = 0;
+      TOPICS_DATA.forEach(t => {
+        const s = getTopicStats(t);
+        totalItems += s.totalItems; totalAnswered += s.totalAnswered;
+        totalCorrect += s.totalCorrect; flagged += s.flagged;
+      });
+      return {
+        totalItems, totalAnswered, totalCorrect, flagged,
+        donePct: totalItems ? Math.round(totalAnswered / totalItems * 100) : 0,
+        accPct: totalItems ? Math.round(totalCorrect / totalItems * 100) : 0,
+      };
+    }
+    function getMastery(pct, answered, total) {
+      if (answered === 0) return { label: 'Chưa bắt đầu', cls: 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300' };
+      if (pct >= 90 && answered === total) return { label: 'Thành thạo', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' };
+      if (pct >= 75) return { label: 'Vững vàng', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' };
+      if (pct >= 50) return { label: 'Đang tiến bộ', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' };
+      return { label: 'Cần rèn thêm', cls: 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300' };
+    }
+    function isPartRevealed(topicId, part) {
+      return state.mode === 'instant' || !!state.submittedParts[topicId + '_' + part];
+    }
+    function findMcq(topicId, qId) {
+      return getTopic(topicId).mcq.find(q => q.id === Number(qId));
+    }
+    function noAccent(s) {
+      return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    }
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    }
+    function handleStreak(ok) {
+      if (ok) {
+        state.streak++;
+        if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+        SoundEngine.correct(state.streak);
+        if (state.streak > 0 && state.streak % 5 === 0) {
+          SoundEngine.milestone();
+          showToast('Chuỗi ' + state.streak + ' câu đúng liên tiếp! Giữ phong độ.', 'success', 'flame');
+        }
+      } else {
+        state.streak = 0;
+        SoundEngine.wrong();
+      }
+      const sv = byId('streakValue'); if (sv) sv.textContent = state.streak;
+    }
+
+    // =========================================================================
+    // 6. HIỆU ỨNG: THÔNG BÁO, HỘP XÁC NHẬN, HOA GIẤY
+    // =========================================================================
+    const TOAST_STYLES = {
+      success: 'bg-pine-50 dark:bg-pine-900/40 border-pine-300 dark:border-pine-800 text-pine-800 dark:text-pine-200',
+      error: 'bg-clay-50 dark:bg-clay-800/30 border-clay-300 dark:border-clay-800 text-clay-800 dark:text-clay-200',
+      warn: 'bg-brass-50 dark:bg-brass-800/30 border-brass-300 dark:border-brass-800 text-brass-800 dark:text-brass-200',
+      info: 'bg-ink-100 dark:bg-ink-800 border-ink-300 dark:border-ink-700 text-ink-800 dark:text-ink-100',
+    };
+    const TOAST_ICONS = { success: 'check', error: 'alert', warn: 'alert', info: 'info' };
+    function showToast(msg, type, iconName) {
+      const el = byId('toastBanner');
+      if (!el) return;
+      type = TOAST_STYLES[type] ? type : 'info';
+      byId('toastIcon').innerHTML = ic(iconName || TOAST_ICONS[type], 'w-5 h-5');
+      byId('toastText').innerHTML = msg;
+      el.className = 'mb-4 px-4 py-3 rounded-xl border text-sm font-medium flex items-start gap-2.5 fade-slide ' + TOAST_STYLES[type];
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 5200);
+    }
+    function hideToast() { const el = byId('toastBanner'); if (el) el.classList.add('hidden'); }
+    function openConfirm(title, message, onOk, okLabel) {
+      byId('confirmTitle').textContent = title;
+      byId('confirmMessage').textContent = message;
+      byId('confirmOkBtn').textContent = okLabel || 'Đồng ý';
+      pendingConfirm = onOk;
+      SoundEngine.dialog();
+      const dlg = byId('confirmModal');
+      try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); }
+    }
+    function closeConfirm() {
+      pendingConfirm = null;
+      const dlg = byId('confirmModal');
+      try { dlg.close(); } catch (e) {}
+      dlg.removeAttribute('open');
+    }
+    function toggleHelp(force) {
+      const dlg = byId('helpModal');
+      const isOpen = dlg.hasAttribute('open');
+      const shouldOpen = force !== undefined ? force : !isOpen;
+      if (shouldOpen) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
+      else { try { dlg.close(); } catch (e) {} dlg.removeAttribute('open'); }
+    }
+    function triggerConfetti() {
+      if (REDUCED_MOTION) return;
+      const canvas = byId('confettiCanvas');
+      const c2d = canvas.getContext('2d');
+      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+      const colors = ['#27754e', '#3a9163', '#bd8527', '#ddbd72', '#bd5734', '#1d7a8c'];
+      const parts = [];
+      for (let i = 0; i < 150; i++) {
+        parts.push({
+          x: Math.random() * canvas.width, y: Math.random() * -canvas.height * 0.5,
+          w: 5 + Math.random() * 6, h: 4 + Math.random() * 6,
+          color: colors[(Math.random() * colors.length) | 0],
+          vx: (Math.random() - 0.5) * 3.2, vy: 2.6 + Math.random() * 3.6,
+          rot: Math.random() * 360, vr: (Math.random() - 0.5) * 12,
+          round: Math.random() < 0.3, sway: Math.random() * Math.PI * 2,
+        });
+      }
+      let frames = 0;
+      (function frame() {
+        c2d.clearRect(0, 0, canvas.width, canvas.height);
+        parts.forEach(p => {
+          p.x += p.vx + Math.sin(p.sway + frames * 0.05) * 0.6;
+          p.y += p.vy; p.rot += p.vr;
+          c2d.save(); c2d.translate(p.x, p.y); c2d.rotate(p.rot * Math.PI / 180);
+          c2d.fillStyle = p.color;
+          if (p.round) { c2d.beginPath(); c2d.arc(0, 0, p.w / 2, 0, Math.PI * 2); c2d.fill(); }
+          else c2d.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          c2d.restore();
+        });
+        if (++frames < 170) requestAnimationFrame(frame);
+        else c2d.clearRect(0, 0, canvas.width, canvas.height);
+      })();
+    }
+
+    // =========================================================================
+    // 7. THI THỬ NGẪU NHIÊN
+    // =========================================================================
+    let mockCfg = { count: 20, minutes: 10, topics: { cd3: true, cd4: true, cd5: true, cd6: true } };
+    function shuffleArr(arr) {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      return arr;
+    }
+    function mockStart() {
+      const pool = [];
+      TOPICS_DATA.forEach(t => { if (mockCfg.topics[t.id]) t.mcq.forEach(q => pool.push({ t: t.id, id: q.id })); });
+      if (!pool.length) { showToast('Hãy chọn ít nhất một chủ đề để lấy đề.', 'warn'); return; }
+      shuffleArr(pool);
+      const items = pool.slice(0, Math.min(mockCfg.count, pool.length));
+      state.mock = {
+        items, answers: {}, cursor: 0,
+        durationSec: mockCfg.minutes * 60,
+        remaining: mockCfg.minutes * 60,
+        elapsed: 0, submitted: false, reason: '', startedAt: Date.now(), result: null,
+      };
+      saveState();
+      SoundEngine.submit();
+      render();
+    }
+    function mockAnswer(i, idx) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.answers[i] = idx;
+      SoundEngine.select();
+      saveState();
+      render(true);
+    }
+    function mockGoto(i) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.cursor = Math.max(0, Math.min(m.items.length - 1, i));
+      saveState();
+      render(true);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function mockSubmit(reason) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.submitted = true;
+      m.reason = reason || 'manual';
+      let correct = 0;
+      const byTopic = {};
+      m.items.forEach((it, i) => {
+        const q = findMcq(it.t, it.id);
+        const ok = m.answers[i] !== undefined && m.answers[i] === q.ans;
+        if (ok) correct++;
+        if (!byTopic[it.t]) byTopic[it.t] = { c: 0, t: 0 };
+        byTopic[it.t].t++;
+        if (ok) byTopic[it.t].c++;
+      });
+      const pct = Math.round((correct / m.items.length) * 100);
+      m.result = { correct, total: m.items.length, pct, byTopic };
+      state.mockHistory.unshift({ d: Date.now(), c: correct, t: m.items.length, p: pct, s: m.elapsed });
+      state.mockHistory = state.mockHistory.slice(0, 8);
+      if (state.bestMock === null || pct > state.bestMock) state.bestMock = pct;
+      saveState();
+      render();
+      if (pct >= 80) { triggerConfetti(); SoundEngine.complete(); }
+      else SoundEngine.submit();
+    }
+    function mockExit() {
+      openConfirm('Thoát bài thi thử?', 'Tiến trình bài thi hiện tại sẽ không được lưu lại.', () => {
+        state.mock = null;
+        saveState();
+        SoundEngine.reset();
+        render();
+      }, 'Thoát');
+    }
+    function updateTimerPill() {
+      const wrap = byId('timerWrap');
+      if (!wrap) return;
+      const show = state.mode === 'exam' && state.activeTab !== 'mock';
+      wrap.classList.toggle('hidden', !show);
+      if (!show) return;
+      byId('timerIcon').innerHTML = ic('timer', 'w-3.5 h-3.5');
+      byId('timerValue').textContent = formatTime(state.examElapsedSec);
+    }
+
+    // =========================================================================
+    // 8. RENDER GIAO DIỆN
+    // =========================================================================
+    function applyTheme() { document.documentElement.classList.toggle('dark', !!state.darkMode); }
+    function escapeAttr(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+    function emptyNote(text) {
+      return '<div class="card p-8 text-center text-sm text-ink-500 dark:text-ink-400 flex flex-col items-center gap-3">' + ic('badge', 'w-8 h-8 text-pine-400') + '<span>' + text + '</span></div>';
+    }
+    function segBtn(action, val, active, label) {
+      return '<button type="button" data-action="' + action + '" data-val="' + val + '" class="seg border ' +
+        (active ? 'bg-teal-700 text-white border-teal-700' : 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-teal-500') + '">' + label + '</button>';
+    }
+
+    function render(preserveScroll) {
+      const y = window.scrollY;
+      applyTheme();
+      renderHeaderControls();
+      renderMainTabs();
+      const gs = getGlobalStats();
+      byId('globalProgressBar').style.width = gs.donePct + '%';
+      const view = byId('appView');
+      if (state.activeTab === 'overview') view.innerHTML = renderOverview();
+      else if (state.activeTab === 'mock') view.innerHTML = renderMock();
+      else view.innerHTML = renderTopicView(getTopic(state.activeTab));
+      if (!preserveScroll) {
+        view.classList.remove('fade-slide');
+        void view.offsetWidth;
+        view.classList.add('fade-slide');
+        window.scrollTo({ top: 0 });
+      } else {
+        window.scrollTo(0, y);
+      }
+      if (state.activeTab !== 'overview' && state.activeTab !== 'mock' && state.searchQuery) applySearch(state.searchQuery, true);
+      updateFocusClasses();
+      if (state.activeTab !== 'overview' && state.activeTab !== 'mock') computeFocusedCard();
+    }
+
+    function renderHeaderControls() {
+      const inst = byId('modeInstantBtn'), exam = byId('modeExamBtn');
+      const activeCls = 'seg bg-white dark:bg-ink-900 text-pine-700 dark:text-pine-300 shadow-sm';
+      const idleCls = 'seg text-ink-500 dark:text-ink-300 hover:text-ink-900 dark:hover:text-ink-100';
+      inst.className = state.mode === 'instant' ? activeCls : idleCls;
+      exam.className = state.mode === 'exam' ? activeCls : idleCls;
+
+      byId('streakValue').textContent = state.streak;
+      byId('soundOnIcon').classList.toggle('hidden', !state.soundEnabled);
+      byId('soundOffIcon').classList.toggle('hidden', state.soundEnabled);
+      const vr = byId('volumeRange');
+      if (vr) vr.value = String(Math.round(state.volume * 100));
+      const vl = byId('volLabel');
+      if (vl) vl.textContent = Math.round(state.volume * 100) + '%';
+      const mb = byId('muteBtn');
+      if (mb) mb.innerHTML = ic(state.soundEnabled ? 'volumeOff' : 'volume', 'w-3.5 h-3.5') + (state.soundEnabled ? 'Tắt tiếng' : 'Bật tiếng');
+
+      const fb = byId('focusToggleBtn');
+      fb.classList.toggle('ring-2', state.focusMode);
+      fb.classList.toggle('ring-pine-500', state.focusMode);
+      fb.classList.toggle('text-pine-600', state.focusMode);
+      fb.classList.toggle('dark:text-pine-400', state.focusMode);
+      byId('mainTabs').classList.toggle('hidden', state.focusMode);
+      updateTimerPill();
+    }
+
+    function renderMainTabs() {
+      const nav = byId('mainTabs');
+      const gs = getGlobalStats();
+      const tabs = [{ id: 'overview', label: 'Tổng quan', icon: 'gauge', badge: gs.donePct + '%' }]
+        .concat(TOPICS_DATA.map(t => {
+          const s = getTopicStats(t);
+          return { id: t.id, label: t.shortTitle, icon: t.icon, badge: s.totalAnswered + '/' + s.totalItems };
+        }))
+        .concat([{ id: 'mock', label: 'Thi thử', icon: 'timer', badge: state.mock && !state.mock.submitted ? 'vào thi' : (state.bestMock !== null ? state.bestMock + '%' : 'mới') }]);
+      nav.innerHTML = tabs.map(tab => {
+        const active = state.activeTab === tab.id;
+        return '<button type="button" data-action="set-tab" data-tab="' + tab.id + '" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ' +
+          (active ? 'bg-pine-700 text-white border-pine-700 shadow-sm' : 'bg-white dark:bg-ink-900 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-pine-400 hover:text-pine-700 dark:hover:text-pine-300') + '">' +
+          ic(tab.icon, 'w-3.5 h-3.5') + '<span>' + tab.label + '</span>' +
+          '<span class="px-1.5 py-0.5 rounded-md text-[10px] font-mono font-bold ' + (active ? 'bg-white/20 text-white' : 'bg-ink-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300') + '">' + tab.badge + '</span></button>';
+      }).join('');
+    }
+
+    function computeBadges() {
+      const gs = getGlobalStats();
+      const doneTopic = TOPICS_DATA.some(t => { const s = getTopicStats(t); return s.totalItems > 0 && s.totalAnswered === s.totalItems; });
+      const perfectTopic = TOPICS_DATA.some(t => { const s = getTopicStats(t); return s.totalItems > 0 && s.totalCorrect === s.totalItems; });
+      return [
+        { icon: 'play', name: 'Nước rút đầu tiên', desc: 'Trả lời câu hỏi đầu tiên', ok: gs.totalAnswered >= 1 },
+        { icon: 'flame', name: 'Chuỗi 10', desc: 'Đạt 10 câu đúng liên tiếp', ok: state.bestStreak >= 10 },
+        { icon: 'check', name: 'Hoàn thành chủ đề', desc: 'Làm hết câu của một chủ đề', ok: doneTopic },
+        { icon: 'star', name: 'Tuyệt đối', desc: 'Một chủ đề đúng 100%', ok: perfectTopic },
+        { icon: 'trophy', name: 'Thí sinh', desc: 'Hoàn thành một bài thi thử', ok: state.mockHistory.length > 0 },
+        { icon: 'target', name: 'Mũi nhọn', desc: 'Thi thử đạt từ 80% trở lên', ok: state.bestMock !== null && state.bestMock >= 80 },
+      ];
+    }
+    function questionLabelFromKey(key) {
+      const parts = key.split('_');
+      const t = getTopic(parts[0]);
+      if (parts.length === 2) {
+        const idx = getMcqOrder(t).indexOf(Number(parts[1]));
+        return t.shortTitle + ' · Câu ' + (idx >= 0 ? idx + 1 : parts[1]);
+      }
+      return t.shortTitle + ' · Ý ' + parts[1] + parts[2];
+    }
+    function renderOverview() {
+      const gs = getGlobalStats();
+      const mastery = getMastery(gs.accPct, gs.totalAnswered, gs.totalItems);
+      const radius = 54, C = 2 * Math.PI * radius;
+      const dash = C - (gs.accPct / 100) * C;
+      const totalMcq = TOPICS_DATA.reduce((n, t) => n + t.mcq.length, 0);
+      const totalTf = TOPICS_DATA.reduce((n, t) => n + t.tf.reduce((m, p) => m + p.items.length, 0), 0);
+
+      const weakest = (() => {
+        let worst = null;
+        TOPICS_DATA.forEach(t => {
+          const s = getTopicStats(t);
+          if (s.totalAnswered > 0 && (!worst || s.pct < worst.s.pct)) worst = { t: t, s: s };
+        });
+        return worst;
+      })();
+      const hardQuestions = Object.keys(state.wrongCounts)
+        .map(k => ({ k: k, w: state.wrongCounts[k] }))
+        .sort((a, b) => b.w - a.w).slice(0, 3);
+
+      const hintBody = gs.totalAnswered === 0
+        ? '<p class="text-sm text-ink-500 dark:text-ink-400 leading-relaxed">Chưa có dữ liệu — làm vài câu, Thạch Mô Ra sẽ chỉ ra chủ đề cần ưu tiên và những câu bạn hay sai nhất.</p>'
+        : (weakest ? '<div class="flex items-start gap-2.5 text-sm leading-relaxed"><span class="text-brass-500 mt-0.5">' + ic('target', 'w-4 h-4') + '</span><p class="flex-1"><strong>' + weakest.t.shortTitle + ' — ' + weakest.t.subtitle + '</strong> đang <strong class="font-mono">' + weakest.s.pct + '%</strong> chính xác, thấp nhất trong 4 chủ đề. <button type="button" data-action="jump-topic" data-topic="' + weakest.t.id + '" data-sub="mcq" class="underline font-semibold text-pine-700 dark:text-pine-300 cursor-pointer">Ôn ngay</button></p></div>' : '') +
+          (hardQuestions.length ? '<div class="mt-3 pt-3 border-t border-ink-100 dark:border-ink-800"><div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Câu bạn hay sai nhất</div><div class="flex flex-wrap gap-2">' +
+            hardQuestions.map(h => '<button type="button" data-action="jump-question" data-key="' + h.k + '" class="chip bg-clay-50 dark:bg-clay-800/30 border border-clay-200 dark:border-clay-800 text-clay-700 dark:text-clay-300 cursor-pointer">' + ic('x', 'w-3 h-3') + questionLabelFromKey(h.k) + ' · sai ' + h.w + ' lần</button>').join('') + '</div></div>' : '');
+
+      const badges = computeBadges();
+      const badgeHtml = '<div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-3">' + badges.map(b =>
+        '<div title="' + b.desc + '" class="flex items-center gap-2 p-2.5 rounded-xl border text-xs ' +
+        (b.ok ? 'border-pine-200 dark:border-pine-800 bg-pine-50 dark:bg-pine-900/30 text-pine-800 dark:text-pine-200' : 'border-ink-200 dark:border-ink-800 text-ink-400 dark:text-ink-500 opacity-75') + '">' +
+        ic(b.icon, 'w-4 h-4 shrink-0') + '<span class="font-semibold leading-tight">' + b.name + '</span></div>').join('') + '</div>';
+
+      const hero = `
+      <section class="card relative overflow-hidden p-6 sm:p-8 mb-5">
+        <div class="absolute -right-20 -top-24 w-72 h-72 rounded-full bg-pine-100/70 dark:bg-pine-900/20" aria-hidden="true"></div>
+        <div class="absolute right-6 bottom-4 text-pine-800/10 dark:text-pine-300/10 hidden md:block" aria-hidden="true">${ic('scale', 'w-40 h-40')}</div>
+        <div class="relative flex flex-col lg:flex-row lg:items-center gap-6">
+          <div class="flex-1 min-w-0">
+            <p class="eyebrow mb-3">${ic('bookOpen', 'w-3.5 h-3.5')} GDKT &amp; PL 12 · Chủ đề 3 – 6 · Lớp 12D1</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink-900 dark:text-white leading-tight">Chinh phục trọn bộ ${gs.totalItems} câu hỏi</h2>
+            <p class="mt-2.5 text-sm text-ink-600 dark:text-ink-300 leading-relaxed max-w-xl">Bộ đề gốc của lớp gồm ${totalMcq} câu trắc nghiệm và ${totalTf} ý Đúng/Sai (8 đoạn), kèm chế độ thi, thi thử ngẫu nhiên, âm thanh phản hồi, đánh dấu xem lại và phím tắt. Tiến độ được lưu tự động ngay trên máy này.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <button type="button" data-action="quick-start" class="btn-primary">${ic('play', 'w-4 h-4')} Bắt đầu ôn tập</button>
+              <button type="button" data-action="review-wrong" class="btn-brass">${ic('target', 'w-4 h-4')} Ôn câu sai nhanh</button>
+              <button type="button" data-action="go-mock" class="btn-outline">${ic('timer', 'w-4 h-4')} Thi thử ngẫu nhiên</button>
+            </div>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              <button type="button" data-action="export-json" class="btn-ghost !px-2.5 !py-1.5">${ic('download', 'w-3.5 h-3.5')} Xuất tiến độ</button>
+              <label class="btn-ghost !px-2.5 !py-1.5 cursor-pointer">${ic('upload', 'w-3.5 h-3.5')} Nhập tiến độ<input id="importJsonInput" type="file" accept="application/json" class="hidden" /></label>
+              <button type="button" data-action="reset-all" class="btn-ghost !px-2.5 !py-1.5 !text-clay-600 dark:!text-clay-300">${ic('reset', 'w-3.5 h-3.5')} Đặt lại toàn bộ</button>
+            </div>
+          </div>
+          <div class="shrink-0 flex items-center gap-5 bg-pine-50/80 dark:bg-pine-900/25 border border-pine-100 dark:border-pine-800/60 rounded-2xl p-4 sm:p-5">
+            <div class="relative w-28 h-28 sm:w-32 sm:h-32">
+              <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="60" r="${radius}" fill="none" class="stroke-pine-100 dark:stroke-pine-900" stroke-width="10" />
+                <circle cx="60" cy="60" r="${radius}" fill="none" class="stroke-pine-500" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${dash}" />
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span class="text-2xl font-extrabold font-mono text-ink-900 dark:text-white">${gs.accPct}%</span>
+                <span class="text-[11px] text-ink-500 dark:text-ink-400">chính xác</span>
+              </div>
+            </div>
+            <div class="space-y-2 text-xs sm:text-sm">
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('check', 'w-4 h-4 text-pine-500')} Đã làm <strong class="font-mono">${gs.totalAnswered}/${gs.totalItems}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('star', 'w-4 h-4 text-pine-500')} Đúng <strong class="font-mono text-pine-600 dark:text-pine-400">${gs.totalCorrect}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('flame', 'w-4 h-4 text-brass-500')} Chuỗi kỷ lục <strong class="font-mono text-brass-600 dark:text-brass-400">${state.bestStreak}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('trophy', 'w-4 h-4 text-brass-500')} Thi thử cao nhất <strong class="font-mono">${state.bestMock !== null ? state.bestMock + '%' : '—'}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('bookmark', 'w-4 h-4 text-brass-500')} Đã đánh dấu <strong class="font-mono">${gs.flagged}</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>`;
+
+      const midGrid = `
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5">
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('bulb', 'w-4 h-4 text-brass-500')} Gợi ý cho bạn</h3>
+          <div class="mt-3">${hintBody}</div>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('award', 'w-4 h-4 text-pine-600 dark:text-pine-400')} Huy hiệu <span class="font-sans text-xs font-normal text-ink-400">${badges.filter(b => b.ok).length}/${badges.length}</span></h3>
+          ${badgeHtml}
+        </div>
+      </section>`;
+
+      const topicCards = TOPICS_DATA.map(t => {
+        const s = getTopicStats(t);
+        const donePct = s.totalItems ? Math.round(s.totalAnswered / s.totalItems * 100) : 0;
+        const m2 = getMastery(s.pct, s.totalAnswered, s.totalItems);
+        return `
+        <article class="card p-5 flex flex-col gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${t.color} text-white flex items-center justify-center shrink-0 shadow-sm">${ic(t.icon, 'w-5 h-5')}</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ink-400">${t.numeral}</span>
+                <span class="chip ${m2.cls}">${m2.label}</span>
+                ${s.flagged ? '<span class="chip bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300" title="Số câu đã đánh dấu xem lại">' + ic('bookmark', 'w-3 h-3') + s.flagged + '</span>' : ''}
+              </div>
+              <h3 class="font-serif font-bold text-lg leading-snug mt-0.5 text-ink-900 dark:text-white">${t.subtitle}</h3>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="text-2xl font-extrabold font-mono ${s.pct >= 80 ? 'text-pine-600 dark:text-pine-400' : s.pct >= 50 ? 'text-brass-600 dark:text-brass-400' : 'text-ink-600 dark:text-ink-300'}">${s.pct}%</div>
+              <div class="text-[11px] text-ink-400">điểm đúng</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/60 border border-ink-100 dark:border-ink-800">
+              <div class="text-ink-500 dark:text-ink-400">Trắc nghiệm</div>
+              <div class="font-bold mt-0.5 text-ink-900 dark:text-white">${s.mcqCorrect}/${s.mcqTotal} đúng <span class="font-normal text-ink-400">(${s.mcqAnswered} làm)</span></div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/60 border border-ink-100 dark:border-ink-800">
+              <div class="text-ink-500 dark:text-ink-400">Đúng / Sai</div>
+              <div class="font-bold mt-0.5 text-ink-900 dark:text-white">${s.tfCorrect}/${s.tfTotal} đúng <span class="font-normal text-ink-400">(${s.tfAnswered} làm)</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-ink-500 dark:text-ink-400 mb-1"><span>Tiến độ hoàn thành</span><span class="font-mono font-semibold">${donePct}% · ${s.totalAnswered}/${s.totalItems}</span></div>
+            <div class="h-2 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full rounded-full bg-gradient-to-r ${t.color} transition-all duration-500" style="width:${donePct}%"></div></div>
+          </div>
+          <div class="flex gap-2 pt-3 border-t border-ink-100 dark:border-ink-800">
+            <button type="button" data-action="jump-topic" data-topic="${t.id}" data-sub="mcq" class="btn-outline flex-1">${ic('list', 'w-4 h-4')} Trắc nghiệm (${t.mcq.length})</button>
+            <button type="button" data-action="jump-topic" data-topic="${t.id}" data-sub="tf" class="btn-outline flex-1">${ic('fileText', 'w-4 h-4')} Đúng / Sai (${t.tf.length * 4} ý)</button>
+          </div>
+        </article>`;
+      }).join('');
+
+      return hero + midGrid + '<section class="grid grid-cols-1 md:grid-cols-2 gap-4">' + topicCards + '</section>';
+    }
+
+    function renderTopicView(topic) {
+      const s = getTopicStats(topic);
+      const isMcq = state.subTab === 'mcq';
+      const revealed = isPartRevealed(topic.id, state.subTab);
+      const order = getMcqOrder(topic);
+      const orderedQs = order.map(id => topic.mcq.find(q => q.id === id)).filter(Boolean);
+
+      const counts = { all: 0, unanswered: 0, wrong: 0, flagged: 0 };
+      if (isMcq) {
+        orderedQs.forEach(q => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          counts.all++;
+          if (val === undefined) counts.unanswered++;
+          else if (val !== q.ans) counts.wrong++;
+          if (state.flags[key]) counts.flagged++;
+        });
+      } else {
+        topic.tf.forEach(p => p.items.forEach(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          counts.all++;
+          if (val === undefined) counts.unanswered++;
+          else if (val !== it.ans) counts.wrong++;
+          if (state.flags[key]) counts.flagged++;
+        }));
+      }
+
+      let contentHtml = '';
+      let navigatorHtml = '';
+
+      if (isMcq) {
+        navigatorHtml = orderedQs.map((q, idx) => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          const answered = val !== undefined;
+          const correct = answered && val === q.ans;
+          const flagged = !!state.flags[key];
+          let cls = 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700';
+          if (revealed && answered) cls = correct ? 'bg-pine-600 text-white border-pine-600' : 'bg-clay-600 text-white border-clay-600';
+          else if (answered) cls = 'bg-ink-700 dark:bg-ink-300 text-white dark:text-ink-900 border-ink-700 dark:border-ink-300';
+          return '<button type="button" data-action="nav-jump" data-target="mcq-card-' + q.id + '" title="Câu ' + (idx + 1) + '" class="navcell ' + cls + '">' + (idx + 1) + (flagged ? '<span class="flagdot"></span>' : '') + '</button>';
+        }).join('');
+
+        const filtered = orderedQs.filter(q => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          if (state.filterMode === 'wrong') return val !== undefined && val !== q.ans;
+          if (state.filterMode === 'unanswered') return val === undefined;
+          if (state.filterMode === 'flagged') return !!state.flags[key];
+          return true;
+        });
+
+        contentHtml = filtered.length ? filtered.map(q => {
+          const displayIndex = orderedQs.findIndex(x => x.id === q.id) + 1;
+          const key = mcqKey(topic.id, q.id);
+          const chosen = state.mcqAnswers[key];
+          const answered = chosen !== undefined;
+          const isCorrect = answered && chosen === q.ans;
+          const flagged = !!state.flags[key];
+          const searchAttr = noAccent(q.q + ' ' + q.opts.join(' '));
+
+          const optsHtml = q.opts.map((opt, idx) => {
+            let cls = 'bg-white dark:bg-ink-800/60 border-ink-200 dark:border-ink-700 hover:border-pine-400 hover:bg-pine-50/50 dark:hover:bg-pine-900/20';
+            let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300';
+            if (revealed && answered) {
+              if (idx === q.ans) { cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold pop-in'; badge = 'bg-pine-600 text-white'; }
+              else if (idx === chosen) { cls = 'bg-clay-50 dark:bg-clay-800/25 border-clay-500 text-clay-900 dark:text-clay-100 shake-x'; badge = 'bg-clay-600 text-white'; }
+            } else if (idx === chosen) {
+              cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold';
+              badge = 'bg-pine-600 text-white';
+            }
+            let tail = '';
+            if (revealed && answered && idx === q.ans) tail = ic('check', 'w-4 h-4 text-pine-600 dark:text-pine-300 shrink-0 mt-0.5');
+            else if (revealed && answered && idx === chosen) tail = ic('x', 'w-4 h-4 text-clay-600 dark:text-clay-300 shrink-0 mt-0.5');
+            return '<button type="button" data-action="mcq-answer" data-key="' + key + '" data-idx="' + idx + '" class="optbtn ' + cls + '">' +
+              '<span class="w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ' + badge + '">' + OPTION_LABELS[idx] + '</span>' +
+              '<span class="flex-1 text-sm leading-relaxed">' + opt + '</span>' + tail + '</button>';
+          }).join('');
+
+          const expHtml = revealed && answered ? `
+            <div class="mt-3 p-3.5 rounded-xl border text-xs sm:text-sm leading-relaxed fade-slide ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+              <span class="font-bold inline-flex items-center gap-1.5 flex-wrap">${isCorrect ? ic('check', 'w-4 h-4') + ' Chính xác!' : ic('x', 'w-4 h-4') + ' Chưa đúng — đáp án đúng: ' + OPTION_LABELS[q.ans] + '.'}</span>
+              <span class="ml-1">${q.exp}</span>
+            </div>` : '';
+
+          return `
+          <article id="mcq-card-${q.id}" data-key="${key}" data-search="${searchAttr}" class="q-card q-unit scroll-mt-44 bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl p-4 sm:p-5 shadow-card">
+            <div class="flex items-start justify-between gap-2.5">
+              <h3 class="flex-1 text-sm sm:text-[15px] font-medium text-ink-900 dark:text-white leading-relaxed flex items-start">
+                <span class="qnum">${displayIndex}</span><span>${q.q}</span>
+              </h3>
+              <div class="flex flex-col items-end gap-1.5 shrink-0">
+                ${revealed && answered ? '<span class="chip ' + (isCorrect ? 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' : 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300') + '">' + (isCorrect ? 'Đúng' : 'Sai') + '</span>' : ''}
+                <button type="button" data-action="toggle-flag" data-key="${key}" title="${flagged ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'} (phím M)" class="w-8 h-8 rounded-lg border flex items-center justify-center cursor-pointer transition ${flagged ? 'bg-brass-100 dark:bg-brass-800/40 border-brass-400 text-brass-600 dark:text-brass-300' : 'bg-white dark:bg-ink-800 border-ink-200 dark:border-ink-700 text-ink-400 hover:text-brass-500'}">${ic('bookmark', 'w-4 h-4')}</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 mt-3.5">${optsHtml}</div>
+            ${expHtml}
+          </article>`;
+        }).join('') : emptyNote('Không có câu nào khớp bộ lọc hiện tại. Thử đổi bộ lọc hoặc từ khóa tìm kiếm nhé.');
+      } else {
+        const navItems = [];
+        topic.tf.forEach(p => p.items.forEach(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          const answered = val !== undefined;
+          const correct = answered && val === it.ans;
+          const flagged = !!state.flags[key];
+          let cls = 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700';
+          if (revealed && answered) cls = correct ? 'bg-pine-600 text-white border-pine-600' : 'bg-clay-600 text-white border-clay-600';
+          else if (answered) cls = 'bg-ink-700 dark:bg-ink-300 text-white dark:text-ink-900 border-ink-700 dark:border-ink-300';
+          navItems.push('<button type="button" data-action="nav-jump" data-target="tf-card-' + p.id + '" title="Ý ' + p.id + it.key + '" class="navcell ' + cls + '">' + p.id + it.key + (flagged ? '<span class="flagdot"></span>' : '') + '</button>');
+        }));
+        navigatorHtml = navItems.join('');
+
+        const filteredPassages = topic.tf.filter(p => p.items.some(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          if (state.filterMode === 'wrong') return val !== undefined && val !== it.ans;
+          if (state.filterMode === 'unanswered') return val === undefined;
+          if (state.filterMode === 'flagged') return !!state.flags[key];
+          return true;
+        }));
+
+        contentHtml = filteredPassages.length ? filteredPassages.map(p => {
+          const searchAttr = noAccent(p.title + ' ' + p.passage + ' ' + p.items.map(i => i.text).join(' '));
+          const itemsHtml = p.items.map(it => {
+            const key = tfKey(topic.id, p.id, it.key);
+            const chosen = state.tfAnswers[key];
+            const answered = chosen !== undefined;
+            const isCorrect = answered && chosen === it.ans;
+            const flagged = !!state.flags[key];
+            const btnCls = (val) => {
+              if (revealed && answered) {
+                if (it.ans === val) return 'bg-pine-600 text-white border-pine-600';
+                if (chosen === val) return 'bg-clay-600 text-white border-clay-600';
+                return 'bg-white dark:bg-ink-800 text-ink-400 border-ink-200 dark:border-ink-700';
+              }
+              if (chosen === val) return 'bg-pine-600 text-white border-pine-600';
+              return 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-200 border-ink-300 dark:border-ink-600 hover:border-pine-400';
+            };
+            const expHtml = revealed && answered ? `
+              <div class="mt-2.5 p-2.5 rounded-xl text-xs border fade-slide leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+                <span class="font-bold">${isCorrect ? 'Đúng rồi.' : 'Chưa đúng — đáp án: ' + (it.ans ? 'Đúng' : 'Sai') + '.'}</span> ${it.exp}
+              </div>` : '';
+            return `
+            <div data-key="${key}" class="q-unit p-3.5 rounded-xl bg-ink-50/80 dark:bg-ink-800/50 border border-ink-200/70 dark:border-ink-700/80">
+              <div class="flex items-start justify-between gap-3">
+                <p class="flex-1 text-sm text-ink-800 dark:text-ink-100 leading-relaxed"><span class="font-bold text-teal-700 dark:text-teal-400 font-mono mr-1">${it.key})</span>${it.text}</p>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" data-action="tf-answer" data-key="${key}" data-val="true" class="tfbtn ${btnCls(true)}">Đúng</button>
+                  <button type="button" data-action="tf-answer" data-key="${key}" data-val="false" class="tfbtn ${btnCls(false)}">Sai</button>
+                  <button type="button" data-action="toggle-flag" data-key="${key}" title="${flagged ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'} (phím M)" class="w-8 h-8 rounded-lg border flex items-center justify-center cursor-pointer transition ${flagged ? 'bg-brass-100 dark:bg-brass-800/40 border-brass-400 text-brass-600 dark:text-brass-300' : 'bg-white dark:bg-ink-800 border-ink-200 dark:border-ink-700 text-ink-400 hover:text-brass-500'}">${ic('bookmark', 'w-4 h-4')}</button>
+                </div>
+              </div>
+              ${expHtml}
+            </div>`;
+          }).join('');
+          return `
+          <article id="tf-card-${p.id}" data-search="${searchAttr}" class="q-card scroll-mt-44 bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl p-4 sm:p-5 shadow-card space-y-3.5">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-serif font-bold text-base text-ink-900 dark:text-white">${p.title}</h3>
+              <span class="chip bg-ink-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300">${ic('fileText', 'w-3 h-3')} 4 ý</span>
+            </div>
+            <div class="p-4 rounded-xl bg-paper-50 dark:bg-ink-800/40 border border-paper-200 dark:border-ink-700 text-sm text-ink-700 dark:text-ink-200 leading-relaxed font-serif italic">${p.passage}</div>
+            <div class="space-y-2.5">${itemsHtml}</div>
+          </article>`;
+        }).join('') : emptyNote('Không có ý Đúng/Sai nào khớp bộ lọc hiện tại.');
+      }
+
+      const filterDefs = [
+        { id: 'all', label: 'Tất cả', icon: 'list' },
+        { id: 'unanswered', label: 'Chưa làm', icon: 'clock' },
+        { id: 'wrong', label: 'Câu sai', icon: 'x' },
+        { id: 'flagged', label: 'Đánh dấu', icon: 'bookmark' },
+      ];
+
+      return `
+      <div class="card p-4 sm:p-5 mb-5">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div class="flex items-start gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${topic.color} text-white flex items-center justify-center shrink-0 shadow-sm">${ic(topic.icon, 'w-5 h-5')}</div>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-ink-400">${topic.numeral}</div>
+              <h2 class="font-serif font-bold text-lg sm:text-xl leading-tight text-ink-900 dark:text-white">${topic.subtitle}</h2>
+              <p class="text-xs text-ink-500 dark:text-ink-400 mt-1">Tiến độ <strong class="font-mono">${s.totalAnswered}/${s.totalItems}</strong> · Điểm <strong class="font-mono ${revealed ? 'text-pine-600 dark:text-pine-400' : ''}">${revealed ? s.totalCorrect + '/' + s.totalItems + ' (' + s.pct + '%)' : 'đang ẩn (chế độ thi)'}</strong>${s.flagged ? ' · Đánh dấu <strong class="font-mono text-brass-600 dark:text-brass-400">' + s.flagged + '</strong>' : ''}</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-action="submit-part" class="btn-primary">${ic('send', 'w-4 h-4')} ${state.mode === 'exam' ? 'Nộp bài chấm điểm' : 'Tổng kết điểm'}</button>
+            ${isMcq ? '<button type="button" data-action="shuffle" class="btn-outline">' + ic('shuffle', 'w-4 h-4') + ' Xáo trộn câu</button>' : ''}
+            <button type="button" data-action="reset-part" class="btn-outline !text-clay-600 dark:!text-clay-300 !border-clay-300 dark:!border-clay-800">${ic('reset', 'w-4 h-4')} Làm lại phần này</button>
+          </div>
+        </div>
+        <div class="mt-4 pt-4 border-t border-ink-100 dark:border-ink-800 flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex p-1 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700">
+            <button type="button" data-action="set-subtab" data-sub="mcq" class="seg ${isMcq ? 'bg-white dark:bg-ink-900 text-pine-700 dark:text-pine-300 shadow-sm' : 'text-ink-500 dark:text-ink-300'}">${ic('list', 'w-3.5 h-3.5')} Trắc nghiệm (${topic.mcq.length})</button>
+            <button type="button" data-action="set-subtab" data-sub="tf" class="seg ${!isMcq ? 'bg-white dark:bg-ink-900 text-teal-700 dark:text-teal-300 shadow-sm' : 'text-ink-500 dark:text-ink-300'}">${ic('fileText', 'w-3.5 h-3.5')} Đúng / Sai (${topic.tf.length * 4} ý)</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            ${filterDefs.map(f => '<button type="button" data-action="set-filter" data-filter="' + f.id + '" class="seg border ' +
+              (state.filterMode === f.id ? 'bg-ink-800 dark:bg-ink-200 text-white dark:text-ink-900 border-transparent' : 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-ink-400') + '">' + ic(f.icon, 'w-3.5 h-3.5') + ' ' + f.label + ' <span class="font-mono opacity-60">' + counts[f.id] + '</span></button>').join('')}
+            <button type="button" data-action="toggle-mobile-nav" class="btn-outline lg:hidden !px-2.5 !py-1.5">${ic('list', 'w-3.5 h-3.5')} Bảng câu hỏi</button>
+          </div>
+        </div>
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 min-w-[220px] max-w-md">
+            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400">${ic('search', 'w-4 h-4')}</span>
+            <input id="searchInput" type="text" value="${escapeAttr(state.searchQuery)}" placeholder="Tìm câu hỏi, đáp án trong chủ đề này…" class="w-full pl-9 pr-8 py-2 rounded-xl border border-ink-300 dark:border-ink-600 bg-white dark:bg-ink-800 text-sm outline-none focus:border-pine-600 dark:focus:border-pine-500 placeholder:text-ink-400" />
+            <button type="button" data-action="clear-search" id="clearSearchBtn" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-ink-400 hover:text-clay-600 cursor-pointer">${ic('x', 'w-4 h-4')}</button>
+          </div>
+          <span id="searchResult" class="text-xs text-ink-400 font-mono"></span>
+          <span id="focusHint" class="hidden md:inline-flex items-center gap-1.5 text-xs text-ink-400 ml-auto">${ic('keyboard', 'w-3.5 h-3.5')}<span id="focusHintText"></span></span>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_250px] gap-5 items-start">
+        <div class="space-y-4 min-w-0">${contentHtml}</div>
+        <aside class="lg:sticky lg:top-44 card p-4 ${state.showMobileNav ? 'block' : 'hidden lg:block'}">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-ink-400">Bảng câu hỏi</h3>
+            <span class="chip bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300">${ic('badge', 'w-3 h-3')} Thạch Mô Ra</span>
+          </div>
+          <div class="grid grid-cols-5 gap-1.5">${navigatorHtml}</div>
+          <div class="mt-4 pt-3 border-t border-ink-100 dark:border-ink-800 grid grid-cols-2 gap-1.5 text-[11px] text-ink-500 dark:text-ink-400">
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-pine-600"></span>Đúng</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-clay-600"></span>Sai</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-ink-700 dark:bg-ink-300"></span>Đã chọn</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-paper-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700"></span>Chưa làm</span>
+            <span class="flex items-center gap-1.5 col-span-2"><span class="w-3 h-3 rounded-full bg-brass-400"></span>Chấm vàng: đã đánh dấu xem lại</span>
+          </div>
+        </aside>
+      </div>`;
+    }
+
+    function renderMock() {
+      const m = state.mock;
+      if (!m) {
+        const counts = [10, 20, 40];
+        const durs = [10, 15, 20, 30, 0];
+        const hist = state.mockHistory.length ? `
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('clock', 'w-4 h-4 text-pine-600 dark:text-pine-400')} Lịch sử thi thử</h3>
+          <div class="mt-3 space-y-1.5">${state.mockHistory.map(h => {
+            const d = new Date(h.d);
+            const dateStr = d.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+            const cls = h.p >= 80 ? 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' : h.p >= 50 ? 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' : 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300';
+            return '<div class="flex items-center justify-between gap-3 text-xs p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/50 border border-ink-100 dark:border-ink-800"><span class="text-ink-500 dark:text-ink-400">' + dateStr + '</span><span class="font-mono">' + h.c + '/' + h.t + '</span><span class="chip ' + cls + '">' + h.p + '%</span></div>';
+          }).join('')}</div>
+        </div>` : '';
+        return `
+        <section class="max-w-2xl mx-auto space-y-5">
+          <div class="card p-6">
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-teal-700 to-teal-500 text-white flex items-center justify-center shadow-sm shrink-0">${ic('timer', 'w-5 h-5')}</div>
+              <div>
+                <h2 class="font-serif font-bold text-xl text-ink-900 dark:text-white">Thi thử ngẫu nhiên</h2>
+                <p class="text-sm text-ink-500 dark:text-ink-400 mt-1 leading-relaxed">Hệ thống trộn ngẫu nhiên câu trắc nghiệm từ các chủ đề bạn chọn. Làm trong thời gian giới hạn, nộp bài để xem điểm, đáp án và giải thích chi tiết.</p>
+              </div>
+            </div>
+            <div class="mt-5 space-y-5">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Số câu hỏi</div>
+                <div class="flex flex-wrap gap-2">${counts.map(c => segBtn('mock-count', c, mockCfg.count === c, c + ' câu')).join('')}</div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Thời gian làm bài</div>
+                <div class="flex flex-wrap gap-2">${durs.map(d => segBtn('mock-dur', d, mockCfg.minutes === d, d === 0 ? 'Tự do' : d + ' phút')).join('')}</div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Chủ đề lấy đề</div>
+                <div class="flex flex-wrap gap-2">${TOPICS_DATA.map(t => {
+                  const on = mockCfg.topics[t.id];
+                  return '<button type="button" data-action="mock-topic" data-topic="' + t.id + '" class="seg border ' + (on ? 'bg-teal-700 text-white border-teal-700' : 'bg-white dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700') + '">' + ic(t.icon, 'w-3.5 h-3.5') + ' ' + t.shortTitle + '</button>';
+                }).join('')}</div>
+              </div>
+              <button type="button" data-action="mock-start" class="btn-primary w-full !py-3 !text-sm">${ic('play', 'w-4 h-4')} Bắt đầu thi thử</button>
+            </div>
+          </div>
+          ${hist}
+        </section>`;
+      }
+      if (!m.submitted) {
+        const it = m.items[m.cursor];
+        const q = findMcq(it.t, it.id);
+        const answeredCount = Object.keys(m.answers).length;
+        const pctDone = Math.round(answeredCount / m.items.length * 100);
+        const cells = m.items.map((x, i) => {
+          const cur = i === m.cursor;
+          const ans = m.answers[i] !== undefined;
+          return '<button type="button" data-action="mock-goto" data-idx="' + i + '" class="navcell ' +
+            (cur ? 'bg-ink-800 dark:bg-ink-200 text-white dark:text-ink-900 border-transparent ring-2 ring-pine-500' : ans ? 'bg-pine-600 text-white border-pine-600' : 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700') + '">' + (i + 1) + '</button>';
+        }).join('');
+        const opts = q.opts.map((opt, idx) => {
+          const chosen = m.answers[m.cursor] === idx;
+          return '<button type="button" data-action="mock-answer" data-idx="' + idx + '" class="optbtn ' +
+            (chosen ? 'bg-pine-600 text-white border-pine-600 font-semibold' : 'bg-white dark:bg-ink-800/60 border-ink-200 dark:border-ink-700 hover:border-pine-400') + '">' +
+            '<span class="w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ' + (chosen ? 'bg-white text-pine-700' : 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300') + '">' + OPTION_LABELS[idx] + '</span><span class="flex-1 text-sm leading-relaxed">' + opt + '</span></button>';
+        }).join('');
+        const t = getTopic(it.t);
+        return `
+        <section class="max-w-3xl mx-auto">
+          <div class="card p-3.5 flex flex-wrap items-center gap-3">
+            <div class="flex-1 min-w-[140px]">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5"><span>Câu <span class="font-mono">${m.cursor + 1}</span>/${m.items.length}</span><span class="text-ink-400">${answeredCount} đã làm</span></div>
+              <div class="h-1.5 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full bg-gradient-to-r from-teal-600 to-teal-400 transition-all duration-300" style="width:${pctDone}%"></div></div>
+            </div>
+            <div id="mockTimer" class="chip font-mono text-sm !px-3 !py-1.5 ${m.durationSec && m.remaining <= 60 ? 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-200' : 'bg-ink-100 dark:bg-ink-800 text-ink-700 dark:text-ink-200'}">${m.durationSec ? ic('hourglass', 'w-3.5 h-3.5') + ' ' + formatTime(m.remaining) : ic('timer', 'w-3.5 h-3.5') + ' ' + formatTime(m.elapsed)}</div>
+            <button type="button" data-action="mock-submit" class="btn-primary">${ic('send', 'w-4 h-4')} Nộp bài</button>
+            <button type="button" data-action="mock-exit" title="Thoát bài thi" class="iconbtn !w-8 !h-8">${ic('x', 'w-4 h-4')}</button>
+          </div>
+          <article class="card p-5 mt-4">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="chip bg-gradient-to-r ${t.color} text-white">${ic(t.icon, 'w-3 h-3')} ${t.shortTitle}</span>
+              <span class="text-xs text-ink-400">Câu ${m.cursor + 1} / ${m.items.length}</span>
+            </div>
+            <h3 class="font-serif font-semibold text-base sm:text-lg leading-relaxed text-ink-900 dark:text-white">${q.q}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4">${opts}</div>
+          </article>
+          <div class="flex items-center justify-between mt-4">
+            <button type="button" data-action="mock-goto" data-idx="${m.cursor - 1}" class="btn-outline ${m.cursor === 0 ? 'opacity-40 pointer-events-none' : ''}">${ic('chevL', 'w-4 h-4')} Câu trước</button>
+            <span class="hidden md:flex items-center gap-1.5 text-xs text-ink-400">${ic('keyboard', 'w-3.5 h-3.5')} A–D chọn đáp án · ← → chuyển câu</span>
+            <button type="button" data-action="mock-goto" data-idx="${m.cursor + 1}" class="btn-outline ${m.cursor === m.items.length - 1 ? 'opacity-40 pointer-events-none' : ''}">Câu sau ${ic('chevR', 'w-4 h-4')}</button>
+          </div>
+          <div class="card p-4 mt-4">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-ink-400 mb-3">Bảng câu hỏi</h3>
+            <div class="grid grid-cols-8 sm:grid-cols-10 gap-1.5">${cells}</div>
+          </div>
+        </section>`;
+      }
+      const r = m.result;
+      const verdict = r.pct >= 90 ? { label: 'Xuất sắc', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' }
+        : r.pct >= 80 ? { label: 'Tốt lắm', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' }
+        : r.pct >= 65 ? { label: 'Khá', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' }
+        : r.pct >= 50 ? { label: 'Trung bình', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' }
+        : { label: 'Cần ôn thêm', cls: 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300' };
+      const timeUsed = m.durationSec ? m.durationSec - m.remaining : m.elapsed;
+      const topicRows = Object.keys(r.byTopic).map(tid => {
+        const x = r.byTopic[tid];
+        const t = getTopic(tid);
+        const p = Math.round(x.c / x.t * 100);
+        return '<div class="flex items-center gap-3 text-xs"><span class="w-14 font-semibold flex items-center gap-1 shrink-0">' + ic(t.icon, 'w-3.5 h-3.5') + t.shortTitle + '</span><div class="flex-1 h-2 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full rounded-full bg-gradient-to-r ' + t.color + '" style="width:' + p + '%"></div></div><span class="font-mono w-12 text-right">' + x.c + '/' + x.t + '</span></div>';
+      }).join('');
+      const wrongList = m.items.map((it, i) => {
+        const q = findMcq(it.t, it.id);
+        const chosen = m.answers[i];
+        if (chosen !== undefined && chosen === q.ans) return '';
+        const t = getTopic(it.t);
+        return '<div class="card p-4"><div class="flex items-center gap-2 mb-2"><span class="chip bg-gradient-to-r ' + t.color + ' text-white">' + t.shortTitle + '</span><span class="text-xs text-ink-400">Câu ' + (i + 1) + '</span></div>' +
+          '<p class="text-sm font-medium text-ink-900 dark:text-white leading-relaxed">' + q.q + '</p>' +
+          '<div class="mt-2.5 grid gap-1.5 text-xs">' +
+          (chosen !== undefined
+            ? '<div class="flex items-start gap-2 text-clay-700 dark:text-clay-300">' + ic('x', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Bạn chọn:</strong> ' + OPTION_LABELS[chosen] + '. ' + q.opts[chosen] + '</span></div>'
+            : '<div class="flex items-start gap-2 text-ink-400">' + ic('x', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Bỏ qua câu này.</strong></span></div>') +
+          '<div class="flex items-start gap-2 text-pine-700 dark:text-pine-300">' + ic('check', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Đáp án đúng:</strong> ' + OPTION_LABELS[q.ans] + '. ' + q.opts[q.ans] + '</span></div>' +
+          '<div class="flex items-start gap-2 text-ink-600 dark:text-ink-300">' + ic('bulb', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span>' + q.exp + '</span></div>' +
+          '</div></div>';
+      }).join('');
+      return `
+      <section class="max-w-3xl mx-auto space-y-4">
+        <div class="card p-6 sm:p-8 text-center relative overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-teal-600 via-pine-500 to-brass-400"></div>
+          <div class="chip mx-auto ${verdict.cls}">${ic('award', 'w-3.5 h-3.5')} ${verdict.label}</div>
+          <div class="mt-3 font-serif text-5xl font-bold text-ink-900 dark:text-white">${r.pct}<span class="text-2xl">%</span></div>
+          <p class="mt-1.5 text-sm text-ink-500 dark:text-ink-400">Trả lời đúng <strong class="font-mono text-pine-600 dark:text-pine-400">${r.correct}/${r.total}</strong> câu${m.reason === 'time' ? ' · hết giờ làm bài' : ''} · thời gian <span class="font-mono">${formatTime(timeUsed)}</span></p>
+          <div class="mt-5 max-w-md mx-auto space-y-2">${topicRows}</div>
+          <div class="mt-6 flex flex-wrap justify-center gap-2">
+            <button type="button" data-action="mock-again" class="btn-primary">${ic('play', 'w-4 h-4')} Thi lại đề mới</button>
+            <button type="button" data-action="mock-home" class="btn-outline">${ic('house', 'w-4 h-4')} Về tổng quan</button>
+          </div>
+        </div>
+        ${r.correct < r.total ? '<div class="space-y-3"><h3 class="font-serif font-bold text-lg flex items-center gap-2 text-ink-900 dark:text-white">' + ic('bulb', 'w-4 h-4 text-brass-500') + ' Xem lại các câu chưa đúng</h3>' + wrongList + '</div>' : ''}
+      </section>`;
+    }
+
+    // =========================================================================
+    // 9. HÀNH ĐỘNG
+    // =========================================================================
+    function answerMcq(key, idx) {
+      const parts = key.split('_');
+      const topicId = parts[0];
+      const q = findMcq(topicId, parts[1]);
+      if (!q) return;
+      state.mcqAnswers[key] = idx;
+      const revealed = state.mode === 'instant' || !!state.submittedParts[topicId + '_mcq'];
+      if (revealed) {
+        const ok = idx === q.ans;
+        if (!ok) state.wrongCounts[key] = (state.wrongCounts[key] || 0) + 1;
+        handleStreak(ok);
+      } else {
+        SoundEngine.select();
+      }
+      saveState();
+      render(true);
+    }
+    function answerTf(key, val) {
+      const parts = key.split('_');
+      const topic = getTopic(parts[0]);
+      const p = topic.tf.find(x => String(x.id) === parts[1]);
+      const it = p && p.items.find(x => x.key === parts[2]);
+      if (!it) return;
+      state.tfAnswers[key] = val;
+      const revealed = state.mode === 'instant' || !!state.submittedParts[parts[0] + '_tf'];
+      if (revealed) {
+        const ok = val === it.ans;
+        if (!ok) state.wrongCounts[key] = (state.wrongCounts[key] || 0) + 1;
+        handleStreak(ok);
+      } else {
+        SoundEngine.select();
+      }
+      saveState();
+      render(true);
+    }
+    function toggleFlag(key) {
+      if (state.flags[key]) { delete state.flags[key]; SoundEngine.unflag(); }
+      else { state.flags[key] = true; SoundEngine.flag(); }
+      saveState();
+      render(true);
+    }
+    function applySearch(raw, quiet) {
+      state.searchQuery = raw;
+      const nq = noAccent(raw).trim();
+      let visible = 0;
+      document.querySelectorAll('#appView .q-card').forEach(card => {
+        const show = !nq || (card.dataset.search || '').indexOf(nq) !== -1;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      const res = byId('searchResult');
+      if (res) res.textContent = nq ? visible + ' kết quả' : '';
+      const clr = byId('clearSearchBtn');
+      if (clr) clr.classList.toggle('hidden', !raw);
+      if (!quiet) saveState();
+    }
+    function jumpToQuestion(key) {
+      const parts = key.split('_');
+      state.activeTab = parts[0];
+      state.subTab = parts.length === 2 ? 'mcq' : 'tf';
+      state.filterMode = 'all';
+      state.searchQuery = '';
+      saveState();
+      render();
+      const cardId = parts.length === 2 ? 'mcq-card-' + parts[1] : 'tf-card-' + parts[1];
+      setTimeout(() => {
+        const el = byId(cardId);
+        if (el) {
+          el.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+          el.classList.add('flash-card');
+          setTimeout(() => el.classList.remove('flash-card'), 1400);
+        }
+        state.focusedQuestionKey = key;
+        updateFocusClasses();
+      }, 80);
+    }
+    function cssEscape(s) { return (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/"/g, '\\"'); }
+    function updateFocusClasses() {
+      document.querySelectorAll('.q-unit.q-focused').forEach(el => { el.classList.remove('q-focused', 'ring-2', 'ring-pine-500/70'); });
+      const hint = byId('focusHint');
+      if (state.activeTab === 'overview' || state.activeTab === 'mock' || !state.focusedQuestionKey) {
+        if (hint) hint.classList.add('hidden');
+        return;
+      }
+      const el = document.querySelector('.q-unit[data-key="' + cssEscape(state.focusedQuestionKey) + '"]');
+      if (el) el.classList.add('q-focused', 'ring-2', 'ring-pine-500/70');
+      if (hint) {
+        const isMcqUnit = state.focusedQuestionKey.split('_').length === 2;
+        byId('focusHintText').textContent = isMcqUnit ? 'Câu này: A–D để chọn đáp án' : 'Ý này: Đ / S để trả lời, M đánh dấu';
+        hint.classList.remove('hidden');
+      }
+    }
+    function computeFocusedCard() {
+      const cards = Array.prototype.slice.call(document.querySelectorAll('.q-unit'));
+      if (!cards.length) return;
+      const line = window.innerHeight * 0.32;
+      let best = null, bestDist = Infinity;
+      for (let i = 0; i < cards.length; i++) {
+        const r = cards[i].getBoundingClientRect();
+        if (r.bottom < 90 || r.top > window.innerHeight) continue;
+        const d = Math.abs(r.top - line);
+        if (d < bestDist) { bestDist = d; best = cards[i]; }
+      }
+      if (best && best.dataset.key && best.dataset.key !== state.focusedQuestionKey) {
+        state.focusedQuestionKey = best.dataset.key;
+        updateFocusClasses();
+      }
+    }
+    function moveFocus(dir) {
+      const units = Array.prototype.slice.call(document.querySelectorAll('.q-unit')).filter(u => !u.classList.contains('hidden') && u.closest('.q-card:not(.hidden)'));
+      if (!units.length) return;
+      let idx = -1;
+      for (let i = 0; i < units.length; i++) if (units[i].dataset.key === state.focusedQuestionKey) { idx = i; break; }
+      if (idx === -1) idx = 0;
+      const next = units[Math.min(units.length - 1, Math.max(0, idx + dir))];
+      state.focusedQuestionKey = next.dataset.key;
+      next.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+      updateFocusClasses();
+    }
+    function nextTopic(dir) {
+      const tabs = TOPICS_DATA.map(t => t.id);
+      let i = tabs.indexOf(state.activeTab);
+      if (i === -1) i = 0;
+      state.activeTab = tabs[(i + dir + tabs.length) % tabs.length];
+      saveState();
+      SoundEngine.tab();
+      render();
+    }
+    function submitPart() {
+      const topic = getTopic(state.activeTab);
+      const part = state.subTab;
+      const isMcq = part === 'mcq';
+      const total = isMcq ? topic.mcq.length : topic.tf.reduce((n, p) => n + p.items.length, 0);
+      const answered = isMcq
+        ? topic.mcq.filter(q => state.mcqAnswers[mcqKey(topic.id, q.id)] !== undefined).length
+        : topic.tf.reduce((n, p) => n + p.items.filter(it => state.tfAnswers[tfKey(topic.id, p.id, it.key)] !== undefined).length, 0);
+      if (state.mode === 'exam' && answered < total) {
+        openConfirm('Nộp bài khi chưa làm hết?', 'Bạn còn ' + (total - answered) + ' câu chưa trả lời. Nộp bài sẽ chấm điểm với số câu đã làm.', () => doSubmitPart(topic, part, isMcq), 'Nộp bài');
+        return;
+      }
+      doSubmitPart(topic, part, isMcq);
+    }
+    function doSubmitPart(topic, part, isMcq) {
+      state.submittedParts[topic.id + '_' + part] = true;
+      saveState();
+      const s = getTopicStats(topic);
+      const pct = isMcq ? s.mcqPct : s.tfPct;
+      const text = isMcq ? s.mcqCorrect + '/' + s.mcqTotal + ' câu' : s.tfCorrect + '/' + s.tfTotal + ' ý';
+      render();
+      SoundEngine.submit();
+      showToast('Kết quả ' + topic.shortTitle + ' · ' + (isMcq ? 'Trắc nghiệm' : 'Đúng/Sai') + ': <strong class="font-mono">' + text + ' (' + pct + '%)</strong>', pct >= 80 ? 'success' : 'info', pct >= 80 ? 'trophy' : 'info');
+      if (pct >= 80) { triggerConfetti(); SoundEngine.complete(); }
+    }
+    function resetPart() {
+      const topic = getTopic(state.activeTab);
+      const isMcq = state.subTab === 'mcq';
+      openConfirm('Làm lại phần này?', 'Toàn bộ đáp án của phần ' + (isMcq ? 'Trắc nghiệm' : 'Đúng / Sai') + ' trong ' + topic.shortTitle + ' sẽ bị xóa.', () => {
+        if (isMcq) {
+          Object.keys(state.mcqAnswers).forEach(k => { if (k.indexOf(topic.id + '_') === 0 && k.split('_').length === 2) delete state.mcqAnswers[k]; });
+        } else {
+          Object.keys(state.tfAnswers).forEach(k => { if (k.indexOf(topic.id + '_') === 0 && k.split('_').length === 3) delete state.tfAnswers[k]; });
+        }
+        delete state.submittedParts[topic.id + '_' + state.subTab];
+        state.filterMode = 'all';
+        state.searchQuery = '';
+        saveState();
+        SoundEngine.reset();
+        render();
+        showToast('Đã làm mới phần ' + (isMcq ? 'Trắc nghiệm' : 'Đúng / Sai') + ' của ' + topic.shortTitle + '.', 'info', 'reset');
+      }, 'Làm lại');
+    }
+    function exportJson() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const d = new Date();
+      a.href = url;
+      a.download = 'tien-do-gdkt-pl-12d1-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      SoundEngine.tap();
+      showToast('Đã xuất file tiến độ JSON — lưu lại để khôi phục trên máy khác.', 'success', 'download');
+    }
+    function importJson(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          if (!parsed || typeof parsed !== 'object' || (parsed.mcqAnswers === undefined && parsed.tfAnswers === undefined && parsed.v === undefined)) throw new Error('bad');
+          state = normalizeState(parsed);
+          saveState();
+          render();
+          SoundEngine.submit();
+          showToast('Đã khôi phục tiến độ học tập từ file JSON.', 'success', 'upload');
+        } catch (e) {
+          showToast('File JSON không đúng định dạng tiến độ của ứng dụng.', 'error');
+        }
+      };
+      reader.readAsText(file);
+      input.value = '';
+    }
+
+    // =========================================================================
+    // 10. SỰ KIỆN TOÀN CỤC (ủy quyền — không cần gắn lại sau mỗi lần vẽ)
+    // =========================================================================
+    document.addEventListener('click', (e) => {
+      const pop = byId('volumePop');
+      if (pop && !pop.classList.contains('hidden')) {
+        const inside = e.target.closest('#volumePop') || e.target.closest('#soundToggleBtn');
+        if (!inside) pop.classList.add('hidden');
+      }
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const a = btn.dataset.action;
+      switch (a) {
+        case 'set-mode': {
+          if (state.mode === btn.dataset.mode) return;
+          state.mode = btn.dataset.mode;
+          if (state.mode === 'exam') {
+            state.examElapsedSec = 0;
+            showToast('Đã bật chế độ thi: đáp án sẽ ẩn đến khi bạn nộp bài.', 'info', 'hourglass');
+          } else {
+            showToast('Đã bật chế độ xem đáp án ngay sau khi chọn.', 'info', 'badge');
+          }
+          saveState(); renderHeaderControls(); updateTimerPill(); SoundEngine.tap();
+          break;
+        }
+        case 'set-tab': {
+          if (state.activeTab === btn.dataset.tab) return;
+          state.activeTab = btn.dataset.tab;
+          state.filterMode = 'all';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'jump-topic': {
+          state.activeTab = btn.dataset.topic;
+          state.subTab = btn.dataset.sub || 'mcq';
+          state.filterMode = 'all';
+          state.searchQuery = '';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'set-subtab': {
+          state.subTab = btn.dataset.sub;
+          state.filterMode = 'all';
+          state.searchQuery = '';
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'set-filter': {
+          state.filterMode = btn.dataset.filter;
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'clear-search': {
+          const inp = byId('searchInput');
+          if (inp) inp.value = '';
+          applySearch('');
+          saveState(); SoundEngine.tap();
+          break;
+        }
+        case 'toggle-mobile-nav': {
+          state.showMobileNav = !state.showMobileNav;
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'toggle-theme': state.darkMode = !state.darkMode; saveState(); applyTheme(); SoundEngine.tap(); break;
+        case 'toggle-sound': {
+          state.soundEnabled = !state.soundEnabled;
+          saveState(); renderHeaderControls();
+          if (state.soundEnabled) SoundEngine.tap();
+          break;
+        }
+        case 'toggle-volume-ui': {
+          pop.classList.toggle('hidden');
+          SoundEngine.tap();
+          break;
+        }
+        case 'test-sound': {
+          if (!state.soundEnabled) { state.soundEnabled = true; saveState(); renderHeaderControls(); }
+          SoundEngine.correct(3);
+          break;
+        }
+        case 'toggle-focus': {
+          state.focusMode = !state.focusMode;
+          saveState(); renderHeaderControls(); SoundEngine.tap();
+          break;
+        }
+        case 'toggle-help': toggleHelp(); break;
+        case 'hide-toast': hideToast(); break;
+        case 'confirm-ok': { const fn = pendingConfirm; closeConfirm(); if (fn) fn(); break; }
+        case 'confirm-cancel': closeConfirm(); break;
+        case 'mcq-answer': answerMcq(btn.dataset.key, Number(btn.dataset.idx)); break;
+        case 'tf-answer': answerTf(btn.dataset.key, btn.dataset.val === 'true'); break;
+        case 'toggle-flag': toggleFlag(btn.dataset.key); break;
+        case 'nav-jump': {
+          const el = byId(btn.dataset.target);
+          if (el) {
+            el.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+            const unit = el.classList.contains('q-unit') ? el : el.querySelector('.q-unit');
+            if (unit && unit.dataset.key) { state.focusedQuestionKey = unit.dataset.key; updateFocusClasses(); }
+            el.classList.add('flash-card');
+            setTimeout(() => el.classList.remove('flash-card'), 1400);
+          }
+          SoundEngine.tap();
+          break;
+        }
+        case 'jump-question': jumpToQuestion(btn.dataset.key); break;
+        case 'shuffle': {
+          const topic = getTopic(state.activeTab);
+          state.mcqOrder[topic.id] = shuffleArr(topic.mcq.map(q => q.id)).slice();
+          saveState(); SoundEngine.shuffle(); render();
+          showToast('Đã xáo trộn thứ tự ' + topic.mcq.length + ' câu trắc nghiệm.', 'info', 'shuffle');
+          break;
+        }
+        case 'submit-part': submitPart(); break;
+        case 'reset-part': resetPart(); break;
+        case 'quick-start': {
+          state.activeTab = 'cd3'; state.subTab = 'mcq'; state.filterMode = 'all';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'go-mock': { state.activeTab = 'mock'; saveState(); SoundEngine.tab(); render(); break; }
+        case 'review-wrong': {
+          const found = TOPICS_DATA.find(t => t.mcq.some(q => { const v = state.mcqAnswers[mcqKey(t.id, q.id)]; return v !== undefined && v !== q.ans; }))
+            || TOPICS_DATA.find(t => t.tf.some(p => p.items.some(it => { const v = state.tfAnswers[tfKey(t.id, p.id, it.key)]; return v !== undefined && v !== it.ans; })));
+          if (found) {
+            const hasMcqWrong = found.mcq.some(q => { const v = state.mcqAnswers[mcqKey(found.id, q.id)]; return v !== undefined && v !== q.ans; });
+            state.activeTab = found.id;
+            state.subTab = hasMcqWrong ? 'mcq' : 'tf';
+            state.filterMode = 'wrong';
+            saveState(); SoundEngine.tab(); render();
+          } else showToast('Chưa có câu nào sai để ôn lại — quá đỉnh!', 'success', 'trophy');
+          break;
+        }
+        case 'export-json': exportJson(); break;
+        case 'reset-all': {
+          openConfirm('Đặt lại toàn bộ tiến độ?', 'Mọi đáp án, điểm số, đánh dấu và lịch sử thi thử sẽ bị xóa vĩnh viễn trên trình duyệt này.', () => {
+            const keep = { darkMode: state.darkMode, soundEnabled: state.soundEnabled, volume: state.volume };
+            state = defaultState();
+            Object.assign(state, keep);
+            saveState(); SoundEngine.reset(); render();
+            showToast('Đã đặt lại toàn bộ tiến độ. Bắt đầu lại từ đầu nhé!', 'info', 'reset');
+          }, 'Đặt lại');
+          break;
+        }
+        case 'mock-count': mockCfg.count = Number(btn.dataset.val); SoundEngine.tap(); render(); break;
+        case 'mock-dur': mockCfg.minutes = Number(btn.dataset.val); SoundEngine.tap(); render(); break;
+        case 'mock-topic': {
+          const tid = btn.dataset.topic;
+          mockCfg.topics[tid] = !mockCfg.topics[tid];
+          SoundEngine.tap(); render();
+          break;
+        }
+        case 'mock-start': mockStart(); break;
+        case 'mock-answer': if (state.mock) mockAnswer(state.mock.cursor, Number(btn.dataset.idx)); break;
+        case 'mock-goto': mockGoto(Number(btn.dataset.idx)); break;
+        case 'mock-submit': {
+          const m = state.mock;
+          const unanswered = m ? m.items.length - Object.keys(m.answers).length : 0;
+          if (m && unanswered > 0) {
+            openConfirm('Nộp bài?', 'Bạn còn ' + unanswered + ' câu chưa trả lời. Chắc chắn nộp bài chứ?', () => mockSubmit('manual'), 'Nộp bài');
+          } else mockSubmit('manual');
+          break;
+        }
+        case 'mock-again': { state.mock = null; saveState(); mockStart(); break; }
+        case 'mock-home': { state.mock = null; saveState(); state.activeTab = 'overview'; SoundEngine.tab(); render(); break; }
+        case 'mock-exit': mockExit(); break;
+      }
+    });
+
+    document.addEventListener('input', (e) => {
+      if (!e.target) return;
+      if (e.target.id === 'searchInput') applySearch(e.target.value);
+      else if (e.target.id === 'volumeRange') {
+        state.volume = Number(e.target.value) / 100;
+        SoundEngine.applyVolume();
+        const vl = byId('volLabel');
+        if (vl) vl.textContent = e.target.value + '%';
+        saveState();
+      }
+    });
+    document.addEventListener('change', (e) => {
+      if (e.target && e.target.id === 'importJsonInput') importJson(e.target);
+    });
+
+    // Phím tắt
+    document.addEventListener('keydown', (e) => {
+      if (document.querySelector('dialog[open]')) return;
+      const tag = document.activeElement ? document.activeElement.tagName : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      const k = (e.key || '').toLowerCase();
+      if (k === 'h' || e.key === '?') { toggleHelp(); e.preventDefault(); return; }
+      const m = state.mock;
+      if (state.activeTab === 'mock' && m && !m.submitted) {
+        const map = { '1': 0, a: 0, '2': 1, b: 1, '3': 2, c: 2, '4': 3, d: 3 };
+        if (k in map) { mockAnswer(m.cursor, map[k]); e.preventDefault(); return; }
+        if (e.key === 'ArrowRight') { mockGoto(m.cursor + 1); e.preventDefault(); return; }
+        if (e.key === 'ArrowLeft') { mockGoto(m.cursor - 1); e.preventDefault(); return; }
+        return;
+      }
+      if (state.activeTab === 'overview') return;
+      const key = state.focusedQuestionKey;
+      if (key && key.split('_').length === 2) {
+        const map = { '1': 0, a: 0, '2': 1, b: 1, '3': 2, c: 2, '4': 3, d: 3 };
+        if (k in map) { answerMcq(key, map[k]); e.preventDefault(); return; }
+      } else if (key) {
+        if (k === 't' || k === 'đ') { answerTf(key, true); e.preventDefault(); return; }
+        if (k === 's' || k === 'f') { answerTf(key, false); e.preventDefault(); return; }
+      }
+      if (k === 'm' && key) { toggleFlag(key); e.preventDefault(); return; }
+      if (e.shiftKey && e.key === 'ArrowRight') { nextTopic(1); e.preventDefault(); return; }
+      if (e.shiftKey && e.key === 'ArrowLeft') { nextTopic(-1); e.preventDefault(); return; }
+      if (e.key === 'ArrowRight') { moveFocus(1); e.preventDefault(); return; }
+      if (e.key === 'ArrowLeft') { moveFocus(-1); e.preventDefault(); return; }
+    });
+
+    // Theo dõi câu đang xem (khi cuộn)
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        scrollTicking = false;
+        if (state.activeTab !== 'overview' && state.activeTab !== 'mock') computeFocusedCard();
+      });
+    }, { passive: true });
+
+    // Đồng hồ: chế độ thi (đếm lên) + thi thử (đếm ngược, tự nộp khi hết giờ)
+    let timerDirty = false;
+    function updateMockTimerDom() {
+      const m = state.mock;
+      const el = byId('mockTimer');
+      if (!el || !m) return;
+      el.innerHTML = m.durationSec ? ic('hourglass', 'w-3.5 h-3.5') + ' ' + formatTime(m.remaining) : ic('timer', 'w-3.5 h-3.5') + ' ' + formatTime(m.elapsed);
+      if (m.durationSec && m.remaining <= 60) el.className = 'chip font-mono text-sm !px-3 !py-1.5 bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-200';
+    }
+    setInterval(() => {
+      if (state.mode === 'exam' && state.activeTab !== 'mock') {
+        state.examElapsedSec++;
+        updateTimerPill();
+        timerDirty = true;
+      }
+      const m = state.mock;
+      if (m && !m.submitted) {
+        if (m.durationSec > 0) {
+          m.remaining = Math.max(0, m.remaining - 1);
+          if (m.remaining <= 10 && m.remaining > 0) SoundEngine.tick();
+          if (m.remaining === 0) {
+            SoundEngine.timeUp();
+            mockSubmit('time');
+            showToast('Hết giờ làm bài — hệ thống đã tự động nộp bài.', 'warn', 'hourglass');
+          } else {
+            updateMockTimerDom();
+            timerDirty = true;
+          }
+        } else {
+          m.elapsed++;
+          updateMockTimerDom();
+          timerDirty = true;
+        }
+      }
+      if (timerDirty && Date.now() - lastAutoSave > 4000) {
+        saveState();
+        lastAutoSave = Date.now();
+        timerDirty = false;
+      }
+    }, 1000);
+
+    // =========================================================================
+    // 11. KHỞI ĐỘNG
+    // =========================================================================
+    (function init() {
+      document.querySelectorAll('[data-icon]').forEach(el => {
+        el.innerHTML = ic(el.dataset.icon, el.dataset.iconCls || 'w-4 h-4');
+      });
+      applyTheme();
+      render();
+      if (!state.onboarded) {
+        state.onboarded = true;
+        saveState();
+        setTimeout(() => showToast('Chào mừng đến với bộ đề của Thạch Mô Ra — lớp 12D1! Tiến độ được lưu tự động trên máy.', 'info', 'bookOpen'), 700);
+      }
+    })();
+  </script>
+</body>
+</html>
