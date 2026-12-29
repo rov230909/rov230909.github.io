@@ -1564,7 +1564,7 @@
         v: 4,
         darkMode: !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches),
         soundEnabled: true,
-        volume: 0.7,
+        volume: 1,
         focusMode: false,
         activeTab: 'overview',
         subTab: 'mcq',
@@ -1622,7 +1622,13 @@
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) return normalizeState(JSON.parse(raw));
+        if (raw) {
+          const s = normalizeState(JSON.parse(raw));
+          // Bản cũ để âm lượng mặc định 70% — nâng lên 100% một lần để tiếng nghe rõ hơn
+          // (lưu ý: không gọi saveState() ở đây vì trạng thái chưa gán xong; lần lưu kế tiếp sẽ ghi lại)
+          if (s.volume === 0.7) s.volume = 1;
+          return s;
+        }
         // Chuyển thiết lập từ các bản cũ; đáp án cũ không khớp bộ đề nên không giữ lại
         for (const key of LEGACY_KEYS) {
           const legacy = localStorage.getItem(key);
@@ -1724,31 +1730,34 @@
         },
         isBlocked() { return !!ctx && ctx.state === 'suspended'; },
         applyVolume() { if (master) master.gain.value = state.volume; },
-        tap() { tone(660, { dur: 0.06, type: 'triangle', gain: 0.14 }); },
-        select() { tone(440, { dur: 0.08, gain: 0.16 }); tone(660, { dur: 0.06, delay: 0.055, gain: 0.12 }); },
+        tap() { tone(660, { dur: 0.06, type: 'triangle', gain: 0.2 }); },
+        select() { tone(440, { dur: 0.08, gain: 0.24 }); tone(660, { dur: 0.06, delay: 0.055, gain: 0.18 }); },
+        // CÂU ĐÚNG: giọng SÁNG — "ting-ting" cao, vui, bay lên (càng combo càng cao)
         correct(combo) {
           const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 2);
-          tone(LADDER[i], { dur: 0.14, gain: 0.22 });
-          tone(LADDER[i + 2], { dur: 0.22, delay: 0.085, gain: 0.2 });
+          tone(LADDER[i], { dur: 0.12, gain: 0.34 });
+          tone(LADDER[i + 2], { dur: 0.24, delay: 0.09, gain: 0.32 });
+          tone(LADDER[i + 4] || 1567.98, { dur: 0.14, delay: 0.2, gain: 0.12, type: 'triangle' });
         },
+        // CÂU SAI: giọng TRẦM — "bzzt-bzzt" rè, thấp, chùng xuống (khác hẳn giọng đúng)
         wrong() {
-          tone(220, { dur: 0.22, type: 'sawtooth', gain: 0.13, slide: 150 });
-          tone(110, { dur: 0.18, delay: 0.02, gain: 0.17 });
+          tone(185, { dur: 0.13, type: 'square', gain: 0.16, slide: 170 });
+          tone(130.81, { dur: 0.32, type: 'square', gain: 0.15, delay: 0.15, slide: 98 });
         },
-        flag() { tone(988, { dur: 0.07, type: 'triangle', gain: 0.15 }); },
-        unflag() { tone(740, { dur: 0.07, type: 'triangle', gain: 0.13 }); },
-        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.18, type: 'triangle', delay: i * 0.07, gain: 0.18 })); },
-        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.22, delay: i * 0.08, gain: 0.19 })); },
+        flag() { tone(988, { dur: 0.07, type: 'triangle', gain: 0.22 }); },
+        unflag() { tone(740, { dur: 0.07, type: 'triangle', gain: 0.2 }); },
+        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.18, type: 'triangle', delay: i * 0.07, gain: 0.28 })); },
+        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.22, delay: i * 0.08, gain: 0.28 })); },
         complete() {
-          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.28, type: 'triangle', delay: i * 0.09, gain: 0.19 }));
-          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.035 });
+          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.28, type: 'triangle', delay: i * 0.09, gain: 0.24 }));
+          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.05 });
         },
-        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.11 }); },
-        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.22, type: 'sawtooth', delay: i * 0.24, gain: 0.12 })); },
-        tab() { noise({ dur: 0.08, freq: 900, gain: 0.055 }); tone(520, { dur: 0.07, delay: 0.03, gain: 0.11 }); },
-        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.09 })); },
-        reset() { tone(620, { dur: 0.3, type: 'triangle', gain: 0.15, slide: 200 }); },
-        dialog() { tone(330, { dur: 0.07, gain: 0.11 }); },
+        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.18 }); },
+        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.22, type: 'sawtooth', delay: i * 0.24, gain: 0.18 })); },
+        tab() { noise({ dur: 0.08, freq: 900, gain: 0.09 }); tone(520, { dur: 0.07, delay: 0.03, gain: 0.18 }); },
+        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.15 })); },
+        reset() { tone(620, { dur: 0.3, type: 'triangle', gain: 0.24, slide: 200 }); },
+        dialog() { tone(330, { dur: 0.07, gain: 0.18 }); },
       };
     })();
 
