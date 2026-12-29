@@ -1650,19 +1650,36 @@
     // =========================================================================
     const SoundEngine = (() => {
       let ctx = null, master = null;
+      let hintedBlocked = false;
+      function ensureCtx() {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!ctx) {
+          ctx = new AC();
+          master = ctx.createGain();
+          master.gain.value = state.volume;
+          master.connect(ctx.destination);
+        }
+        return ctx;
+      }
       function ready() {
         if (!state.soundEnabled || state.volume <= 0) return null;
         try {
-          if (!ctx) {
-            const AC = window.AudioContext || window.webkitAudioContext;
-            if (!AC) return null;
-            ctx = new AC();
-            master = ctx.createGain();
-            master.gain.value = state.volume;
-            master.connect(ctx.destination);
+          const c = ensureCtx();
+          if (!c) return null;
+          if (c.state === 'suspended') {
+            c.resume().catch(() => {});
+            // Một số trình duyệt/WebView vẫn chặn: nhắc người dùng một lần duy nhất
+            if (!hintedBlocked) {
+              hintedBlocked = true;
+              setTimeout(() => {
+                if (ctx && ctx.state === 'suspended' && state.soundEnabled && state.volume > 0) {
+                  showToast('Trình duyệt đang chặn âm thanh — bấm biểu tượng loa ở thanh trên, kiểm tra thanh âm lượng rồi chọn «Nghe thử». Nếu vẫn im lặng, kiểm tra loa của máy.', 'warn', 'volume');
+                }
+              }, 400);
+            }
           }
-          if (ctx.state === 'suspended') ctx.resume().catch(() => {});
-          return ctx;
+          return c;
         } catch (e) { return null; }
       }
       function tone(freq, o) {
@@ -1697,32 +1714,41 @@
       }
       const LADDER = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51];
       return {
+        // Mở khóa âm thanh ngay trong lần chạm/phím đầu tiên (chính sách autoplay của trình duyệt)
+        unlock() {
+          if (!state.soundEnabled) return;
+          try {
+            const c = ensureCtx();
+            if (c && c.state === 'suspended') c.resume().catch(() => {});
+          } catch (e) {}
+        },
+        isBlocked() { return !!ctx && ctx.state === 'suspended'; },
         applyVolume() { if (master) master.gain.value = state.volume; },
-        tap() { tone(660, { dur: 0.05, type: 'triangle', gain: 0.045 }); },
-        select() { tone(440, { dur: 0.07, gain: 0.06 }); tone(660, { dur: 0.05, delay: 0.055, gain: 0.045 }); },
+        tap() { tone(660, { dur: 0.06, type: 'triangle', gain: 0.14 }); },
+        select() { tone(440, { dur: 0.08, gain: 0.16 }); tone(660, { dur: 0.06, delay: 0.055, gain: 0.12 }); },
         correct(combo) {
           const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 2);
-          tone(LADDER[i], { dur: 0.13, gain: 0.1 });
-          tone(LADDER[i + 2], { dur: 0.2, delay: 0.085, gain: 0.09 });
+          tone(LADDER[i], { dur: 0.14, gain: 0.22 });
+          tone(LADDER[i + 2], { dur: 0.22, delay: 0.085, gain: 0.2 });
         },
         wrong() {
-          tone(220, { dur: 0.2, type: 'sawtooth', gain: 0.045, slide: 150 });
-          tone(110, { dur: 0.16, delay: 0.02, gain: 0.07 });
+          tone(220, { dur: 0.22, type: 'sawtooth', gain: 0.13, slide: 150 });
+          tone(110, { dur: 0.18, delay: 0.02, gain: 0.17 });
         },
-        flag() { tone(988, { dur: 0.06, type: 'triangle', gain: 0.06 }); },
-        unflag() { tone(740, { dur: 0.06, type: 'triangle', gain: 0.05 }); },
-        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.16, type: 'triangle', delay: i * 0.07, gain: 0.08 })); },
-        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.2, delay: i * 0.08, gain: 0.09 })); },
+        flag() { tone(988, { dur: 0.07, type: 'triangle', gain: 0.15 }); },
+        unflag() { tone(740, { dur: 0.07, type: 'triangle', gain: 0.13 }); },
+        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.18, type: 'triangle', delay: i * 0.07, gain: 0.18 })); },
+        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.22, delay: i * 0.08, gain: 0.19 })); },
         complete() {
-          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.26, type: 'triangle', delay: i * 0.09, gain: 0.09 }));
-          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.016 });
+          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.28, type: 'triangle', delay: i * 0.09, gain: 0.19 }));
+          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.035 });
         },
-        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.05 }); },
-        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.2, type: 'sawtooth', delay: i * 0.24, gain: 0.05 })); },
-        tab() { noise({ dur: 0.08, freq: 900, gain: 0.025 }); tone(520, { dur: 0.06, delay: 0.03, gain: 0.04 }); },
-        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.04 })); },
-        reset() { tone(620, { dur: 0.28, type: 'triangle', gain: 0.06, slide: 200 }); },
-        dialog() { tone(330, { dur: 0.06, gain: 0.045 }); },
+        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.11 }); },
+        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.22, type: 'sawtooth', delay: i * 0.24, gain: 0.12 })); },
+        tab() { noise({ dur: 0.08, freq: 900, gain: 0.055 }); tone(520, { dur: 0.07, delay: 0.03, gain: 0.11 }); },
+        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.09 })); },
+        reset() { tone(620, { dur: 0.3, type: 'triangle', gain: 0.15, slide: 200 }); },
+        dialog() { tone(330, { dur: 0.07, gain: 0.11 }); },
       };
     })();
 
@@ -2305,7 +2331,7 @@
           <article id="mcq-card-${q.id}" data-key="${key}" data-search="${searchAttr}" class="q-card q-unit scroll-mt-44 bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl p-4 sm:p-5 shadow-card">
             <div class="flex items-start justify-between gap-2.5">
               <h3 class="flex-1 text-sm sm:text-[15px] font-medium text-ink-900 dark:text-white leading-relaxed flex items-start">
-                <span class="qnum">${displayIndex}</span><span>${q.q}</span>
+                <span class="inline-flex items-center justify-center px-2 py-0.5 rounded-lg bg-pine-100 dark:bg-pine-900/60 text-pine-700 dark:text-pine-300 text-xs font-extrabold mr-2 mt-0.5 shrink-0">Câu ${displayIndex}</span><span class="flex-1 min-w-0">${q.q}</span>
               </h3>
               <div class="flex flex-col items-end gap-1.5 shrink-0">
                 ${revealed && answered ? '<span class="chip ' + (isCorrect ? 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' : 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300') + '">' + (isCorrect ? 'Đúng' : 'Sai') + '</span>' : ''}
@@ -2865,7 +2891,7 @@
         case 'toggle-sound': {
           state.soundEnabled = !state.soundEnabled;
           saveState(); renderHeaderControls();
-          if (state.soundEnabled) SoundEngine.tap();
+          if (state.soundEnabled) { SoundEngine.unlock(); SoundEngine.tap(); }
           break;
         }
         case 'toggle-volume-ui': {
@@ -2875,6 +2901,7 @@
         }
         case 'test-sound': {
           if (!state.soundEnabled) { state.soundEnabled = true; saveState(); renderHeaderControls(); }
+          SoundEngine.unlock();
           SoundEngine.correct(3);
           break;
         }
@@ -3010,6 +3037,11 @@
       if (e.shiftKey && e.key === 'ArrowLeft') { nextTopic(-1); e.preventDefault(); return; }
       if (e.key === 'ArrowRight') { moveFocus(1); e.preventDefault(); return; }
       if (e.key === 'ArrowLeft') { moveFocus(-1); e.preventDefault(); return; }
+    });
+
+    // Mở khóa AudioContext từ lần chạm/phím đầu tiên — trình duyệt yêu cầu tương tác của người dùng
+    ['pointerdown', 'keydown', 'touchstart'].forEach(evt => {
+      document.addEventListener(evt, () => SoundEngine.unlock(), { passive: true });
     });
 
     // Theo dõi câu đang xem (khi cuộn)
