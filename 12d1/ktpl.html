@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -62,7 +62,9 @@
     }
     html.dark .kbd { border-color: #3b3931; background: #191813; color: #e9e7e0; }
     input[type="range"] { accent-color: #27754e; cursor: pointer; }
-    /* Toast NỔI — không chiếm chỗ trong bố cục, hiện/ẩn không làm xô lệch các nút đáp án */
+    /* Toast NỔI — không chiếm chỗ trong bố cục, hiện/ẩn không làm xô lệch các nút đáp án.
+       pointer-events:none để bấm XUYÊN QUA toast: cú bấm trúng vùng toast vẫn xuống nút đáp án bên dưới.
+       Chỉ nút đóng (×) là bắt sự kiện. */
     #toastBanner {
       position: fixed;
       left: 50%;
@@ -71,7 +73,9 @@
       z-index: 55;
       width: min(92vw, 30rem);
       box-shadow: 0 12px 32px -14px rgba(17, 16, 9, 0.4);
+      pointer-events: none;
     }
+    #toastBanner button { pointer-events: auto; }
     #toastBanner.fade-slide { animation: toastIn 0.26s ease-out; }
     @keyframes toastIn {
       from { opacity: 0; transform: translate(-50%, 10px); }
@@ -130,10 +134,6 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-2 ml-auto">
-          <div id="streakPill" title="Chuỗi câu trả lời đúng liên tiếp" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-brass-50 dark:bg-brass-800/30 border border-brass-200 dark:border-brass-700 text-brass-700 dark:text-brass-300 text-xs font-bold">
-            <span data-icon="flame" data-icon-cls="w-4 h-4"></span><span id="streakValue" class="font-mono">0</span>
-          </div>
-
           <div id="timerWrap" class="hidden">
             <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 text-xs font-mono font-semibold">
               <span id="timerIcon"></span><span id="timerValue">00:00</span>
@@ -1579,7 +1579,8 @@
     function defaultState() {
       return {
         v: 4,
-        darkMode: !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches),
+        darkMode: true, // mặc định giao diện tối
+        themeV2: true,  // đã áp dụng mặc định tối (bản cũ chưa có cờ này sẽ được chuyển một lần)
         soundEnabled: true,
         volume: 1,
         focusMode: false,
@@ -1611,6 +1612,7 @@
       if (!obj || typeof obj !== 'object') return s;
       const validTabs = ['overview', 'mock'].concat(TOPICS_DATA.map(t => t.id));
       s.darkMode = !!obj.darkMode;
+      s.themeV2 = obj.themeV2 === true; // bản cũ chưa có cờ → sẽ được chuyển sang tối một lần ở init
       s.soundEnabled = obj.soundEnabled !== false;
       s.volume = Math.min(1, Math.max(0, Number(obj.volume) || 0.7));
       s.focusMode = !!obj.focusMode;
@@ -1652,7 +1654,7 @@
           if (!legacy) continue;
           const old = JSON.parse(legacy);
           const s = defaultState();
-          s.darkMode = !!old.darkMode;
+          s.darkMode = true; // phiên bản mới mặc định giao diện tối
           s.soundEnabled = old.soundEnabled !== false;
           if (typeof old.volume === 'number') s.volume = Math.min(1, Math.max(0, old.volume));
           return s;
@@ -1706,34 +1708,40 @@
         } catch (e) { return null; }
       }
       function tone(freq, o) {
-        o = o || {};
-        const c = ready(); if (!c) return;
-        const dur = o.dur || 0.12, type = o.type || 'sine', delay = o.delay || 0, gain = o.gain || 0.1;
-        const t = c.currentTime + delay;
-        const osc = c.createOscillator(), g = c.createGain();
-        osc.type = type;
-        osc.frequency.setValueAtTime(freq, t);
-        if (o.slide) osc.frequency.exponentialRampToValueAtTime(o.slide, t + dur);
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.exponentialRampToValueAtTime(gain, t + 0.015);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-        osc.connect(g); g.connect(master);
-        osc.start(t); osc.stop(t + dur + 0.05);
+        // Âm thanh chỉ là hiệu ứng phụ — KHONG BAO GIỜ được phép văng lỗi làm hỏng việc lưu đáp án
+        try {
+          if (!isFinite(freq) || freq <= 0) return;
+          o = o || {};
+          const c = ready(); if (!c) return;
+          const dur = o.dur || 0.12, type = o.type || 'sine', delay = o.delay || 0, gain = o.gain || 0.1;
+          const t = c.currentTime + delay;
+          const osc = c.createOscillator(), g = c.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, t);
+          if (o.slide) osc.frequency.exponentialRampToValueAtTime(o.slide, t + dur);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(gain, t + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          osc.connect(g); g.connect(master);
+          osc.start(t); osc.stop(t + dur + 0.05);
+        } catch (e) {}
       }
       function noise(o) {
-        o = o || {};
-        const c = ready(); if (!c) return;
-        const dur = o.dur || 0.08, delay = o.delay || 0, gain = o.gain || 0.05, freq = o.freq || 1600;
-        const t = c.currentTime + delay;
-        const len = Math.max(1, Math.floor(c.sampleRate * dur));
-        const buf = c.createBuffer(1, len, c.sampleRate);
-        const d = buf.getChannelData(0);
-        for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
-        const src = c.createBufferSource(); src.buffer = buf;
-        const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 1.4;
-        const g = c.createGain(); g.gain.value = gain;
-        src.connect(f); f.connect(g); g.connect(master);
-        src.start(t);
+        try {
+          o = o || {};
+          const c = ready(); if (!c) return;
+          const dur = o.dur || 0.08, delay = o.delay || 0, gain = o.gain || 0.05, freq = o.freq || 1600;
+          const t = c.currentTime + delay;
+          const len = Math.max(1, Math.floor(c.sampleRate * dur));
+          const buf = c.createBuffer(1, len, c.sampleRate);
+          const d = buf.getChannelData(0);
+          for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+          const src = c.createBufferSource(); src.buffer = buf;
+          const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 1.4;
+          const g = c.createGain(); g.gain.value = gain;
+          src.connect(f); f.connect(g); g.connect(master);
+          src.start(t);
+        } catch (e) {}
       }
       const LADDER = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51];
       return {
@@ -1751,10 +1759,11 @@
         select() { tone(440, { dur: 0.08, gain: 0.24 }); tone(660, { dur: 0.06, delay: 0.055, gain: 0.18 }); },
         // CÂU ĐÚNG: giọng SÁNG — "ting-ting" cao, vui, bay lên (càng combo càng cao)
         correct(combo) {
-          const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 2);
+          // giới hạn chỉ số để không bao giờ tràn mảng nốt (lỗi cũ: combo ≥ 7 → LADDER[8] = undefined → NaN → văng lỗi, đáp án không được lưu)
+          const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 3);
           tone(LADDER[i], { dur: 0.12, gain: 0.34 });
           tone(LADDER[i + 2], { dur: 0.24, delay: 0.09, gain: 0.32 });
-          tone(LADDER[i + 4] || 1567.98, { dur: 0.14, delay: 0.2, gain: 0.12, type: 'triangle' });
+          tone(LADDER[i + 4] || LADDER[LADDER.length - 1], { dur: 0.14, delay: 0.2, gain: 0.12, type: 'triangle' });
         },
         // CÂU SAI: giọng TRẦM — "bzzt-bzzt" rè, thấp, chùng xuống (khác hẳn giọng đúng)
         wrong() {
@@ -1855,19 +1864,15 @@
       return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
     }
     function handleStreak(ok) {
+      // Chỉ còn âm thanh + đếm nội bộ — KHÔNG còn thông báo chuỗi hiển thị để không làm gián đoạn lúc làm bài
       if (ok) {
         state.streak++;
         if (state.streak > state.bestStreak) state.bestStreak = state.streak;
         SoundEngine.correct(state.streak);
-        if (state.streak > 0 && state.streak % 5 === 0) {
-          SoundEngine.milestone();
-          showToast('Chuỗi ' + state.streak + ' câu đúng liên tiếp! Giữ phong độ.', 'success', 'flame');
-        }
       } else {
         state.streak = 0;
         SoundEngine.wrong();
       }
-      const sv = byId('streakValue'); if (sv) sv.textContent = state.streak;
     }
 
     // =========================================================================
@@ -1888,7 +1893,7 @@
       byId('toastText').innerHTML = msg;
       el.className = 'px-4 py-3 rounded-xl border text-sm font-medium flex items-start gap-2.5 fade-slide ' + TOAST_STYLES[type];
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(hideToast, 5200);
+      toastTimer = setTimeout(hideToast, 3600);
     }
     function hideToast() { const el = byId('toastBanner'); if (el) el.classList.add('hidden'); }
     function openConfirm(title, message, onOk, okLabel) {
@@ -2077,7 +2082,6 @@
       inst.className = state.mode === 'instant' ? activeCls : idleCls;
       exam.className = state.mode === 'exam' ? activeCls : idleCls;
 
-      byId('streakValue').textContent = state.streak;
       byId('soundOnIcon').classList.toggle('hidden', !state.soundEnabled);
       byId('soundOffIcon').classList.toggle('hidden', state.soundEnabled);
       const vr = byId('volumeRange');
@@ -2333,8 +2337,8 @@
             let cls = 'bg-white dark:bg-ink-800/60 border-ink-200 dark:border-ink-700 hover:border-pine-400 hover:bg-pine-50/50 dark:hover:bg-pine-900/20';
             let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300';
             if (revealed && answered) {
-              if (idx === q.ans) { cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold pop-in'; badge = 'bg-pine-600 text-white'; }
-              else if (idx === chosen) { cls = 'bg-clay-50 dark:bg-clay-800/25 border-clay-500 text-clay-900 dark:text-clay-100 shake-x'; badge = 'bg-clay-600 text-white'; }
+              if (idx === q.ans) { cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold'; badge = 'bg-pine-600 text-white'; }
+              else if (idx === chosen) { cls = 'bg-clay-50 dark:bg-clay-800/25 border-clay-500 text-clay-900 dark:text-clay-100'; badge = 'bg-clay-600 text-white'; }
             } else if (idx === chosen) {
               cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold';
               badge = 'bg-pine-600 text-white';
@@ -2348,7 +2352,7 @@
           }).join('');
 
           const expHtml = revealed && answered ? `
-            <div class="mt-3 p-3.5 rounded-xl border text-xs sm:text-sm leading-relaxed fade-slide ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+            <div class="mt-3 p-3.5 rounded-xl border text-xs sm:text-sm leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
               <span class="font-bold inline-flex items-center gap-1.5 flex-wrap">${isCorrect ? ic('check', 'w-4 h-4') + ' Chính xác!' : ic('x', 'w-4 h-4') + ' Chưa đúng — đáp án đúng: ' + OPTION_LABELS[q.ans] + '.'}</span>
               <span class="ml-1">${q.exp}</span>
             </div>` : '';
@@ -2410,7 +2414,7 @@
               return 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-200 border-ink-300 dark:border-ink-600 hover:border-pine-400';
             };
             const expHtml = revealed && answered ? `
-              <div class="mt-2.5 p-2.5 rounded-xl text-xs border fade-slide leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+              <div class="mt-2.5 p-2.5 rounded-xl text-xs border leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
                 <span class="font-bold">${isCorrect ? 'Đúng rồi.' : 'Chưa đúng — đáp án: ' + (it.ans ? 'Đúng' : 'Sai') + '.'}</span> ${it.exp}
               </div>` : '';
             return `
@@ -2645,7 +2649,17 @@
     // =========================================================================
     // 9. HÀNH ĐỘNG
     // =========================================================================
+    // Vòng sáng quanh thẻ câu vừa được trả lời — phản hồi rõ ràng mà không gây nhấp nháy toàn trang
+    function flashAnsweredCard(key) {
+      const unit = document.querySelector('.q-unit[data-key="' + cssEscape(key) + '"]');
+      const card = unit ? (unit.classList.contains('q-card') ? unit : unit.closest('.q-card')) : null;
+      if (card) {
+        card.classList.add('flash-card');
+        setTimeout(() => card.classList.remove('flash-card'), 1400);
+      }
+    }
     function answerMcq(key, idx) {
+      hideToast(); // đang bấm đáp án → ẩn ngay thông báo cũ để không vướng màn hình
       const parts = key.split('_');
       const topicId = parts[0];
       const q = findMcq(topicId, parts[1]);
@@ -2661,8 +2675,10 @@
       }
       saveState();
       render(true);
+      flashAnsweredCard(key);
     }
     function answerTf(key, val) {
+      hideToast(); // đang bấm đáp án → ẩn ngay thông báo cũ để không vướng màn hình
       const parts = key.split('_');
       const topic = getTopic(parts[0]);
       const p = topic.tf.find(x => String(x.id) === parts[1]);
@@ -2679,6 +2695,7 @@
       }
       saveState();
       render(true);
+      flashAnsweredCard(key);
     }
     function toggleFlag(key) {
       if (state.flags[key]) { delete state.flags[key]; SoundEngine.unflag(); }
@@ -3129,6 +3146,12 @@
       document.querySelectorAll('[data-icon]').forEach(el => {
         el.innerHTML = ic(el.dataset.icon, el.dataset.iconCls || 'w-4 h-4');
       });
+      // Chuyển người dùng bản cũ sang giao diện tối đúng một lần (lựa chọn sau đó được tôn trọng)
+      if (!state.themeV2) {
+        state.themeV2 = true;
+        state.darkMode = true;
+        saveState();
+      }
       applyTheme();
       render();
       if (!state.onboarded) {
