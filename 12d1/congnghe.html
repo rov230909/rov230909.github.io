@@ -1,0 +1,2927 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Công Nghệ 12 — Đề cương cuối kì 1</title>
+  <meta name="description" content="Bộ đề ôn tập Công Nghệ 12 cuối kì 1: 84 câu trắc nghiệm, xem đáp án ngay hoặc chế độ thi, phím tắt và lưu tiến độ tự động." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231f5d40'/%3E%3Cpath%20d='M32%2015c-5-3.5-12-3.5-17-1.5v35c5-2%2012-2%2017%201.5%205-3.5%2012-3.5%2017-1.5v-35c-5-2-12-2-17%201.5z'%20fill='none'%20stroke='white'%20stroke-width='4'%20stroke-linejoin='round'/%3E%3Cpath%20d='M32%2015v35'%20stroke='white'%20stroke-width='4'/%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            paper: { 50: '#faf8f2', 100: '#f3efe4', 200: '#e7e1d1', 300: '#d3cab3', 400: '#b0a58a' },
+            ink: { 50: '#f6f5f2', 100: '#e9e7e0', 200: '#d4d1c7', 300: '#b3afa1', 400: '#8f8b7d', 500: '#6e6a5e', 600: '#524f45', 700: '#3b3931', 800: '#26251f', 900: '#191813', 950: '#111009' },
+            pine: { 50: '#eff7f1', 100: '#dcefe1', 200: '#bbdfc7', 300: '#8fc9a5', 400: '#5cad7f', 500: '#3a9163', 600: '#27754e', 700: '#1f5d40', 800: '#1a4a34', 900: '#163c2b' },
+            brass: { 50: '#fbf6ea', 100: '#f5ebd3', 200: '#ead6a5', 300: '#ddbd72', 400: '#cd9f45', 500: '#bd8527', 600: '#a06b1c', 700: '#7f531a', 800: '#68441c' },
+            clay: { 50: '#fbf1ec', 100: '#f6e0d6', 200: '#eec3b1', 300: '#e29c81', 400: '#d27454', 500: '#bd5734', 600: '#a24427', 700: '#863720', 800: '#6f2f1e' },
+          },
+          boxShadow: { card: '0 1px 2px rgba(17,16,9,.05), 0 10px 28px -16px rgba(17,16,9,.25)' },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    html { color-scheme: light; }
+    html.dark { color-scheme: dark; }
+    body {
+      background-image: radial-gradient(circle at 1px 1px, rgba(31, 93, 64, 0.07) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+    html.dark body {
+      background-image: radial-gradient(circle at 1px 1px, rgba(140, 201, 165, 0.05) 1px, transparent 0);
+    }
+    .fade-slide { animation: fadeSlide .28s ease-out; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .pop-in { animation: popIn .25s ease-out; }
+    @keyframes popIn { from { transform: scale(.96); opacity: .4; } to { transform: scale(1); opacity: 1; } }
+    .shake-x { animation: shakeX .3s ease-in-out; }
+    @keyframes shakeX { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+    .flash-card { animation: flashCard 1.3s ease-out; }
+    @keyframes flashCard { 0% { box-shadow: 0 0 0 3px rgba(58, 145, 99, .55); } 100% { box-shadow: 0 0 0 3px rgba(58, 145, 99, 0); } }
+    .confetti-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+    dialog { padding: 0; border: none; background: transparent; }
+    dialog::backdrop { background: rgba(17, 16, 9, .5); backdrop-filter: blur(3px); }
+    dialog[open] > div { animation: fadeSlide .22s ease-out; }
+    .kbd {
+      display: inline-flex; align-items: center; justify-content: center; min-width: 1.7rem;
+      padding: .12rem .45rem; border-radius: .4rem; font-family: 'JetBrains Mono', monospace;
+      font-size: .72rem; font-weight: 600; line-height: 1.3;
+      border: 1px solid #d3cab3; border-bottom-width: 2.5px; background: #faf8f2; color: #3b3931;
+    }
+    html.dark .kbd { border-color: #3b3931; background: #191813; color: #e9e7e0; }
+    input[type="range"] { accent-color: #27754e; cursor: pointer; }
+    /* Toast NỔI — không chiếm chỗ trong bố cục, hiện/ẩn không làm xô lệch các nút đáp án.
+       pointer-events:none để bấm XUYÊN QUA toast: cú bấm trúng vùng toast vẫn xuống nút đáp án bên dưới.
+       Chỉ nút đóng (×) là bắt sự kiện. */
+    #toastBanner {
+      position: fixed;
+      left: 50%;
+      bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 55;
+      width: min(92vw, 30rem);
+      box-shadow: 0 12px 32px -14px rgba(17, 16, 9, 0.4);
+      pointer-events: none;
+    }
+    #toastBanner button { pointer-events: auto; }
+    #toastBanner.fade-slide { animation: toastIn 0.26s ease-out; }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translate(-50%, 10px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    /* Bấm nhanh trên mobile: không bị trễ double-tap-zoom, không bôi đen chữ */
+    button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+    .flagdot { position: absolute; top: -4px; right: -4px; width: 8px; height: 8px; border-radius: 999px; background: #cd9f45; box-shadow: 0 0 0 2px #faf8f2; }
+    html.dark .flagdot { box-shadow: 0 0 0 2px #191813; }
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(110, 106, 94, .35); border-radius: 999px; border: 2px solid transparent; background-clip: content-box; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(110, 106, 94, .55); border: 2px solid transparent; background-clip: content-box; }
+    :focus-visible { outline: 2px solid #3a9163; outline-offset: 2px; border-radius: 4px; }
+    ::selection { background: rgba(58, 145, 99, .25); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+  <style type="text/tailwindcss">
+    .card { @apply bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl shadow-card; }
+    .btn { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none; }
+    .btn-primary { @apply inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-pine-700 hover:bg-pine-800 text-white shadow-sm; }
+    .btn-outline { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-white dark:bg-ink-800 border border-ink-300 dark:border-ink-600 text-ink-700 dark:text-ink-200 hover:border-pine-500 hover:text-pine-700 dark:hover:text-pine-300; }
+    .btn-ghost { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none text-ink-600 dark:text-ink-300 hover:bg-ink-100 dark:hover:bg-ink-800; }
+    .btn-danger { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-clay-600 hover:bg-clay-700 text-white shadow-sm; }
+    .btn-brass { @apply inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold cursor-pointer transition select-none bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300 border border-brass-300 dark:border-brass-700 hover:bg-brass-200 dark:hover:bg-brass-800/60; }
+    .chip { @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold; }
+    .eyebrow { @apply flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.14em] text-pine-700 dark:text-pine-300; }
+    .iconbtn { @apply w-9 h-9 rounded-xl bg-white dark:bg-ink-800 border border-ink-200 dark:border-ink-700 flex items-center justify-center text-ink-600 dark:text-ink-200 hover:bg-ink-100 dark:hover:bg-ink-700 transition cursor-pointer; }
+    .navcell { @apply h-9 rounded-lg border text-xs font-mono font-bold transition hover:scale-105 cursor-pointer relative select-none; }
+    .seg { @apply px-2.5 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition select-none; }
+    .tfbtn { @apply px-4 py-2 min-h-[38px] rounded-lg border text-xs font-bold cursor-pointer transition select-none; }
+    .optbtn { @apply w-full text-left p-3 sm:p-3.5 rounded-xl border transition cursor-pointer flex items-start gap-3 select-none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-paper-50 dark:bg-ink-950 text-ink-800 dark:text-ink-100 antialiased transition-colors duration-200">
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== Header ===== -->
+  <header class="sticky top-0 z-40 border-b border-ink-200/80 dark:border-ink-800 bg-paper-50/90 dark:bg-ink-950/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5">
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-2 py-2.5">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pine-700 to-pine-500 text-white flex items-center justify-center shadow-sm shrink-0" title="Công Nghệ">
+            <span data-icon="bulb" data-icon-cls="w-5 h-5"></span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <h1 class="font-serif font-bold text-base sm:text-lg leading-tight text-ink-900 dark:text-white">Ôn tập Công Nghệ 12</h1>
+              <span class="chip bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300"><span data-icon="badge" data-icon-cls="w-3 h-3"></span>Công Nghệ</span>
+              <span class="chip bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300"><span data-icon="grad" data-icon-cls="w-3 h-3"></span>Lớp 12</span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-ink-500 dark:text-ink-400 truncate">Đề cương cuối kì 1 · 84 câu trắc nghiệm · Phím tắt A–D</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 ml-auto">
+          <div id="timerWrap" class="hidden">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700 text-ink-700 dark:text-ink-200 text-xs font-mono font-semibold">
+              <span id="timerIcon"></span><span id="timerValue">00:00</span>
+            </div>
+          </div>
+
+          <div class="inline-flex p-1 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700" role="group" aria-label="Chế độ làm bài">
+            <button id="modeInstantBtn" type="button" data-action="set-mode" data-mode="instant" class="seg">Xem đáp án ngay</button>
+            <button id="modeExamBtn" type="button" data-action="set-mode" data-mode="exam" class="seg">Chế độ thi</button>
+          </div>
+
+          <div class="relative">
+            <button id="soundToggleBtn" type="button" data-action="toggle-volume-ui" aria-label="Âm lượng" title="Âm lượng" class="iconbtn">
+              <span id="soundOnIcon" data-icon="volume" data-icon-cls="w-4 h-4"></span>
+              <span id="soundOffIcon" class="hidden text-ink-400" data-icon="volumeOff" data-icon-cls="w-4 h-4"></span>
+            </button>
+            <div id="volumePop" class="hidden absolute right-0 top-full mt-2 w-48 card p-3 z-50">
+              <div class="flex items-center justify-between text-xs font-semibold mb-2">
+                <span>Âm lượng</span>
+                <span id="volLabel" class="font-mono text-ink-500 dark:text-ink-400">70%</span>
+              </div>
+              <input id="volumeRange" type="range" min="0" max="100" step="5" value="70" aria-label="Mức âm lượng" />
+              <div class="flex items-center justify-between mt-2.5">
+                <button type="button" data-action="test-sound" class="btn-ghost !px-2.5 !py-1"><span data-icon="play" data-icon-cls="w-3.5 h-3.5"></span>Nghe thử</button>
+                <button type="button" data-action="toggle-sound" class="btn-ghost !px-2.5 !py-1" id="muteBtn"><span data-icon="volumeOff" data-icon-cls="w-3.5 h-3.5"></span>Tắt tiếng</button>
+              </div>
+            </div>
+          </div>
+
+          <button id="focusToggleBtn" type="button" data-action="toggle-focus" aria-label="Chế độ tập trung" title="Chế độ tập trung" class="iconbtn"><span data-icon="focus" data-icon-cls="w-4 h-4"></span></button>
+          <button id="themeToggleBtn" type="button" data-action="toggle-theme" aria-label="Sáng / tối" title="Giao diện sáng / tối" class="iconbtn">
+            <span data-icon="sun" data-icon-cls="w-4 h-4 hidden dark:block text-brass-400"></span>
+            <span data-icon="moon" data-icon-cls="w-4 h-4 block dark:hidden"></span>
+          </button>
+          <button type="button" data-action="toggle-help" aria-label="Phím tắt" title="Phím tắt và hướng dẫn" class="iconbtn"><span data-icon="help" data-icon-cls="w-4 h-4"></span></button>
+        </div>
+      </div>
+
+      <nav id="mainTabs" class="flex items-center gap-1.5 overflow-x-auto pb-2 -mx-1 px-1" aria-label="Điều hướng chính"></nav>
+    </div>
+    <div class="h-0.5 w-full bg-ink-200/60 dark:bg-ink-800 overflow-hidden">
+      <div id="globalProgressBar" class="h-full bg-gradient-to-r from-pine-700 via-pine-500 to-brass-400 transition-all duration-500" style="width: 0%"></div>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main class="max-w-6xl w-full mx-auto px-3 sm:px-5 py-5 flex-1">
+    <div id="toastBanner" role="status" aria-live="polite" class="hidden px-4 py-3 rounded-xl border text-sm font-medium flex items-start gap-2.5 fade-slide">
+      <span id="toastIcon" class="shrink-0 mt-0.5"></span>
+      <span id="toastText" class="flex-1 leading-relaxed"></span>
+      <button type="button" data-action="hide-toast" aria-label="Đóng thông báo" class="shrink-0 opacity-60 hover:opacity-100 cursor-pointer"><span data-icon="x" data-icon-cls="w-4 h-4"></span></button>
+    </div>
+    <div id="appView" class="fade-slide"></div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="border-t border-ink-200 dark:border-ink-800 bg-white dark:bg-ink-900/60 mt-10">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-ink-500 dark:text-ink-400">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-6 h-6 rounded-lg bg-gradient-to-br from-pine-700 to-pine-500 text-white flex items-center justify-center shrink-0"><span data-icon="scale" data-icon-cls="w-3.5 h-3.5"></span></span>
+        <span><strong class="text-ink-700 dark:text-ink-200">Công Nghệ</strong> · Đề cương ôn tập cuối kì 1 Công Nghệ 12</span>
+      </div>
+      <div class="flex items-center gap-1.5"><span data-icon="clock" data-icon-cls="w-3.5 h-3.5"></span>Tiến độ được lưu tự động trên trình duyệt này</div>
+    </div>
+  </footer>
+
+  <!-- ===== Dialogs ===== -->
+  <dialog id="confirmModal" class="w-[calc(100%-2rem)] max-w-md">
+    <div class="card !shadow-xl p-5">
+      <div class="flex items-start gap-3">
+        <div class="w-9 h-9 rounded-xl bg-clay-50 dark:bg-clay-800/30 text-clay-600 dark:text-clay-300 flex items-center justify-center shrink-0"><span data-icon="alert" data-icon-cls="w-5 h-5"></span></div>
+        <div class="min-w-0">
+          <h3 id="confirmTitle" class="font-serif font-bold text-base text-ink-900 dark:text-white"></h3>
+          <p id="confirmMessage" class="text-sm text-ink-600 dark:text-ink-300 mt-1 leading-relaxed"></p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 mt-5">
+        <button type="button" data-action="confirm-cancel" class="btn-outline">Hủy bỏ</button>
+        <button type="button" data-action="confirm-ok" id="confirmOkBtn" class="btn-danger">Đồng ý</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="helpModal" class="w-[calc(100%-2rem)] max-w-lg">
+    <div class="card !shadow-xl p-5 sm:p-6">
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <h3 class="font-serif font-bold text-lg text-ink-900 dark:text-white flex items-center gap-2"><span data-icon="keyboard" data-icon-cls="w-5 h-5 text-pine-600 dark:text-pine-400"></span>Phím tắt</h3>
+        <button type="button" data-action="toggle-help" aria-label="Đóng" class="iconbtn !w-8 !h-8"><span data-icon="x" data-icon-cls="w-4 h-4"></span></button>
+      </div>
+      <div class="space-y-2 text-sm">
+        <div class="flex items-center justify-between gap-3"><span>Chọn đáp án A – D của câu đang tập trung</span><span class="flex gap-1"><kbd class="kbd">A</kbd><kbd class="kbd">B</kbd><kbd class="kbd">C</kbd><kbd class="kbd">D</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chọn đáp án Đúng / Sai</span><span class="flex gap-1"><kbd class="kbd">Đ</kbd><kbd class="kbd">T</kbd><kbd class="kbd">S</kbd><kbd class="kbd">F</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Đánh dấu / bỏ đánh dấu câu xem lại</span><span class="flex gap-1"><kbd class="kbd">M</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chuyển đến câu trước / sau</span><span class="flex gap-1"><kbd class="kbd">←</kbd><kbd class="kbd">→</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Chuyển chủ đề</span><span class="flex gap-1"><kbd class="kbd">Shift</kbd><kbd class="kbd">←</kbd><kbd class="kbd">→</kbd></span></div>
+        <div class="flex items-center justify-between gap-3"><span>Mở bảng phím tắt này</span><span class="flex gap-1"><kbd class="kbd">H</kbd></span></div>
+      </div>
+      <div class="mt-4 p-3 rounded-xl bg-pine-50 dark:bg-pine-900/30 border border-pine-200 dark:border-pine-800 text-xs leading-relaxed text-pine-800 dark:text-pine-200 flex gap-2">
+        <span data-icon="bulb" data-icon-cls="w-4 h-4 shrink-0 mt-0.5"></span>
+        <span>Câu đang tập trung là câu có viền xanh gần đầu trang hoặc câu bạn vừa bấm vào. Ở chế độ thi, đáp án sẽ ẩn đến khi bạn bấm «Nộp bài».</span>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div style="max-width:40rem;margin:3rem auto;padding:1.5rem;border:1px solid #d3cab3;border-radius:1rem;font-family:sans-serif;text-align:center">
+      Ứng dụng cần JavaScript để chạy. Vui lòng bật JavaScript rồi tải lại trang.
+    </div>
+  </noscript>
+
+  <script>
+    'use strict';
+    const byId = (id) => document.getElementById(id);
+
+    // =========================================================================
+    // 1. BỘ ICON SVG (LUCKONE-STYLE, KHÔNG DÙNG EMOJI)
+    // =========================================================================
+    const SVG_PATHS = {
+      flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+      timer: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>',
+      hourglass: '<path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/>',
+      volume: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>',
+      volumeOff: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
+      focus: '<circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/>',
+      sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>',
+      moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+      help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+      check: '<path d="M20 6 9 17l-5-5"/>',
+      x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+      bookmark: '<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
+      search: '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+      filter: '<polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>',
+      shuffle: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>',
+      reset: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+      trophy: '<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',
+      target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+      book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+      bookOpen: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+      scale: '<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+      leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
+      landmark: '<line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/>',
+      house: '<path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M10 21v-6h4v6"/>',
+      wallet: '<path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>',
+      shield: '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
+      clipboard: '<rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>',
+      handshake: '<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>',
+      users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+      grad: '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',
+      download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
+      upload: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/>',
+      play: '<polygon points="6 3 20 12 6 21 6 3"/>',
+      send: '<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>',
+      chevL: '<path d="m15 18-6-6 6-6"/>',
+      chevR: '<path d="m9 18 6-6-6-6"/>',
+      list: '<path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/>',
+      award: '<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>',
+      star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+      info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+      alert: '<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
+      clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+      bulb: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
+      fileText: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+      badge: '<path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/>',
+      gauge: '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>',
+      keyboard: '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.01"/><path d="M10 8h.01"/><path d="M14 8h.01"/><path d="M18 8h.01"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/><path d="M7 16h10"/>',
+    };
+    function ic(name, cls) {
+      const p = SVG_PATHS[name] || SVG_PATHS.info;
+      return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="' + (cls || 'w-4 h-4') + '" aria-hidden="true">' + p + '</svg>';
+    }
+
+    // =========================================================================
+    // 2. DỮ LIỆU BỘ ĐỀ (CÔNG NGHỆ 12 — CUỐI KÌ 1)
+    // =========================================================================
+    const TOPICS_DATA = [
+  {
+    "id": "cn12",
+    "shortTitle": "Công nghệ 12",
+    "subtitle": "Đề cương ôn tập cuối kì 1 (2026–2027)",
+    "color": "from-pine-700 to-pine-500",
+    "icon": "bulb",
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Khi tính toán dòng điện cho các tải có động cơ (như tủ lạnh), hệ số công suất cosφ thường chọn là bao nhiêu?",
+        "opts": [
+          "Chọn bằng 0,5.",
+          "Chọn bằng 0,8.",
+          "Chọn bằng 1,0.",
+          "Chọn bằng 1,2."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 2,
+        "q": "Đặc điểm hoạt động của mạng điện sản xuất và mạng điện chiếu sáng trong xưởng là gì?",
+        "opts": [
+          "Hoạt động phụ thuộc nhau.",
+          "Hoạt động nối tiếp nhau.",
+          "Hoạt động độc lập nhau.",
+          "Hoạt động luân phiên nhau."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 3,
+        "q": "Thông số dòng điện 5(20) A ghi trên công tơ điện có ý nghĩa là gì?",
+        "opts": [
+          "Định mức 20 A, tối đa 5 A.",
+          "Định mức 5 A, tối đa 20 A.",
+          "Cấp chính xác là 5% đến 20%.",
+          "Điện áp từ 5 V đến 20 V."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 4,
+        "q": "Sai số cho phép về điện áp và tần số của mạng điện hạ áp sinh hoạt là bao nhiêu?",
+        "opts": [
+          "Không quá ±2%.",
+          "Không quá ±5%.",
+          "Không quá ±10%.",
+          "Không quá ±15%."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 5,
+        "q": "Trong thiết kế lưới điện, việc bù công suất phản kháng nhằm mục đích gì?",
+        "opts": [
+          "Giảm tổn thất công suất.",
+          "Tăng dòng điện truyền tải.",
+          "Làm nóng dây dẫn điện.",
+          "Tăng sai số đồng hồ đo."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 6,
+        "q": "Nội dung nào sau đây không thuộc quá trình của ngành kĩ thuật điện?",
+        "opts": [
+          "Sản xuất điện năng.",
+          "Truyền tải điện năng.",
+          "Phân phối điện năng.",
+          "Khai thác khoáng sản."
+        ],
+        "ans": 3,
+        "exp": "Đáp án đúng là D."
+      },
+      {
+        "id": 7,
+        "q": "Hành động nào dưới đây thể hiện việc sử dụng điện tiết kiệm và hiệu quả trong gia đình?",
+        "opts": [
+          "Bật điều hòa liên tục ở nhiệt độ thấp.",
+          "Tắt các thiết bị khi không sử dụng.",
+          "Mở cửa tủ lạnh để làm mát phòng.",
+          "Bật tất cả đèn chiếu sáng cả ngày."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 8,
+        "q": "Tủ điện phân phối tổng trong mạng điện hạ áp sinh hoạt thường dùng loại aptomat nào?",
+        "opts": [
+          "Loại một pha MCB.",
+          "Loại một pha MCCB.",
+          "Loại ba pha ACB.",
+          "Loại một pha RCBO."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 9,
+        "q": "Việc sử dụng nồi cơm điện thay thế bếp củi truyền thống thể hiện vai trò gì của kĩ thuật điện?",
+        "opts": [
+          "Tự động hóa sản xuất.",
+          "Nâng cao chất lượng sống.",
+          "Phát triển lưới điện mới.",
+          "Tăng lượng khí nhà kính."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 10,
+        "q": "Thiết bị điện có chức năng đóng - cắt nguồn điện và tự động ngắt mạch khi xảy ra sự cố quá tải là:",
+        "opts": [
+          "Cầu dao điện.",
+          "Aptomat (MCB).",
+          "Công tắc điện.",
+          "Chuông điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 11,
+        "q": "Để điều khiển một bóng đèn từ hai vị trí khác nhau, ta cần sử dụng loại công tắc nào?",
+        "opts": [
+          "Công tắc hai cực.",
+          "Công tắc ba cực.",
+          "Công tắc bốn cực.",
+          "Công tắc cảm biến."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 12,
+        "q": "Vị trí kĩ sư trong lĩnh vực kĩ thuật điện yêu cầu trình độ đào tạo nào?",
+        "opts": [
+          "Trình độ sơ cấp nghề.",
+          "Trình độ trung cấp nghề.",
+          "Trình độ cao đẳng nghề.",
+          "Trình độ đại học trở lên."
+        ],
+        "ans": 3,
+        "exp": "Đáp án đúng là D."
+      },
+      {
+        "id": 13,
+        "q": "Thiết bị nào trong hệ thống điện gia đình dùng để đo lượng điện năng tiêu thụ?",
+        "opts": [
+          "Cầu dao điện.",
+          "Công tơ điện.",
+          "Aptomat tổng.",
+          "Công tắc điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 14,
+        "q": "Trong máy phát điện ba pha, ba cuộn dây trên stator được đặt lệch nhau một góc bao nhiêu?",
+        "opts": [
+          "Lệch nhau góc 60°.",
+          "Lệch nhau góc 90°.",
+          "Lệch nhau góc 120°.",
+          "Lệch nhau góc 180°."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 15,
+        "q": "Công suất tiêu thụ của mạng điện sản xuất quy mô nhỏ nằm trong khoảng nào?",
+        "opts": [
+          "Vài trăm W đến vài kW.",
+          "Vài chục đến vài trăm kW.",
+          "Vài nghìn đến chục nghìn kW.",
+          "Trên vài trăm nghìn kW."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 16,
+        "q": "Giải pháp hiệu quả nhất để giảm chi phí tiền điện chiếu sáng cho xưởng sản xuất là:",
+        "opts": [
+          "Sơn tường màu tối trong xưởng.",
+          "Thay thế đèn cũ bằng đèn LED.",
+          "Tắt bớt một nửa số bóng đèn.",
+          "Dùng máy phát điện dự phòng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 17,
+        "q": "Ký hiệu chữ cái MCB trên sơ đồ điện gia đình dùng để chỉ thiết bị nào?",
+        "opts": [
+          "Công tơ điện một pha.",
+          "Aptomat bảo vệ hạ áp.",
+          "Công tắc điện hai cực.",
+          "Cầu chì bảo vệ mạch."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 18,
+        "q": "Quy tắc an toàn bắt buộc phải thực hiện trước khi tiến hành sửa chữa mạng điện gia đình là:",
+        "opts": [
+          "Mang guốc gỗ bảo hộ.",
+          "Ngắt nguồn điện hoàn toàn.",
+          "Dùng tay trần kiểm tra.",
+          "Bật đèn chiếu sáng tối đa."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 19,
+        "q": "Hệ thống chống sét cho các tòa nhà giúp loại bỏ nguy cơ nào sau đây?",
+        "opts": [
+          "Sụt áp đường dây.",
+          "Điện áp cao từ sét.",
+          "Quá tải ổ cắm điện.",
+          "Mất điện đột ngột."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 20,
+        "q": "Khi phát hiện một đường dây điện bị đứt và rơi xuống đất gần nơi mình đứng, em cần làm gì?",
+        "opts": [
+          "Nhặt dây lên cất đi.",
+          "Tránh xa và cảnh báo.",
+          "Dùng tay gạt sang bên.",
+          "Đứng gần để quay phim."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 21,
+        "q": "Để điều khiển độc lập 2 cụm đèn chiếu sáng phòng khách từ 2 công tắc riêng biệt, người ta sử dụng:",
+        "opts": [
+          "Sơ đồ 1 công tắc điều khiển 2 đèn.",
+          "Sơ đồ 2 công tắc điều khiển 2 đèn.",
+          "Sơ đồ 2 công tắc nối tiếp 1 đèn.",
+          "Sơ đồ 1 công tắc nối tiếp 2 đèn."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 22,
+        "q": "Một bình nước nóng có công suất 2 200 W (cosφ = 1), điện áp 220 V, hệ số an toàn 1,2. Dòng điện định mức tối thiểu của aptomat cần chọn là bao nhiêu?",
+        "opts": [
+          "Iđm = 10 A.",
+          "Iđm = 12 A.",
+          "Iđm = 16 A.",
+          "Iđm = 20 A."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 23,
+        "q": "Khi thiết kế các đường rẽ nhánh từ tủ điện khu vực đến các hộ dân, cần đảm bảo yêu cầu kĩ thuật nào?",
+        "opts": [
+          "Cân bằng tải giữa pha.",
+          "Giảm số lượng công tơ.",
+          "Tăng chiều dài dây dẫn.",
+          "Dùng dây dẫn thật nhỏ."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 24,
+        "q": "Sơ đồ nguyên lí của hệ thống điện gia đình không thể hiện nội dung nào sau đây?",
+        "opts": [
+          "Mối liên hệ giữa phần tử.",
+          "Hoạt động của mạch điện.",
+          "Vị trí lắp đặt cụ thể.",
+          "Kí hiệu các thiết bị điện."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 25,
+        "q": "Trước khi thi công lắp đặt mạch điện cho ngôi nhà mới, người thợ cần dùng sơ đồ nào để dự trù vật tư?",
+        "opts": [
+          "Sơ đồ khối.",
+          "Sơ đồ nguyên lí.",
+          "Sơ đồ lắp đặt.",
+          "Sơ đồ tư duy."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 26,
+        "q": "Một công ty tuyển dụng người chịu trách nhiệm chỉ đạo, tổ chức vận hành hệ thống điện của tòa nhà. Vị trí này thuộc nhóm công việc nào?",
+        "opts": [
+          "Thiết kế điện.",
+          "Lắp đặt điện.",
+          "Vận hành điện.",
+          "Sửa chữa điện."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 27,
+        "q": "Cấu trúc chung của hệ thống điện quốc gia gồm ba thành phần chính nào?",
+        "opts": [
+          "Nguồn, lưới và tải.",
+          "Trạm, dây và nhà.",
+          "Nguồn, trạm và dây.",
+          "Trạm, lưới và tải."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 28,
+        "q": "Định luật cảm ứng điện từ được Michael Faraday phát hiện vào năm nào?",
+        "opts": [
+          "Năm 1821.",
+          "Năm 1831.",
+          "Năm 1841.",
+          "Năm 1851."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 29,
+        "q": "Biện pháp nào giúp bảo vệ con người tránh bị điện giật khi thiết bị vỏ kim loại bị rò điện?",
+        "opts": [
+          "Tăng điện áp nguồn.",
+          "Thực hiện nối đất.",
+          "Dùng dây dẫn nhỏ.",
+          "Tháo bỏ nắp đậy tủ."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 30,
+        "q": "Mạng điện hạ áp dùng trong sinh hoạt tại Việt Nam có tần số định mức là bao nhiêu?",
+        "opts": [
+          "Tần số 40 Hz.",
+          "Tần số 50 Hz.",
+          "Tần số 60 Hz.",
+          "Tần số 70 Hz."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 31,
+        "q": "Cấu trúc chung của hệ thống điện quốc gia bao gồm các thành phần chính theo thứ tự truyền tải là:",
+        "opts": [
+          "Nguồn điện → Lưới điện → Tải tiêu thụ.",
+          "Lưới điện → Nguồn điện → Tải tiêu thụ.",
+          "Tải tiêu thụ → Lưới điện → Nguồn điện.",
+          "Trạm biến áp → Nguồn điện → Lưới điện."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 32,
+        "q": "Khi cần cắt điện để bảo dưỡng toàn bộ xưởng sản xuất, người thợ cần thực hiện theo thứ tự nào?",
+        "opts": [
+          "Từ nguồn đến các tải.",
+          "Từ các tải về nguồn.",
+          "Cắt đồng thời các tủ.",
+          "Cắt tủ tổng trước tiên."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 33,
+        "q": "Thành phần nào của lưới điện thực hiện chức năng chuyển đổi cấp điện áp?",
+        "opts": [
+          "Đường dây dẫn.",
+          "Trạm biến áp.",
+          "Tải tiêu thụ.",
+          "Nhà máy điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 34,
+        "q": "Khi kiểm tra mạch điện sau khi lắp đặt xong, tiêu chuẩn nào sau đây là bắt buộc?",
+        "opts": [
+          "Dây dẫn phải nối hở.",
+          "Mạch không đoản mạch.",
+          "Công tắc lắp dưới thấp.",
+          "Đèn phải treo sát đất."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 35,
+        "q": "Trạm biến áp trong mạng điện sản xuất quy mô nhỏ thường hạ áp xuống mức nào?",
+        "opts": [
+          "Mức 220/110 V.",
+          "Mức 380/220 V.",
+          "Mức 660/380 V.",
+          "Mức 1000/380 V."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 36,
+        "q": "Đường dây nhánh nối từ tủ điện khu vực đến các hộ gia đình chủ yếu là loại nào?",
+        "opts": [
+          "Một pha hai dây.",
+          "Một pha ba dây.",
+          "Ba pha ba dây.",
+          "Ba pha bốn dây."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 37,
+        "q": "Tác dụng chính của việc nối đất bảo vệ vỏ kim loại thiết bị điện gia đình là:",
+        "opts": [
+          "Giảm điện năng tiêu thụ.",
+          "Dẫn dòng điện rò xuống đất.",
+          "Tăng tuổi thọ của thiết bị.",
+          "Tăng công suất hoạt động."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 38,
+        "q": "Trong sản xuất, kĩ thuật điện đóng vai trò gì đối với hệ thống điều khiển?",
+        "opts": [
+          "Là phần phụ trợ.",
+          "Là nguồn nhiên liệu.",
+          "Là vai trò trung tâm.",
+          "Là khâu kiểm định."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 39,
+        "q": "Một hộ gia đình sử dụng 4 bóng đèn LED (20 W) mỗi ngày bật 5 giờ và 1 tivi (100 W) bật 4 giờ. Điện năng tiêu thụ trong 1 tháng (30 ngày) là:",
+        "opts": [
+          "24 kWh.",
+          "40 kWh.",
+          "2,4 kWh.",
+          "12 kWh."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 40,
+        "q": "Trong mạch điện ba pha đối xứng, khi tải nối hình sao (Y) thì quan hệ giữa điện áp dây và điện áp pha là gì?",
+        "opts": [
+          "Ud = Up.",
+          "Ud = √2 · Up.",
+          "Ud = √3 · Up.",
+          "Ud = 3 · Up."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 41,
+        "q": "Trong cùng một độ sáng (1600 lumens), loại bóng đèn nào tiêu thụ ít điện năng nhất?",
+        "opts": [
+          "Đèn sợi đốt.",
+          "Đèn huỳnh quang.",
+          "Đèn compact.",
+          "Đèn LED bán dẫn."
+        ],
+        "ans": 3,
+        "exp": "Đáp án đúng là D."
+      },
+      {
+        "id": 42,
+        "q": "Nhà máy nhiệt điện thường sử dụng nguồn nguyên liệu nào để đun nóng nước?",
+        "opts": [
+          "Năng lượng gió.",
+          "Nhiên liệu hóa thạch.",
+          "Năng lượng mặt trời.",
+          "Thế năng của nước."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 43,
+        "q": "Trong mạng điện sản xuất quy mô nhỏ, tủ điện động lực lấy nguồn trực tiếp từ đâu?",
+        "opts": [
+          "Lưới điện phân phối.",
+          "Tủ điện phân phối tổng.",
+          "Tủ điện phân phối nhánh.",
+          "Tủ điện chiếu sáng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 44,
+        "q": "Ngành kỹ thuật liên quan đến việc sản xuất, truyền tải, phân phối và sử dụng điện năng là:",
+        "opts": [
+          "Kỹ thuật cơ khí.",
+          "Kỹ thuật điện.",
+          "Kỹ thuật hóa học.",
+          "Kỹ thuật xây dựng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 45,
+        "q": "Sản phẩm của công việc thiết kế điện là gì?",
+        "opts": [
+          "Thiết bị điện hoàn chỉnh.",
+          "Bản vẽ sơ đồ mạch điện.",
+          "Hệ thống lưới điện mới.",
+          "Quy trình sửa chữa điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 46,
+        "q": "Trong hệ thống điện quốc gia, cấp điện áp siêu cao áp có giá trị là bao nhiêu?",
+        "opts": [
+          "Dưới 1 kV.",
+          "Từ 1 kV đến 35 kV.",
+          "Từ 35 kV đến 220 kV.",
+          "Trên 220 kV."
+        ],
+        "ans": 3,
+        "exp": "Đáp án đúng là D."
+      },
+      {
+        "id": 47,
+        "q": "Trong sơ đồ hệ thống điện gia đình, dây pha được kí hiệu bằng chữ cái nào?",
+        "opts": [
+          "Kí hiệu chữ N.",
+          "Kí hiệu chữ O.",
+          "Kí hiệu chữ A.",
+          "Kí hiệu chữ L."
+        ],
+        "ans": 3,
+        "exp": "Đáp án đúng là D."
+      },
+      {
+        "id": 48,
+        "q": "Công việc bảo dưỡng điện thường kì được thực hiện nhằm mục đích gì?",
+        "opts": [
+          "Khắc phục sự cố điện.",
+          "Thiết kế hệ thống mới.",
+          "Tránh hỏng hóc thiết bị.",
+          "Lắp đặt đường dây mới."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 49,
+        "q": "Nhược điểm chung của cả nhà máy điện gió và nhà máy điện mặt trời là gì?",
+        "opts": [
+          "Gây ô nhiễm không khí.",
+          "Công suất không ổn định.",
+          "Chi phí vận hành cao.",
+          "Nguồn năng lượng hữu hạn."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 50,
+        "q": "Lưới điện truyền tải có điện áp trên 110 kV thực hiện nhiệm vụ chính nào sau đây?",
+        "opts": [
+          "Tạo ra điện năng.",
+          "Truyền tải điện năng.",
+          "Tiêu thụ điện năng.",
+          "Lưu trữ điện năng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 51,
+        "q": "Thiết bị dùng để đo lường điện năng tiêu thụ của hệ thống điện gia đình là:",
+        "opts": [
+          "Aptomat tổng.",
+          "Công tơ điện.",
+          "Cầu chì bảo vệ.",
+          "Công tắc điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 52,
+        "q": "Vị trí việc làm nào dưới đây thuộc nhóm công việc vận hành hệ thống điện?",
+        "opts": [
+          "Thiết kế sơ đồ mạch điện tòa nhà.",
+          "Trực ca điều độ hệ thống điện.",
+          "Lắp ráp linh kiện thiết bị điện.",
+          "Tư vấn kinh doanh thiết bị điện."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 53,
+        "q": "Người làm nghề lắp đặt điện cần phải có kĩ năng nào sau đây?",
+        "opts": [
+          "Đọc hiểu sơ đồ thiết kế.",
+          "Giảng dạy tại đại học.",
+          "Nghiên cứu vật liệu mới.",
+          "Lập kế hoạch sản xuất."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 54,
+        "q": "Khi phát hiện người bị điện giật do chạm dây điện rò rỉ, hành động xử lý đầu tiên là:",
+        "opts": [
+          "Dùng tay trần kéo nạn nhân ra.",
+          "Tách nạn nhân khỏi nguồn điện.",
+          "Hô hấp nhân tạo cho nạn nhân.",
+          "Đổ nước lạnh lên người nạn nhân."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 55,
+        "q": "Xu hướng phát triển lưới điện thông minh nhằm mục đích chính nào sau đây?",
+        "opts": [
+          "Tăng giá bán điện.",
+          "Quản trị tối ưu điện.",
+          "Giảm tốc độ truyền.",
+          "Tăng phát thải khí."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 56,
+        "q": "Trên nhãn năng lượng dán ở thiết bị điện, số sao càng nhiều thể hiện điều gì?",
+        "opts": [
+          "Giá thành càng rẻ.",
+          "Tiết kiệm điện hơn.",
+          "Công suất càng lớn.",
+          "Tuổi thọ càng ngắn."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 57,
+        "q": "Nguyên nhân chính gây ra sự cố điện giật do rò rỉ điện trong sinh hoạt gia đình là:",
+        "opts": [
+          "Sử dụng thiết bị công suất nhỏ.",
+          "Hỏng vỏ cách điện của thiết bị.",
+          "Nối đất vỏ kim loại thiết bị.",
+          "Rút phích cắm khi ngừng dùng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 58,
+        "q": "Để bảo vệ an toàn chống rò rỉ điện cho bình nóng lạnh trong gia đình, người ta sử dụng thiết bị nào?",
+        "opts": [
+          "Công tắc xoay.",
+          "Aptomat chống giật.",
+          "Cầu chì dây đồng.",
+          "Biến áp nguồn."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 59,
+        "q": "Ưu điểm nổi bật của phương pháp sản xuất điện từ nhà máy thủy điện là gì?",
+        "opts": [
+          "Không phụ thuộc thời tiết.",
+          "Chi phí đầu tư rất thấp.",
+          "Không phát thải khí kính.",
+          "Thời gian xây dựng ngắn."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 60,
+        "q": "Nhà máy điện hạt nhân tạo ra nhiệt năng để đun sôi nước từ nguồn nào?",
+        "opts": [
+          "Phản ứng hóa học.",
+          "Phản ứng nhiệt hạch.",
+          "Phản ứng phân hạch.",
+          "Bức xạ mặt trời."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 61,
+        "q": "Khi lắp đặt máy điều hòa nhiệt độ, vị trí đặt dàn nóng như thế nào giúp tiết kiệm điện?",
+        "opts": [
+          "Nơi kín gió, chật hẹp.",
+          "Nơi có nắng trực tiếp.",
+          "Nơi thông thoáng, mát mẻ.",
+          "Sát ngay cạnh dàn lạnh."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 62,
+        "q": "Vì sao hệ thống điện gió và điện mặt trời luôn cần trang bị thêm bộ pin tích năng?",
+        "opts": [
+          "Để tăng điện áp lưới.",
+          "Để ổn định dòng điện.",
+          "Để lưu trữ điện năng.",
+          "Để giảm tiếng ồn lớn."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 63,
+        "q": "Aptomat có thêm chức năng bảo vệ chống dòng điện rò mang lại lợi ích gì?",
+        "opts": [
+          "Tăng độ sáng của đèn.",
+          "Giảm tiền điện hàng tháng.",
+          "Chống giật điện cho người.",
+          "Tăng công suất thiết bị."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 64,
+        "q": "Trong mạch điện ba pha đối xứng, khi tải nối hình tam giác (Δ) thì quan hệ giữa dòng điện dây và dòng điện pha là gì?",
+        "opts": [
+          "Id = Ip.",
+          "Id = √2 · Ip.",
+          "Id = √3 · Ip.",
+          "Id = 3 · Ip."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 65,
+        "q": "Phương pháp sản xuất điện năng nào dưới đây sử dụng nguồn năng lượng tái tạo?",
+        "opts": [
+          "Nhiệt điện đốt than đá.",
+          "Nhiệt điện chạy khí đốt.",
+          "Thủy điện và điện gió.",
+          "Nhiệt điện chạy dầu FO."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 66,
+        "q": "Trong gia đình, công tắc điện thường được dùng để đóng – cắt trực tiếp thiết bị nào?",
+        "opts": [
+          "Đèn chiếu sáng.",
+          "Hệ thống lưới điện.",
+          "Công tơ điện lực.",
+          "Tủ điện ngoài trời."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 67,
+        "q": "Thông số 220 V - 15(45) A ghi trên vỏ công tơ điện 1 pha có ý nghĩa là:",
+        "opts": [
+          "Điện áp định mức 220 V, dòng điện định mức 15 A, dòng điện tối đa 45 A.",
+          "Điện áp tối đa 220 V, dòng điện tối thiểu 15 A, dòng điện trung bình 45 A.",
+          "Điện áp cho phép 220 V, dòng điện ban đầu 15 A, dòng điện giới hạn 45 A.",
+          "Điện áp thử nghiệm 220 V, dòng điện liên tục 15 A, dòng điện đột biến 45 A."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 68,
+        "q": "Dụng cụ nào dùng để kiểm tra rò điện trước khi tiến hành bảo dưỡng, sửa chữa thiết bị điện?",
+        "opts": [
+          "Bút thử điện.",
+          "Kìm cắt dây.",
+          "Tua vít thường.",
+          "Băng dính điện."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 69,
+        "q": "Để đảm bảo an toàn khi học sinh thử nghiệm mạch điện tại lớp, nên cấp nguồn cho mạch bằng cách nào?",
+        "opts": [
+          "Nối trực tiếp dây nóng.",
+          "Nối qua phích cắm điện.",
+          "Nối thẳng vào công tơ.",
+          "Nối thẳng vào tủ tổng."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 70,
+        "q": "Một tải ba pha gồm 3 điện trở R = 50 Ω nối hình tam giác vào nguồn ba pha có Ud = 380 V. Giá trị dòng điện pha là bao nhiêu?",
+        "opts": [
+          "Ip = 4,4 A.",
+          "Ip = 7,6 A.",
+          "Ip = 13,2 A.",
+          "Ip = 15,2 A."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 71,
+        "q": "Cấp điện áp đầu vào thông thường của trạm biến áp hạ áp trong mạng điện sản xuất quy mô nhỏ là:",
+        "opts": [
+          "500 kV.",
+          "220 kV.",
+          "22 kV.",
+          "220 V."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 72,
+        "q": "Trên sơ đồ hệ thống điện có ghi thông số trạm biến áp là 22/220 kV. Đây là loại trạm biến áp nào?",
+        "opts": [
+          "Trạm biến áp hạ áp.",
+          "Trạm biến áp tăng áp.",
+          "Trạm biến áp cách li.",
+          "Trạm biến áp phân phối."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 73,
+        "q": "Trong mạch điện xoay chiều 3 pha đối xứng nối hình sao (Y) có dây trung tính, mối quan hệ giữa điện áp dây (Ud) và điện áp pha (Up) là:",
+        "opts": [
+          "Ud = Up.",
+          "Ud = √3 Up.",
+          "Up = √3 Ud.",
+          "Ud = 3 Up."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 74,
+        "q": "Công tơ điện một pha sử dụng trong gia đình có cấp chính xác 2 thì sai số là bao nhiêu?",
+        "opts": [
+          "Sai số là 0,5%.",
+          "Sai số là 1,0%.",
+          "Sai số là 2,0%.",
+          "Sai số là 5,0%."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 75,
+        "q": "Kí hiệu của điện áp giữa hai dây pha trong mạch điện ba pha là gì?",
+        "opts": [
+          "Kí hiệu là Up.",
+          "Kí hiệu là Ud.",
+          "Kí hiệu là Ip.",
+          "Kí hiệu là Id."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 76,
+        "q": "Thói quen nào sau đây khi sử dụng tủ lạnh giúp gia đình tiết kiệm điện năng hiệu quả?",
+        "opts": [
+          "Cho đồ ăn nóng vào tủ.",
+          "Mở cửa tủ thật lâu.",
+          "Đóng kín cửa tủ lạnh.",
+          "Nhồi nhét kín thực phẩm."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 77,
+        "q": "Ý nghĩa của Nhãn năng lượng So sánh 5 sao dán trên các thiết bị gia dụng là:",
+        "opts": [
+          "Mức tiêu thụ điện cao nhất.",
+          "Mức tiết kiệm điện tốt nhất.",
+          "Mức giá bán sản phẩm rẻ nhất.",
+          "Mức nhiệt lượng tỏa ra lớn nhất."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 78,
+        "q": "Tính toán chọn Aptomat (MCB) tổng cho một nhánh phụ tải gia đình có dòng điện tính toán Itt = 14,5 A. Aptomat được chọn phù hợp là:",
+        "opts": [
+          "Aptomat 16 A.",
+          "Aptomat 25 A.",
+          "Aptomat 32 A.",
+          "Aptomat 50 A."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 79,
+        "q": "Dây dẫn điện dùng trong mạng điện sinh hoạt gia đình thường chọn loại dây đồng bọc vỏ cách điện PVC vì lý do:",
+        "opts": [
+          "Giá thành sản xuất rẻ nhất.",
+          "Dẫn điện tốt và độ bền cao.",
+          "Khả năng chịu nhiệt tối đa.",
+          "Trọng lượng ruột dây rất nhẹ."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 80,
+        "q": "Trong quy trình thiết kế mạch điện điều khiển gia đình, bước nào dưới đây được thực hiện đầu tiên?",
+        "opts": [
+          "Lập bảng thống kê vật tư thiết bị.",
+          "Xác định nhu cầu và mục tiêu điều khiển.",
+          "Lắp đặt thiết bị lên bảng điện.",
+          "Chạy thử nghiệm và kiểm tra mạch."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 81,
+        "q": "Trong mạch đèn điều khiển từ hai vị trí, dây pha (L) của nguồn điện được nối vào đâu?",
+        "opts": [
+          "Cực giữa công tắc 1.",
+          "Cực bìa công tắc 1.",
+          "Cực giữa công tắc 2.",
+          "Nối thẳng vào đèn."
+        ],
+        "ans": 0,
+        "exp": "Đáp án đúng là A."
+      },
+      {
+        "id": 82,
+        "q": "Điểm khác biệt cơ bản giữa sơ đồ nguyên lý và sơ đồ lắp đặt của hệ thống điện gia đình là:",
+        "opts": [
+          "Sơ đồ nguyên lý thể hiện vị trí lắp đặt, sơ đồ lắp đặt thể hiện nguyên lý hoạt động.",
+          "Sơ đồ nguyên lý thể hiện mối liên hệ điện, sơ đồ lắp đặt thể hiện vị trí lắp đặt.",
+          "Sơ đồ nguyên lý biểu diễn quy trình thi công, sơ đồ lắp đặt biểu diễn nguyên lý điện.",
+          "Sơ đồ nguyên lý dùng cho thợ thi công, sơ đồ lắp đặt dùng cho người thiết kế."
+        ],
+        "ans": 1,
+        "exp": "Đáp án đúng là B."
+      },
+      {
+        "id": 83,
+        "q": "Thiết bị nào có chức năng tự động cắt điện khi xảy ra sự cố quá tải hoặc ngắn mạch?",
+        "opts": [
+          "Công tắc điện.",
+          "Ổ cắm điện.",
+          "Aptomat điện.",
+          "Phích cắm điện."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      },
+      {
+        "id": 84,
+        "q": "Khi lắp đặt mạch điện điều khiển, việc kết nối mạch điện với nguồn được thực hiện khi nào?",
+        "opts": [
+          "Thực hiện đầu tiên.",
+          "Thực hiện ở giữa.",
+          "Thực hiện sau cùng.",
+          "Thực hiện bất kì."
+        ],
+        "ans": 2,
+        "exp": "Đáp án đúng là C."
+      }
+    ],
+    "tf": []
+  }
+];
+
+
+    // =========================================================================
+    // 3. TRẠNG THÁI & LƯU TRỮ (có phiên bản + kiểm tra an toàn)
+    // =========================================================================
+    const STORAGE_KEY = 'congnghe12_cuoiki1_v1';
+    const LEGACY_KEYS = ['tmr_gdktpl_12d1_v4', 'thachmora_gdktpl_v3', 'thachmora_gdktpl_v2'];
+    const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+    const REDUCED_MOTION = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+    function defaultState() {
+      return {
+        v: 4,
+        darkMode: true, // mặc định giao diện tối
+        themeV2: true,  // đã áp dụng mặc định tối (bản cũ chưa có cờ này sẽ được chuyển một lần)
+        soundEnabled: true,
+        volume: 1,
+        focusMode: false,
+        activeTab: 'overview',
+        subTab: 'mcq',
+        mode: 'instant',
+        filterMode: 'all',
+        searchQuery: '',
+        focusedQuestionKey: null,
+        streak: 0,
+        bestStreak: 0,
+        examElapsedSec: 0,
+        mcqOrder: {},
+        mcqAnswers: {},
+        tfAnswers: {},
+        flags: {},
+        wrongCounts: {},
+        submittedParts: {},
+        mock: null,
+        mockHistory: [],
+        bestMock: null,
+        showMobileNav: false,
+        onboarded: false,
+      };
+    }
+    function asMap(v) { return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; }
+    function normalizeState(obj) {
+      const s = defaultState();
+      if (!obj || typeof obj !== 'object') return s;
+      const validTabs = ['overview', 'mock'].concat(TOPICS_DATA.map(t => t.id));
+      s.darkMode = !!obj.darkMode;
+      s.themeV2 = obj.themeV2 === true; // bản cũ chưa có cờ → sẽ được chuyển sang tối một lần ở init
+      s.soundEnabled = obj.soundEnabled !== false;
+      s.volume = Math.min(1, Math.max(0, Number(obj.volume) || 0.7));
+      s.focusMode = !!obj.focusMode;
+      s.activeTab = validTabs.indexOf(obj.activeTab) !== -1 ? obj.activeTab : 'overview';
+      s.subTab = obj.subTab === 'tf' ? 'tf' : 'mcq';
+      s.mode = obj.mode === 'exam' ? 'exam' : 'instant';
+      s.filterMode = ['all', 'wrong', 'unanswered', 'flagged'].indexOf(obj.filterMode) !== -1 ? obj.filterMode : 'all';
+      s.searchQuery = String(obj.searchQuery || '').slice(0, 120);
+      s.focusedQuestionKey = obj.focusedQuestionKey || null;
+      s.streak = Number(obj.streak) || 0;
+      s.bestStreak = Number(obj.bestStreak) || 0;
+      s.examElapsedSec = Number(obj.examElapsedSec) || 0;
+      s.mcqOrder = asMap(obj.mcqOrder);
+      s.mcqAnswers = asMap(obj.mcqAnswers);
+      s.tfAnswers = asMap(obj.tfAnswers);
+      s.flags = asMap(obj.flags);
+      s.wrongCounts = asMap(obj.wrongCounts);
+      s.submittedParts = asMap(obj.submittedParts);
+      s.mock = obj.mock && Array.isArray(obj.mock.items) && obj.mock.items.length ? obj.mock : null;
+      s.mockHistory = Array.isArray(obj.mockHistory) ? obj.mockHistory.filter(h => h && typeof h === 'object').slice(0, 8) : [];
+      s.bestMock = typeof obj.bestMock === 'number' ? obj.bestMock : null;
+      s.showMobileNav = !!obj.showMobileNav;
+      s.onboarded = !!obj.onboarded;
+      return s;
+    }
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const s = normalizeState(JSON.parse(raw));
+          // Bản cũ để âm lượng mặc định 70% — nâng lên 100% một lần để tiếng nghe rõ hơn
+          // (lưu ý: không gọi saveState() ở đây vì trạng thái chưa gán xong; lần lưu kế tiếp sẽ ghi lại)
+          if (s.volume === 0.7) s.volume = 1;
+          return s;
+        }
+        // Chuyển thiết lập từ các bản cũ; đáp án cũ không khớp bộ đề nên không giữ lại
+        for (const key of LEGACY_KEYS) {
+          const legacy = localStorage.getItem(key);
+          if (!legacy) continue;
+          const old = JSON.parse(legacy);
+          const s = defaultState();
+          s.darkMode = true; // phiên bản mới mặc định giao diện tối
+          s.soundEnabled = old.soundEnabled !== false;
+          if (typeof old.volume === 'number') s.volume = Math.min(1, Math.max(0, old.volume));
+          return s;
+        }
+      } catch (e) { /* localStorage không dùng được: chạy theo phiên làm việc */ }
+      return defaultState();
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+    let state = loadState();
+    let pendingConfirm = null;
+    let toastTimer = null;
+    let lastAutoSave = 0;
+
+    // =========================================================================
+    // 4. ÂM THANH PHẢN HỒI (WEB AUDIO API — không cần tệp ngoài)
+    // =========================================================================
+    const SoundEngine = (() => {
+      let ctx = null, master = null;
+      let hintedBlocked = false;
+      function ensureCtx() {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!ctx) {
+          ctx = new AC();
+          master = ctx.createGain();
+          master.gain.value = state.volume;
+          master.connect(ctx.destination);
+        }
+        return ctx;
+      }
+      function ready() {
+        if (!state.soundEnabled || state.volume <= 0) return null;
+        try {
+          const c = ensureCtx();
+          if (!c) return null;
+          if (c.state === 'suspended') {
+            c.resume().catch(() => {});
+            // Một số trình duyệt/WebView vẫn chặn: nhắc người dùng một lần duy nhất
+            if (!hintedBlocked) {
+              hintedBlocked = true;
+              setTimeout(() => {
+                if (ctx && ctx.state === 'suspended' && state.soundEnabled && state.volume > 0) {
+                  showToast('Trình duyệt đang chặn âm thanh — bấm biểu tượng loa ở thanh trên, kiểm tra thanh âm lượng rồi chọn «Nghe thử». Nếu vẫn im lặng, kiểm tra loa của máy.', 'warn', 'volume');
+                }
+              }, 400);
+            }
+          }
+          return c;
+        } catch (e) { return null; }
+      }
+      function tone(freq, o) {
+        // Âm thanh chỉ là hiệu ứng phụ — KHONG BAO GIỜ được phép văng lỗi làm hỏng việc lưu đáp án
+        try {
+          if (!isFinite(freq) || freq <= 0) return;
+          o = o || {};
+          const c = ready(); if (!c) return;
+          const dur = o.dur || 0.12, type = o.type || 'sine', delay = o.delay || 0, gain = o.gain || 0.1;
+          const t = c.currentTime + delay;
+          const osc = c.createOscillator(), g = c.createGain();
+          osc.type = type;
+          osc.frequency.setValueAtTime(freq, t);
+          if (o.slide) osc.frequency.exponentialRampToValueAtTime(o.slide, t + dur);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(gain, t + 0.015);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          osc.connect(g); g.connect(master);
+          osc.start(t); osc.stop(t + dur + 0.05);
+        } catch (e) {}
+      }
+      function noise(o) {
+        try {
+          o = o || {};
+          const c = ready(); if (!c) return;
+          const dur = o.dur || 0.08, delay = o.delay || 0, gain = o.gain || 0.05, freq = o.freq || 1600;
+          const t = c.currentTime + delay;
+          const len = Math.max(1, Math.floor(c.sampleRate * dur));
+          const buf = c.createBuffer(1, len, c.sampleRate);
+          const d = buf.getChannelData(0);
+          for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+          const src = c.createBufferSource(); src.buffer = buf;
+          const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 1.4;
+          const g = c.createGain(); g.gain.value = gain;
+          src.connect(f); f.connect(g); g.connect(master);
+          src.start(t);
+        } catch (e) {}
+      }
+      const LADDER = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.51];
+      return {
+        // Mở khóa âm thanh ngay trong lần chạm/phím đầu tiên (chính sách autoplay của trình duyệt)
+        unlock() {
+          if (!state.soundEnabled) return;
+          try {
+            const c = ensureCtx();
+            if (c && c.state === 'suspended') c.resume().catch(() => {});
+          } catch (e) {}
+        },
+        isBlocked() { return !!ctx && ctx.state === 'suspended'; },
+        applyVolume() { if (master) master.gain.value = state.volume; },
+        tap() { tone(660, { dur: 0.06, type: 'triangle', gain: 0.2 }); },
+        select() { tone(440, { dur: 0.08, gain: 0.24 }); tone(660, { dur: 0.06, delay: 0.055, gain: 0.18 }); },
+        // CÂU ĐÚNG: giọng SÁNG — "ting-ting" cao, vui, bay lên (càng combo càng cao)
+        correct(combo) {
+          // giới hạn chỉ số để không bao giờ tràn mảng nốt (lỗi cũ: combo ≥ 7 → LADDER[8] = undefined → NaN → văng lỗi, đáp án không được lưu)
+          const i = Math.min(Math.max((combo || 1) - 1, 0), LADDER.length - 3);
+          tone(LADDER[i], { dur: 0.12, gain: 0.34 });
+          tone(LADDER[i + 2], { dur: 0.24, delay: 0.09, gain: 0.32 });
+          tone(LADDER[i + 4] || LADDER[LADDER.length - 1], { dur: 0.14, delay: 0.2, gain: 0.12, type: 'triangle' });
+        },
+        // CÂU SAI: giọng TRẦM — "bzzt-bzzt" rè, thấp, chùng xuống (khác hẳn giọng đúng)
+        wrong() {
+          tone(185, { dur: 0.13, type: 'square', gain: 0.16, slide: 170 });
+          tone(130.81, { dur: 0.32, type: 'square', gain: 0.15, delay: 0.15, slide: 98 });
+        },
+        flag() { tone(988, { dur: 0.07, type: 'triangle', gain: 0.22 }); },
+        unflag() { tone(740, { dur: 0.07, type: 'triangle', gain: 0.2 }); },
+        submit() { [392, 523.25, 659.25].forEach((f, i) => tone(f, { dur: 0.18, type: 'triangle', delay: i * 0.07, gain: 0.28 })); },
+        milestone() { [659.25, 783.99, 987.77, 1318.51].forEach((f, i) => tone(f, { dur: 0.22, delay: i * 0.08, gain: 0.28 })); },
+        complete() {
+          [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => tone(f, { dur: 0.28, type: 'triangle', delay: i * 0.09, gain: 0.24 }));
+          noise({ dur: 0.35, delay: 0.12, freq: 5200, gain: 0.05 });
+        },
+        tick() { noise({ dur: 0.03, freq: 2100, gain: 0.18 }); },
+        timeUp() { [880, 660, 440].forEach((f, i) => tone(f, { dur: 0.22, type: 'sawtooth', delay: i * 0.24, gain: 0.18 })); },
+        tab() { noise({ dur: 0.08, freq: 900, gain: 0.09 }); tone(520, { dur: 0.07, delay: 0.03, gain: 0.18 }); },
+        shuffle() { [0, 0.05, 0.09, 0.16, 0.23].forEach(d => noise({ dur: 0.035, delay: d, freq: 2500, gain: 0.15 })); },
+        reset() { tone(620, { dur: 0.3, type: 'triangle', gain: 0.24, slide: 200 }); },
+        dialog() { tone(330, { dur: 0.07, gain: 0.18 }); },
+      };
+    })();
+
+    // =========================================================================
+    // 5. THỐNG KÊ & TÍNH ĐIỂM
+    // =========================================================================
+    function getTopic(id) { return TOPICS_DATA.find(t => t.id === id) || TOPICS_DATA[0]; }
+    function mcqKey(topicId, qId) { return topicId + '_' + qId; }
+    function tfKey(topicId, pId, k) { return topicId + '_' + pId + '_' + k; }
+    function getMcqOrder(topic) {
+      const ex = state.mcqOrder[topic.id];
+      if (Array.isArray(ex) && ex.length === topic.mcq.length) return ex;
+      const order = topic.mcq.map(q => q.id);
+      state.mcqOrder[topic.id] = order;
+      return order;
+    }
+    function getTopicStats(topic) {
+      let mcqAnswered = 0, mcqCorrect = 0, mcqFlagged = 0;
+      topic.mcq.forEach(q => {
+        const k = mcqKey(topic.id, q.id);
+        if (state.flags[k]) mcqFlagged++;
+        const val = state.mcqAnswers[k];
+        if (val !== undefined) { mcqAnswered++; if (val === q.ans) mcqCorrect++; }
+      });
+      let tfAnswered = 0, tfCorrect = 0, tfTotal = 0, tfFlagged = 0;
+      topic.tf.forEach(p => p.items.forEach(it => {
+        tfTotal++;
+        const k = tfKey(topic.id, p.id, it.key);
+        if (state.flags[k]) tfFlagged++;
+        const val = state.tfAnswers[k];
+        if (val !== undefined) { tfAnswered++; if (val === it.ans) tfCorrect++; }
+      }));
+      const mcqTotal = topic.mcq.length;
+      const totalItems = mcqTotal + tfTotal;
+      const totalAnswered = mcqAnswered + tfAnswered;
+      const totalCorrect = mcqCorrect + tfCorrect;
+      return {
+        mcqAnswered, mcqCorrect, mcqTotal,
+        mcqPct: mcqTotal ? Math.round(mcqCorrect / mcqTotal * 100) : 0,
+        tfAnswered, tfCorrect, tfTotal,
+        tfPct: tfTotal ? Math.round(tfCorrect / tfTotal * 100) : 0,
+        flagged: mcqFlagged + tfFlagged,
+        totalAnswered, totalCorrect, totalItems,
+        pct: totalItems ? Math.round(totalCorrect / totalItems * 100) : 0,
+      };
+    }
+    function getGlobalStats() {
+      let totalItems = 0, totalAnswered = 0, totalCorrect = 0, flagged = 0;
+      TOPICS_DATA.forEach(t => {
+        const s = getTopicStats(t);
+        totalItems += s.totalItems; totalAnswered += s.totalAnswered;
+        totalCorrect += s.totalCorrect; flagged += s.flagged;
+      });
+      return {
+        totalItems, totalAnswered, totalCorrect, flagged,
+        donePct: totalItems ? Math.round(totalAnswered / totalItems * 100) : 0,
+        accPct: totalItems ? Math.round(totalCorrect / totalItems * 100) : 0,
+      };
+    }
+    function getMastery(pct, answered, total) {
+      if (answered === 0) return { label: 'Chưa bắt đầu', cls: 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300' };
+      if (pct >= 90 && answered === total) return { label: 'Thành thạo', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' };
+      if (pct >= 75) return { label: 'Vững vàng', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' };
+      if (pct >= 50) return { label: 'Đang tiến bộ', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' };
+      return { label: 'Cần rèn thêm', cls: 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300' };
+    }
+    function isPartRevealed(topicId, part) {
+      return state.mode === 'instant' || !!state.submittedParts[topicId + '_' + part];
+    }
+    function findMcq(topicId, qId) {
+      return getTopic(topicId).mcq.find(q => q.id === Number(qId));
+    }
+    function noAccent(s) {
+      return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    }
+    function formatTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
+    }
+    function handleStreak(ok) {
+      // Chỉ còn âm thanh + đếm nội bộ — KHÔNG còn thông báo chuỗi hiển thị để không làm gián đoạn lúc làm bài
+      if (ok) {
+        state.streak++;
+        if (state.streak > state.bestStreak) state.bestStreak = state.streak;
+        SoundEngine.correct(state.streak);
+      } else {
+        state.streak = 0;
+        SoundEngine.wrong();
+      }
+    }
+
+    // =========================================================================
+    // 6. HIỆU ỨNG: THÔNG BÁO, HỘP XÁC NHẬN, HOA GIẤY
+    // =========================================================================
+    const TOAST_STYLES = {
+      success: 'bg-pine-50 dark:bg-pine-900/40 border-pine-300 dark:border-pine-800 text-pine-800 dark:text-pine-200',
+      error: 'bg-clay-50 dark:bg-clay-800/30 border-clay-300 dark:border-clay-800 text-clay-800 dark:text-clay-200',
+      warn: 'bg-brass-50 dark:bg-brass-800/30 border-brass-300 dark:border-brass-800 text-brass-800 dark:text-brass-200',
+      info: 'bg-ink-100 dark:bg-ink-800 border-ink-300 dark:border-ink-700 text-ink-800 dark:text-ink-100',
+    };
+    const TOAST_ICONS = { success: 'check', error: 'alert', warn: 'alert', info: 'info' };
+    function showToast(msg, type, iconName) {
+      const el = byId('toastBanner');
+      if (!el) return;
+      type = TOAST_STYLES[type] ? type : 'info';
+      byId('toastIcon').innerHTML = ic(iconName || TOAST_ICONS[type], 'w-5 h-5');
+      byId('toastText').innerHTML = msg;
+      el.className = 'px-4 py-3 rounded-xl border text-sm font-medium flex items-start gap-2.5 fade-slide ' + TOAST_STYLES[type];
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(hideToast, 3600);
+    }
+    function hideToast() { const el = byId('toastBanner'); if (el) el.classList.add('hidden'); }
+    function openConfirm(title, message, onOk, okLabel) {
+      byId('confirmTitle').textContent = title;
+      byId('confirmMessage').textContent = message;
+      byId('confirmOkBtn').textContent = okLabel || 'Đồng ý';
+      pendingConfirm = onOk;
+      SoundEngine.dialog();
+      const dlg = byId('confirmModal');
+      try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); }
+    }
+    function closeConfirm() {
+      pendingConfirm = null;
+      const dlg = byId('confirmModal');
+      try { dlg.close(); } catch (e) {}
+      dlg.removeAttribute('open');
+    }
+    function toggleHelp(force) {
+      const dlg = byId('helpModal');
+      const isOpen = dlg.hasAttribute('open');
+      const shouldOpen = force !== undefined ? force : !isOpen;
+      if (shouldOpen) { try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); } }
+      else { try { dlg.close(); } catch (e) {} dlg.removeAttribute('open'); }
+    }
+    function triggerConfetti() {
+      if (REDUCED_MOTION) return;
+      const canvas = byId('confettiCanvas');
+      const c2d = canvas.getContext('2d');
+      canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+      const colors = ['#27754e', '#3a9163', '#bd8527', '#ddbd72', '#bd5734', '#1d7a8c'];
+      const parts = [];
+      for (let i = 0; i < 150; i++) {
+        parts.push({
+          x: Math.random() * canvas.width, y: Math.random() * -canvas.height * 0.5,
+          w: 5 + Math.random() * 6, h: 4 + Math.random() * 6,
+          color: colors[(Math.random() * colors.length) | 0],
+          vx: (Math.random() - 0.5) * 3.2, vy: 2.6 + Math.random() * 3.6,
+          rot: Math.random() * 360, vr: (Math.random() - 0.5) * 12,
+          round: Math.random() < 0.3, sway: Math.random() * Math.PI * 2,
+        });
+      }
+      let frames = 0;
+      (function frame() {
+        c2d.clearRect(0, 0, canvas.width, canvas.height);
+        parts.forEach(p => {
+          p.x += p.vx + Math.sin(p.sway + frames * 0.05) * 0.6;
+          p.y += p.vy; p.rot += p.vr;
+          c2d.save(); c2d.translate(p.x, p.y); c2d.rotate(p.rot * Math.PI / 180);
+          c2d.fillStyle = p.color;
+          if (p.round) { c2d.beginPath(); c2d.arc(0, 0, p.w / 2, 0, Math.PI * 2); c2d.fill(); }
+          else c2d.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+          c2d.restore();
+        });
+        if (++frames < 170) requestAnimationFrame(frame);
+        else c2d.clearRect(0, 0, canvas.width, canvas.height);
+      })();
+    }
+
+    // =========================================================================
+    // 7. THI THỬ NGẪU NHIÊN
+    // =========================================================================
+    let mockCfg = { count: 20, minutes: 10, topics: { cd3: true, cd4: true, cd5: true, cd6: true } };
+    function shuffleArr(arr) {
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = arr[i]; arr[i] = arr[j]; arr[j] = tmp;
+      }
+      return arr;
+    }
+    function mockStart() {
+      const pool = [];
+      TOPICS_DATA.forEach(t => { if (mockCfg.topics[t.id]) t.mcq.forEach(q => pool.push({ t: t.id, id: q.id })); });
+      if (!pool.length) { showToast('Hãy chọn ít nhất một chủ đề để lấy đề.', 'warn'); return; }
+      shuffleArr(pool);
+      const items = pool.slice(0, Math.min(mockCfg.count, pool.length));
+      state.mock = {
+        items, answers: {}, cursor: 0,
+        durationSec: mockCfg.minutes * 60,
+        remaining: mockCfg.minutes * 60,
+        elapsed: 0, submitted: false, reason: '', startedAt: Date.now(), result: null,
+      };
+      saveState();
+      SoundEngine.submit();
+      render();
+    }
+    function mockAnswer(i, idx) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.answers[i] = idx;
+      SoundEngine.select();
+      saveState();
+      render(true);
+    }
+    function mockGoto(i) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.cursor = Math.max(0, Math.min(m.items.length - 1, i));
+      saveState();
+      render(true);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function mockSubmit(reason) {
+      const m = state.mock;
+      if (!m || m.submitted) return;
+      m.submitted = true;
+      m.reason = reason || 'manual';
+      let correct = 0;
+      const byTopic = {};
+      m.items.forEach((it, i) => {
+        const q = findMcq(it.t, it.id);
+        const ok = m.answers[i] !== undefined && m.answers[i] === q.ans;
+        if (ok) correct++;
+        if (!byTopic[it.t]) byTopic[it.t] = { c: 0, t: 0 };
+        byTopic[it.t].t++;
+        if (ok) byTopic[it.t].c++;
+      });
+      const pct = Math.round((correct / m.items.length) * 100);
+      m.result = { correct, total: m.items.length, pct, byTopic };
+      state.mockHistory.unshift({ d: Date.now(), c: correct, t: m.items.length, p: pct, s: m.elapsed });
+      state.mockHistory = state.mockHistory.slice(0, 8);
+      if (state.bestMock === null || pct > state.bestMock) state.bestMock = pct;
+      saveState();
+      render();
+      if (pct >= 80) { triggerConfetti(); SoundEngine.complete(); }
+      else SoundEngine.submit();
+    }
+    function mockExit() {
+      openConfirm('Thoát bài thi thử?', 'Tiến trình bài thi hiện tại sẽ không được lưu lại.', () => {
+        state.mock = null;
+        saveState();
+        SoundEngine.reset();
+        render();
+      }, 'Thoát');
+    }
+    function updateTimerPill() {
+      const wrap = byId('timerWrap');
+      if (!wrap) return;
+      const show = state.mode === 'exam' && state.activeTab !== 'mock';
+      wrap.classList.toggle('hidden', !show);
+      if (!show) return;
+      byId('timerIcon').innerHTML = ic('timer', 'w-3.5 h-3.5');
+      byId('timerValue').textContent = formatTime(state.examElapsedSec);
+    }
+
+    // =========================================================================
+    // 8. RENDER GIAO DIỆN
+    // =========================================================================
+    function applyTheme() { document.documentElement.classList.toggle('dark', !!state.darkMode); }
+    function escapeAttr(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+    function emptyNote(text) {
+      return '<div class="card p-8 text-center text-sm text-ink-500 dark:text-ink-400 flex flex-col items-center gap-3">' + ic('badge', 'w-8 h-8 text-pine-400') + '<span>' + text + '</span></div>';
+    }
+    function segBtn(action, val, active, label) {
+      return '<button type="button" data-action="' + action + '" data-val="' + val + '" class="seg border ' +
+        (active ? 'bg-teal-700 text-white border-teal-700' : 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-teal-500') + '">' + label + '</button>';
+    }
+
+    function render(preserveScroll) {
+      const y = window.scrollY;
+      applyTheme();
+      renderHeaderControls();
+      renderMainTabs();
+      const gs = getGlobalStats();
+      byId('globalProgressBar').style.width = gs.donePct + '%';
+      const view = byId('appView');
+      if (state.activeTab === 'overview') view.innerHTML = renderOverview();
+      else if (state.activeTab === 'mock') view.innerHTML = renderMock();
+      else view.innerHTML = renderTopicView(getTopic(state.activeTab));
+      if (!preserveScroll) {
+        view.classList.remove('fade-slide');
+        void view.offsetWidth;
+        view.classList.add('fade-slide');
+        window.scrollTo({ top: 0 });
+      } else {
+        window.scrollTo(0, y);
+      }
+      if (state.activeTab !== 'overview' && state.activeTab !== 'mock' && state.searchQuery) applySearch(state.searchQuery, true);
+      updateFocusClasses();
+      if (state.activeTab !== 'overview' && state.activeTab !== 'mock') computeFocusedCard();
+    }
+
+    function renderHeaderControls() {
+      const inst = byId('modeInstantBtn'), exam = byId('modeExamBtn');
+      const activeCls = 'seg bg-white dark:bg-ink-900 text-pine-700 dark:text-pine-300 shadow-sm';
+      const idleCls = 'seg text-ink-500 dark:text-ink-300 hover:text-ink-900 dark:hover:text-ink-100';
+      inst.className = state.mode === 'instant' ? activeCls : idleCls;
+      exam.className = state.mode === 'exam' ? activeCls : idleCls;
+
+      byId('soundOnIcon').classList.toggle('hidden', !state.soundEnabled);
+      byId('soundOffIcon').classList.toggle('hidden', state.soundEnabled);
+      const vr = byId('volumeRange');
+      if (vr) vr.value = String(Math.round(state.volume * 100));
+      const vl = byId('volLabel');
+      if (vl) vl.textContent = Math.round(state.volume * 100) + '%';
+      const mb = byId('muteBtn');
+      if (mb) mb.innerHTML = ic(state.soundEnabled ? 'volumeOff' : 'volume', 'w-3.5 h-3.5') + (state.soundEnabled ? 'Tắt tiếng' : 'Bật tiếng');
+
+      const fb = byId('focusToggleBtn');
+      fb.classList.toggle('ring-2', state.focusMode);
+      fb.classList.toggle('ring-pine-500', state.focusMode);
+      fb.classList.toggle('text-pine-600', state.focusMode);
+      fb.classList.toggle('dark:text-pine-400', state.focusMode);
+      byId('mainTabs').classList.toggle('hidden', state.focusMode);
+      updateTimerPill();
+    }
+
+    function renderMainTabs() {
+      const nav = byId('mainTabs');
+      const gs = getGlobalStats();
+      const tabs = [{ id: 'overview', label: 'Tổng quan', icon: 'gauge', badge: gs.donePct + '%' }]
+        .concat(TOPICS_DATA.map(t => {
+          const s = getTopicStats(t);
+          return { id: t.id, label: t.shortTitle, icon: t.icon, badge: s.totalAnswered + '/' + s.totalItems };
+        }))
+        .concat([{ id: 'mock', label: 'Thi thử', icon: 'timer', badge: state.mock && !state.mock.submitted ? 'vào thi' : (state.bestMock !== null ? state.bestMock + '%' : 'mới') }]);
+      nav.innerHTML = tabs.map(tab => {
+        const active = state.activeTab === tab.id;
+        return '<button type="button" data-action="set-tab" data-tab="' + tab.id + '" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ' +
+          (active ? 'bg-pine-700 text-white border-pine-700 shadow-sm' : 'bg-white dark:bg-ink-900 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-pine-400 hover:text-pine-700 dark:hover:text-pine-300') + '">' +
+          ic(tab.icon, 'w-3.5 h-3.5') + '<span>' + tab.label + '</span>' +
+          '<span class="px-1.5 py-0.5 rounded-md text-[10px] font-mono font-bold ' + (active ? 'bg-white/20 text-white' : 'bg-ink-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300') + '">' + tab.badge + '</span></button>';
+      }).join('');
+    }
+
+    function computeBadges() {
+      const gs = getGlobalStats();
+      const doneTopic = TOPICS_DATA.some(t => { const s = getTopicStats(t); return s.totalItems > 0 && s.totalAnswered === s.totalItems; });
+      const perfectTopic = TOPICS_DATA.some(t => { const s = getTopicStats(t); return s.totalItems > 0 && s.totalCorrect === s.totalItems; });
+      return [
+        { icon: 'play', name: 'Nước rút đầu tiên', desc: 'Trả lời câu hỏi đầu tiên', ok: gs.totalAnswered >= 1 },
+        { icon: 'flame', name: 'Chuỗi 10', desc: 'Đạt 10 câu đúng liên tiếp', ok: state.bestStreak >= 10 },
+        { icon: 'check', name: 'Hoàn thành chủ đề', desc: 'Làm hết câu của một chủ đề', ok: doneTopic },
+        { icon: 'star', name: 'Tuyệt đối', desc: 'Một chủ đề đúng 100%', ok: perfectTopic },
+        { icon: 'trophy', name: 'Thí sinh', desc: 'Hoàn thành một bài thi thử', ok: state.mockHistory.length > 0 },
+        { icon: 'target', name: 'Mũi nhọn', desc: 'Thi thử đạt từ 80% trở lên', ok: state.bestMock !== null && state.bestMock >= 80 },
+      ];
+    }
+    function questionLabelFromKey(key) {
+      const parts = key.split('_');
+      const t = getTopic(parts[0]);
+      if (parts.length === 2) {
+        const idx = getMcqOrder(t).indexOf(Number(parts[1]));
+        return t.shortTitle + ' · Câu ' + (idx >= 0 ? idx + 1 : parts[1]);
+      }
+      return t.shortTitle + ' · Ý ' + parts[1] + parts[2];
+    }
+    function renderOverview() {
+      const gs = getGlobalStats();
+      const mastery = getMastery(gs.accPct, gs.totalAnswered, gs.totalItems);
+      const radius = 54, C = 2 * Math.PI * radius;
+      const dash = C - (gs.accPct / 100) * C;
+      const totalMcq = TOPICS_DATA.reduce((n, t) => n + t.mcq.length, 0);
+      const totalTf = TOPICS_DATA.reduce((n, t) => n + t.tf.reduce((m, p) => m + p.items.length, 0), 0);
+
+      const weakest = (() => {
+        let worst = null;
+        TOPICS_DATA.forEach(t => {
+          const s = getTopicStats(t);
+          if (s.totalAnswered > 0 && (!worst || s.pct < worst.s.pct)) worst = { t: t, s: s };
+        });
+        return worst;
+      })();
+      const hardQuestions = Object.keys(state.wrongCounts)
+        .map(k => ({ k: k, w: state.wrongCounts[k] }))
+        .sort((a, b) => b.w - a.w).slice(0, 3);
+
+      const hintBody = gs.totalAnswered === 0
+        ? '<p class="text-sm text-ink-500 dark:text-ink-400 leading-relaxed">Chưa có dữ liệu — làm vài câu, Công Nghệ sẽ chỉ ra chủ đề cần ưu tiên và những câu bạn hay sai nhất.</p>'
+        : (weakest ? '<div class="flex items-start gap-2.5 text-sm leading-relaxed"><span class="text-brass-500 mt-0.5">' + ic('target', 'w-4 h-4') + '</span><p class="flex-1"><strong>' + weakest.t.shortTitle + ' — ' + weakest.t.subtitle + '</strong> đang <strong class="font-mono">' + weakest.s.pct + '%</strong> chính xác, thấp nhất trong 4 chủ đề. <button type="button" data-action="jump-topic" data-topic="' + weakest.t.id + '" data-sub="mcq" class="underline font-semibold text-pine-700 dark:text-pine-300 cursor-pointer">Ôn ngay</button></p></div>' : '') +
+          (hardQuestions.length ? '<div class="mt-3 pt-3 border-t border-ink-100 dark:border-ink-800"><div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Câu bạn hay sai nhất</div><div class="flex flex-wrap gap-2">' +
+            hardQuestions.map(h => '<button type="button" data-action="jump-question" data-key="' + h.k + '" class="chip bg-clay-50 dark:bg-clay-800/30 border border-clay-200 dark:border-clay-800 text-clay-700 dark:text-clay-300 cursor-pointer">' + ic('x', 'w-3 h-3') + questionLabelFromKey(h.k) + ' · sai ' + h.w + ' lần</button>').join('') + '</div></div>' : '');
+
+      const badges = computeBadges();
+      const badgeHtml = '<div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-3">' + badges.map(b =>
+        '<div title="' + b.desc + '" class="flex items-center gap-2 p-2.5 rounded-xl border text-xs ' +
+        (b.ok ? 'border-pine-200 dark:border-pine-800 bg-pine-50 dark:bg-pine-900/30 text-pine-800 dark:text-pine-200' : 'border-ink-200 dark:border-ink-800 text-ink-400 dark:text-ink-500 opacity-75') + '">' +
+        ic(b.icon, 'w-4 h-4 shrink-0') + '<span class="font-semibold leading-tight">' + b.name + '</span></div>').join('') + '</div>';
+
+      const hero = `
+      <section class="card relative overflow-hidden p-6 sm:p-8 mb-5">
+        <div class="absolute -right-20 -top-24 w-72 h-72 rounded-full bg-pine-100/70 dark:bg-pine-900/20" aria-hidden="true"></div>
+        <div class="absolute right-6 bottom-4 text-pine-800/10 dark:text-pine-300/10 hidden md:block" aria-hidden="true">${ic('scale', 'w-40 h-40')}</div>
+        <div class="relative flex flex-col lg:flex-row lg:items-center gap-6">
+          <div class="flex-1 min-w-0">
+            <p class="eyebrow mb-3">${ic('bookOpen', 'w-3.5 h-3.5')} Công Nghệ 12 · Đề cương cuối kì 1</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink-900 dark:text-white leading-tight">Chinh phục trọn bộ ${gs.totalItems} câu hỏi</h2>
+            <p class="mt-2.5 text-sm text-ink-600 dark:text-ink-300 leading-relaxed max-w-xl">Bộ đề gốc của lớp gồm ${totalMcq} câu trắc nghiệm và ${totalTf} ý Đúng/Sai (8 đoạn), kèm chế độ thi, thi thử ngẫu nhiên, âm thanh phản hồi, đánh dấu xem lại và phím tắt. Tiến độ được lưu tự động ngay trên máy này.</p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <button type="button" data-action="quick-start" class="btn-primary">${ic('play', 'w-4 h-4')} Bắt đầu ôn tập</button>
+              <button type="button" data-action="review-wrong" class="btn-brass">${ic('target', 'w-4 h-4')} Ôn câu sai nhanh</button>
+              <button type="button" data-action="go-mock" class="btn-outline">${ic('timer', 'w-4 h-4')} Thi thử ngẫu nhiên</button>
+            </div>
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              <button type="button" data-action="export-json" class="btn-ghost !px-2.5 !py-1.5">${ic('download', 'w-3.5 h-3.5')} Xuất tiến độ</button>
+              <label class="btn-ghost !px-2.5 !py-1.5 cursor-pointer">${ic('upload', 'w-3.5 h-3.5')} Nhập tiến độ<input id="importJsonInput" type="file" accept="application/json" class="hidden" /></label>
+              <button type="button" data-action="reset-all" class="btn-ghost !px-2.5 !py-1.5 !text-clay-600 dark:!text-clay-300">${ic('reset', 'w-3.5 h-3.5')} Đặt lại toàn bộ</button>
+            </div>
+          </div>
+          <div class="shrink-0 flex items-center gap-5 bg-pine-50/80 dark:bg-pine-900/25 border border-pine-100 dark:border-pine-800/60 rounded-2xl p-4 sm:p-5">
+            <div class="relative w-28 h-28 sm:w-32 sm:h-32">
+              <svg class="w-full h-full -rotate-90" viewBox="0 0 120 120" aria-hidden="true">
+                <circle cx="60" cy="60" r="${radius}" fill="none" class="stroke-pine-100 dark:stroke-pine-900" stroke-width="10" />
+                <circle cx="60" cy="60" r="${radius}" fill="none" class="stroke-pine-500" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${dash}" />
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span class="text-2xl font-extrabold font-mono text-ink-900 dark:text-white">${gs.accPct}%</span>
+                <span class="text-[11px] text-ink-500 dark:text-ink-400">chính xác</span>
+              </div>
+            </div>
+            <div class="space-y-2 text-xs sm:text-sm">
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('check', 'w-4 h-4 text-pine-500')} Đã làm <strong class="font-mono">${gs.totalAnswered}/${gs.totalItems}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('star', 'w-4 h-4 text-pine-500')} Đúng <strong class="font-mono text-pine-600 dark:text-pine-400">${gs.totalCorrect}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('flame', 'w-4 h-4 text-brass-500')} Chuỗi kỷ lục <strong class="font-mono text-brass-600 dark:text-brass-400">${state.bestStreak}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('trophy', 'w-4 h-4 text-brass-500')} Thi thử cao nhất <strong class="font-mono">${state.bestMock !== null ? state.bestMock + '%' : '—'}</strong></div>
+              <div class="flex items-center gap-2 text-ink-600 dark:text-ink-300">${ic('bookmark', 'w-4 h-4 text-brass-500')} Đã đánh dấu <strong class="font-mono">${gs.flagged}</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>`;
+
+      const midGrid = `
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5">
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('bulb', 'w-4 h-4 text-brass-500')} Gợi ý cho bạn</h3>
+          <div class="mt-3">${hintBody}</div>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('award', 'w-4 h-4 text-pine-600 dark:text-pine-400')} Huy hiệu <span class="font-sans text-xs font-normal text-ink-400">${badges.filter(b => b.ok).length}/${badges.length}</span></h3>
+          ${badgeHtml}
+        </div>
+      </section>`;
+
+      const topicCards = TOPICS_DATA.map(t => {
+        const s = getTopicStats(t);
+        const donePct = s.totalItems ? Math.round(s.totalAnswered / s.totalItems * 100) : 0;
+        const m2 = getMastery(s.pct, s.totalAnswered, s.totalItems);
+        return `
+        <article class="card p-5 flex flex-col gap-4">
+          <div class="flex items-start gap-3">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${t.color} text-white flex items-center justify-center shrink-0 shadow-sm">${ic(t.icon, 'w-5 h-5')}</div>
+            <div class="flex-1 min-w-0">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ink-400">${t.numeral}</span>
+                <span class="chip ${m2.cls}">${m2.label}</span>
+                ${s.flagged ? '<span class="chip bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300" title="Số câu đã đánh dấu xem lại">' + ic('bookmark', 'w-3 h-3') + s.flagged + '</span>' : ''}
+              </div>
+              <h3 class="font-serif font-bold text-lg leading-snug mt-0.5 text-ink-900 dark:text-white">${t.subtitle}</h3>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="text-2xl font-extrabold font-mono ${s.pct >= 80 ? 'text-pine-600 dark:text-pine-400' : s.pct >= 50 ? 'text-brass-600 dark:text-brass-400' : 'text-ink-600 dark:text-ink-300'}">${s.pct}%</div>
+              <div class="text-[11px] text-ink-400">điểm đúng</div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/60 border border-ink-100 dark:border-ink-800">
+              <div class="text-ink-500 dark:text-ink-400">Trắc nghiệm</div>
+              <div class="font-bold mt-0.5 text-ink-900 dark:text-white">${s.mcqCorrect}/${s.mcqTotal} đúng <span class="font-normal text-ink-400">(${s.mcqAnswered} làm)</span></div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/60 border border-ink-100 dark:border-ink-800">
+              <div class="text-ink-500 dark:text-ink-400">Đúng / Sai</div>
+              <div class="font-bold mt-0.5 text-ink-900 dark:text-white">${s.tfCorrect}/${s.tfTotal} đúng <span class="font-normal text-ink-400">(${s.tfAnswered} làm)</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-ink-500 dark:text-ink-400 mb-1"><span>Tiến độ hoàn thành</span><span class="font-mono font-semibold">${donePct}% · ${s.totalAnswered}/${s.totalItems}</span></div>
+            <div class="h-2 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full rounded-full bg-gradient-to-r ${t.color} transition-all duration-500" style="width:${donePct}%"></div></div>
+          </div>
+          <div class="flex gap-2 pt-3 border-t border-ink-100 dark:border-ink-800">
+            <button type="button" data-action="jump-topic" data-topic="${t.id}" data-sub="mcq" class="btn-outline flex-1">${ic('list', 'w-4 h-4')} Trắc nghiệm (${t.mcq.length})</button>
+            <button type="button" data-action="jump-topic" data-topic="${t.id}" data-sub="tf" class="btn-outline flex-1">${ic('fileText', 'w-4 h-4')} Đúng / Sai (${t.tf.length * 4} ý)</button>
+          </div>
+        </article>`;
+      }).join('');
+
+      return hero + midGrid + '<section class="grid grid-cols-1 md:grid-cols-2 gap-4">' + topicCards + '</section>';
+    }
+
+    function renderTopicView(topic) {
+      const s = getTopicStats(topic);
+      const isMcq = state.subTab === 'mcq';
+      const revealed = isPartRevealed(topic.id, state.subTab);
+      const order = getMcqOrder(topic);
+      const orderedQs = order.map(id => topic.mcq.find(q => q.id === id)).filter(Boolean);
+
+      const counts = { all: 0, unanswered: 0, wrong: 0, flagged: 0 };
+      if (isMcq) {
+        orderedQs.forEach(q => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          counts.all++;
+          if (val === undefined) counts.unanswered++;
+          else if (val !== q.ans) counts.wrong++;
+          if (state.flags[key]) counts.flagged++;
+        });
+      } else {
+        topic.tf.forEach(p => p.items.forEach(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          counts.all++;
+          if (val === undefined) counts.unanswered++;
+          else if (val !== it.ans) counts.wrong++;
+          if (state.flags[key]) counts.flagged++;
+        }));
+      }
+
+      let contentHtml = '';
+      let navigatorHtml = '';
+
+      if (isMcq) {
+        navigatorHtml = orderedQs.map((q, idx) => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          const answered = val !== undefined;
+          const correct = answered && val === q.ans;
+          const flagged = !!state.flags[key];
+          let cls = 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700';
+          if (revealed && answered) cls = correct ? 'bg-pine-600 text-white border-pine-600' : 'bg-clay-600 text-white border-clay-600';
+          else if (answered) cls = 'bg-ink-700 dark:bg-ink-300 text-white dark:text-ink-900 border-ink-700 dark:border-ink-300';
+          return '<button type="button" data-action="nav-jump" data-target="mcq-card-' + q.id + '" title="Câu ' + (idx + 1) + '" class="navcell ' + cls + '">' + (idx + 1) + (flagged ? '<span class="flagdot"></span>' : '') + '</button>';
+        }).join('');
+
+        const filtered = orderedQs.filter(q => {
+          const key = mcqKey(topic.id, q.id);
+          const val = state.mcqAnswers[key];
+          if (state.filterMode === 'wrong') return val !== undefined && val !== q.ans;
+          if (state.filterMode === 'unanswered') return val === undefined;
+          if (state.filterMode === 'flagged') return !!state.flags[key];
+          return true;
+        });
+
+        contentHtml = filtered.length ? filtered.map(q => {
+          const displayIndex = orderedQs.findIndex(x => x.id === q.id) + 1;
+          const key = mcqKey(topic.id, q.id);
+          const chosen = state.mcqAnswers[key];
+          const answered = chosen !== undefined;
+          const isCorrect = answered && chosen === q.ans;
+          const flagged = !!state.flags[key];
+          const searchAttr = noAccent(q.q + ' ' + q.opts.join(' '));
+
+          const optsHtml = q.opts.map((opt, idx) => {
+            let cls = 'bg-white dark:bg-ink-800/60 border-ink-200 dark:border-ink-700 hover:border-pine-400 hover:bg-pine-50/50 dark:hover:bg-pine-900/20';
+            let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300';
+            if (revealed && answered) {
+              if (idx === q.ans) { cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold'; badge = 'bg-pine-600 text-white'; }
+              else if (idx === chosen) { cls = 'bg-clay-50 dark:bg-clay-800/25 border-clay-500 text-clay-900 dark:text-clay-100'; badge = 'bg-clay-600 text-white'; }
+            } else if (idx === chosen) {
+              cls = 'bg-pine-50 dark:bg-pine-900/30 border-pine-500 text-pine-900 dark:text-pine-100 font-semibold';
+              badge = 'bg-pine-600 text-white';
+            }
+            let tail = '';
+            if (revealed && answered && idx === q.ans) tail = ic('check', 'w-4 h-4 text-pine-600 dark:text-pine-300 shrink-0 mt-0.5');
+            else if (revealed && answered && idx === chosen) tail = ic('x', 'w-4 h-4 text-clay-600 dark:text-clay-300 shrink-0 mt-0.5');
+            return '<button type="button" data-action="mcq-answer" data-key="' + key + '" data-idx="' + idx + '" class="optbtn ' + cls + '">' +
+              '<span class="w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ' + badge + '">' + OPTION_LABELS[idx] + '</span>' +
+              '<span class="flex-1 text-sm leading-relaxed">' + opt + '</span>' + tail + '</button>';
+          }).join('');
+
+          const expHtml = revealed && answered ? `
+            <div class="mt-3 p-3.5 rounded-xl border text-xs sm:text-sm leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+              <span class="font-bold inline-flex items-center gap-1.5 flex-wrap">${isCorrect ? ic('check', 'w-4 h-4') + ' Chính xác!' : ic('x', 'w-4 h-4') + ' Chưa đúng — đáp án đúng: ' + OPTION_LABELS[q.ans] + '.'}</span>
+              <span class="ml-1">${q.exp}</span>
+            </div>` : '';
+
+          return `
+          <article id="mcq-card-${q.id}" data-key="${key}" data-search="${searchAttr}" class="q-card q-unit scroll-mt-44 bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl p-4 sm:p-5 shadow-card">
+            <div class="flex items-start justify-between gap-2.5">
+              <h3 class="flex-1 text-sm sm:text-[15px] font-medium text-ink-900 dark:text-white leading-relaxed flex items-start">
+                <span class="inline-flex items-center justify-center px-2 py-0.5 rounded-lg bg-pine-100 dark:bg-pine-900/60 text-pine-700 dark:text-pine-300 text-xs font-extrabold mr-2 mt-0.5 shrink-0">Câu ${displayIndex}</span><span class="flex-1 min-w-0">${q.q}</span>
+              </h3>
+              <div class="flex flex-col items-end gap-1.5 shrink-0">
+                ${revealed && answered ? '<span class="chip ' + (isCorrect ? 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' : 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300') + '">' + (isCorrect ? 'Đúng' : 'Sai') + '</span>' : ''}
+                <button type="button" data-action="toggle-flag" data-key="${key}" title="${flagged ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'} (phím M)" class="w-8 h-8 rounded-lg border flex items-center justify-center cursor-pointer transition ${flagged ? 'bg-brass-100 dark:bg-brass-800/40 border-brass-400 text-brass-600 dark:text-brass-300' : 'bg-white dark:bg-ink-800 border-ink-200 dark:border-ink-700 text-ink-400 hover:text-brass-500'}">${ic('bookmark', 'w-4 h-4')}</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 mt-3.5">${optsHtml}</div>
+            ${expHtml}
+          </article>`;
+        }).join('') : emptyNote('Không có câu nào khớp bộ lọc hiện tại. Thử đổi bộ lọc hoặc từ khóa tìm kiếm nhé.');
+      } else {
+        const navItems = [];
+        topic.tf.forEach(p => p.items.forEach(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          const answered = val !== undefined;
+          const correct = answered && val === it.ans;
+          const flagged = !!state.flags[key];
+          let cls = 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700';
+          if (revealed && answered) cls = correct ? 'bg-pine-600 text-white border-pine-600' : 'bg-clay-600 text-white border-clay-600';
+          else if (answered) cls = 'bg-ink-700 dark:bg-ink-300 text-white dark:text-ink-900 border-ink-700 dark:border-ink-300';
+          navItems.push('<button type="button" data-action="nav-jump" data-target="tf-card-' + p.id + '" title="Ý ' + p.id + it.key + '" class="navcell ' + cls + '">' + p.id + it.key + (flagged ? '<span class="flagdot"></span>' : '') + '</button>');
+        }));
+        navigatorHtml = navItems.join('');
+
+        const filteredPassages = topic.tf.filter(p => p.items.some(it => {
+          const key = tfKey(topic.id, p.id, it.key);
+          const val = state.tfAnswers[key];
+          if (state.filterMode === 'wrong') return val !== undefined && val !== it.ans;
+          if (state.filterMode === 'unanswered') return val === undefined;
+          if (state.filterMode === 'flagged') return !!state.flags[key];
+          return true;
+        }));
+
+        contentHtml = filteredPassages.length ? filteredPassages.map(p => {
+          const searchAttr = noAccent(p.title + ' ' + p.passage + ' ' + p.items.map(i => i.text).join(' '));
+          const itemsHtml = p.items.map(it => {
+            const key = tfKey(topic.id, p.id, it.key);
+            const chosen = state.tfAnswers[key];
+            const answered = chosen !== undefined;
+            const isCorrect = answered && chosen === it.ans;
+            const flagged = !!state.flags[key];
+            const btnCls = (val) => {
+              if (revealed && answered) {
+                if (it.ans === val) return 'bg-pine-600 text-white border-pine-600';
+                if (chosen === val) return 'bg-clay-600 text-white border-clay-600';
+                return 'bg-white dark:bg-ink-800 text-ink-400 border-ink-200 dark:border-ink-700';
+              }
+              if (chosen === val) return 'bg-pine-600 text-white border-pine-600';
+              return 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-200 border-ink-300 dark:border-ink-600 hover:border-pine-400';
+            };
+            const expHtml = revealed && answered ? `
+              <div class="mt-2.5 p-2.5 rounded-xl text-xs border leading-relaxed ${isCorrect ? 'bg-pine-50/80 dark:bg-pine-900/25 border-pine-200 dark:border-pine-800 text-pine-900 dark:text-pine-100' : 'bg-clay-50/80 dark:bg-clay-800/25 border-clay-200 dark:border-clay-800 text-clay-900 dark:text-clay-100'}">
+                <span class="font-bold">${isCorrect ? 'Đúng rồi.' : 'Chưa đúng — đáp án: ' + (it.ans ? 'Đúng' : 'Sai') + '.'}</span> ${it.exp}
+              </div>` : '';
+            return `
+            <div data-key="${key}" class="q-unit p-3.5 rounded-xl bg-ink-50/80 dark:bg-ink-800/50 border border-ink-200/70 dark:border-ink-700/80">
+              <div class="flex items-start justify-between gap-3">
+                <p class="flex-1 text-sm text-ink-800 dark:text-ink-100 leading-relaxed"><span class="font-bold text-teal-700 dark:text-teal-400 font-mono mr-1">${it.key})</span>${it.text}</p>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" data-action="tf-answer" data-key="${key}" data-val="true" class="tfbtn ${btnCls(true)}">Đúng</button>
+                  <button type="button" data-action="tf-answer" data-key="${key}" data-val="false" class="tfbtn ${btnCls(false)}">Sai</button>
+                  <button type="button" data-action="toggle-flag" data-key="${key}" title="${flagged ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại'} (phím M)" class="w-8 h-8 rounded-lg border flex items-center justify-center cursor-pointer transition ${flagged ? 'bg-brass-100 dark:bg-brass-800/40 border-brass-400 text-brass-600 dark:text-brass-300' : 'bg-white dark:bg-ink-800 border-ink-200 dark:border-ink-700 text-ink-400 hover:text-brass-500'}">${ic('bookmark', 'w-4 h-4')}</button>
+                </div>
+              </div>
+              ${expHtml}
+            </div>`;
+          }).join('');
+          return `
+          <article id="tf-card-${p.id}" data-search="${searchAttr}" class="q-card scroll-mt-44 bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 rounded-2xl p-4 sm:p-5 shadow-card space-y-3.5">
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="font-serif font-bold text-base text-ink-900 dark:text-white">${p.title}</h3>
+              <span class="chip bg-ink-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300">${ic('fileText', 'w-3 h-3')} 4 ý</span>
+            </div>
+            <div class="p-4 rounded-xl bg-paper-50 dark:bg-ink-800/40 border border-paper-200 dark:border-ink-700 text-sm text-ink-700 dark:text-ink-200 leading-relaxed font-serif italic">${p.passage}</div>
+            <div class="space-y-2.5">${itemsHtml}</div>
+          </article>`;
+        }).join('') : emptyNote('Không có ý Đúng/Sai nào khớp bộ lọc hiện tại.');
+      }
+
+      const filterDefs = [
+        { id: 'all', label: 'Tất cả', icon: 'list' },
+        { id: 'unanswered', label: 'Chưa làm', icon: 'clock' },
+        { id: 'wrong', label: 'Câu sai', icon: 'x' },
+        { id: 'flagged', label: 'Đánh dấu', icon: 'bookmark' },
+      ];
+
+      return `
+      <div class="card p-4 sm:p-5 mb-5">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div class="flex items-start gap-3 min-w-0">
+            <div class="w-11 h-11 rounded-xl bg-gradient-to-br ${topic.color} text-white flex items-center justify-center shrink-0 shadow-sm">${ic(topic.icon, 'w-5 h-5')}</div>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-ink-400">${topic.numeral}</div>
+              <h2 class="font-serif font-bold text-lg sm:text-xl leading-tight text-ink-900 dark:text-white">${topic.subtitle}</h2>
+              <p class="text-xs text-ink-500 dark:text-ink-400 mt-1">Tiến độ <strong class="font-mono">${s.totalAnswered}/${s.totalItems}</strong> · Điểm <strong class="font-mono ${revealed ? 'text-pine-600 dark:text-pine-400' : ''}">${revealed ? s.totalCorrect + '/' + s.totalItems + ' (' + s.pct + '%)' : 'đang ẩn (chế độ thi)'}</strong>${s.flagged ? ' · Đánh dấu <strong class="font-mono text-brass-600 dark:text-brass-400">' + s.flagged + '</strong>' : ''}</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-action="submit-part" class="btn-primary">${ic('send', 'w-4 h-4')} ${state.mode === 'exam' ? 'Nộp bài chấm điểm' : 'Tổng kết điểm'}</button>
+            ${isMcq ? '<button type="button" data-action="shuffle" class="btn-outline">' + ic('shuffle', 'w-4 h-4') + ' Xáo trộn câu</button>' : ''}
+            <button type="button" data-action="reset-part" class="btn-outline !text-clay-600 dark:!text-clay-300 !border-clay-300 dark:!border-clay-800">${ic('reset', 'w-4 h-4')} Làm lại phần này</button>
+          </div>
+        </div>
+        <div class="mt-4 pt-4 border-t border-ink-100 dark:border-ink-800 flex flex-wrap items-center justify-between gap-3">
+          <div class="inline-flex p-1 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700">
+            <button type="button" data-action="set-subtab" data-sub="mcq" class="seg ${isMcq ? 'bg-white dark:bg-ink-900 text-pine-700 dark:text-pine-300 shadow-sm' : 'text-ink-500 dark:text-ink-300'}">${ic('list', 'w-3.5 h-3.5')} Trắc nghiệm (${topic.mcq.length})</button>
+            <button type="button" data-action="set-subtab" data-sub="tf" class="seg ${!isMcq ? 'bg-white dark:bg-ink-900 text-teal-700 dark:text-teal-300 shadow-sm' : 'text-ink-500 dark:text-ink-300'}">${ic('fileText', 'w-3.5 h-3.5')} Đúng / Sai (${topic.tf.length * 4} ý)</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            ${filterDefs.map(f => '<button type="button" data-action="set-filter" data-filter="' + f.id + '" class="seg border ' +
+              (state.filterMode === f.id ? 'bg-ink-800 dark:bg-ink-200 text-white dark:text-ink-900 border-transparent' : 'bg-white dark:bg-ink-800 text-ink-600 dark:text-ink-300 border-ink-200 dark:border-ink-700 hover:border-ink-400') + '">' + ic(f.icon, 'w-3.5 h-3.5') + ' ' + f.label + ' <span class="font-mono opacity-60">' + counts[f.id] + '</span></button>').join('')}
+            <button type="button" data-action="toggle-mobile-nav" class="btn-outline lg:hidden !px-2.5 !py-1.5">${ic('list', 'w-3.5 h-3.5')} Bảng câu hỏi</button>
+          </div>
+        </div>
+        <div class="mt-3 flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 min-w-[220px] max-w-md">
+            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400">${ic('search', 'w-4 h-4')}</span>
+            <input id="searchInput" type="text" value="${escapeAttr(state.searchQuery)}" placeholder="Tìm câu hỏi, đáp án trong chủ đề này…" class="w-full pl-9 pr-8 py-2 rounded-xl border border-ink-300 dark:border-ink-600 bg-white dark:bg-ink-800 text-sm outline-none focus:border-pine-600 dark:focus:border-pine-500 placeholder:text-ink-400" />
+            <button type="button" data-action="clear-search" id="clearSearchBtn" class="hidden absolute right-2 top-1/2 -translate-y-1/2 text-ink-400 hover:text-clay-600 cursor-pointer">${ic('x', 'w-4 h-4')}</button>
+          </div>
+          <span id="searchResult" class="text-xs text-ink-400 font-mono"></span>
+          <span id="focusHint" class="hidden md:inline-flex items-center gap-1.5 text-xs text-ink-400 ml-auto">${ic('keyboard', 'w-3.5 h-3.5')}<span id="focusHintText"></span></span>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-[1fr_250px] gap-5 items-start">
+        <div class="space-y-4 min-w-0">${contentHtml}</div>
+        <aside class="lg:sticky lg:top-44 card p-4 ${state.showMobileNav ? 'block' : 'hidden lg:block'}">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-ink-400">Bảng câu hỏi</h3>
+            <span class="chip bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300">${ic('badge', 'w-3 h-3')} Công Nghệ</span>
+          </div>
+          <div class="grid grid-cols-5 gap-1.5">${navigatorHtml}</div>
+          <div class="mt-4 pt-3 border-t border-ink-100 dark:border-ink-800 grid grid-cols-2 gap-1.5 text-[11px] text-ink-500 dark:text-ink-400">
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-pine-600"></span>Đúng</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-clay-600"></span>Sai</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-ink-700 dark:bg-ink-300"></span>Đã chọn</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-paper-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700"></span>Chưa làm</span>
+            <span class="flex items-center gap-1.5 col-span-2"><span class="w-3 h-3 rounded-full bg-brass-400"></span>Chấm vàng: đã đánh dấu xem lại</span>
+          </div>
+        </aside>
+      </div>`;
+    }
+
+    function renderMock() {
+      const m = state.mock;
+      if (!m) {
+        const counts = [10, 20, 40];
+        const durs = [10, 15, 20, 30, 0];
+        const hist = state.mockHistory.length ? `
+        <div class="card p-5">
+          <h3 class="font-serif font-bold flex items-center gap-2 text-ink-900 dark:text-white">${ic('clock', 'w-4 h-4 text-pine-600 dark:text-pine-400')} Lịch sử thi thử</h3>
+          <div class="mt-3 space-y-1.5">${state.mockHistory.map(h => {
+            const d = new Date(h.d);
+            const dateStr = d.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' });
+            const cls = h.p >= 80 ? 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' : h.p >= 50 ? 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' : 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300';
+            return '<div class="flex items-center justify-between gap-3 text-xs p-2.5 rounded-xl bg-ink-50 dark:bg-ink-800/50 border border-ink-100 dark:border-ink-800"><span class="text-ink-500 dark:text-ink-400">' + dateStr + '</span><span class="font-mono">' + h.c + '/' + h.t + '</span><span class="chip ' + cls + '">' + h.p + '%</span></div>';
+          }).join('')}</div>
+        </div>` : '';
+        return `
+        <section class="max-w-2xl mx-auto space-y-5">
+          <div class="card p-6">
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-teal-700 to-teal-500 text-white flex items-center justify-center shadow-sm shrink-0">${ic('timer', 'w-5 h-5')}</div>
+              <div>
+                <h2 class="font-serif font-bold text-xl text-ink-900 dark:text-white">Thi thử ngẫu nhiên</h2>
+                <p class="text-sm text-ink-500 dark:text-ink-400 mt-1 leading-relaxed">Hệ thống trộn ngẫu nhiên câu trắc nghiệm từ các chủ đề bạn chọn. Làm trong thời gian giới hạn, nộp bài để xem điểm, đáp án và giải thích chi tiết.</p>
+              </div>
+            </div>
+            <div class="mt-5 space-y-5">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Số câu hỏi</div>
+                <div class="flex flex-wrap gap-2">${counts.map(c => segBtn('mock-count', c, mockCfg.count === c, c + ' câu')).join('')}</div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Thời gian làm bài</div>
+                <div class="flex flex-wrap gap-2">${durs.map(d => segBtn('mock-dur', d, mockCfg.minutes === d, d === 0 ? 'Tự do' : d + ' phút')).join('')}</div>
+              </div>
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-ink-400 mb-2">Chủ đề lấy đề</div>
+                <div class="flex flex-wrap gap-2">${TOPICS_DATA.map(t => {
+                  const on = mockCfg.topics[t.id];
+                  return '<button type="button" data-action="mock-topic" data-topic="' + t.id + '" class="seg border ' + (on ? 'bg-teal-700 text-white border-teal-700' : 'bg-white dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700') + '">' + ic(t.icon, 'w-3.5 h-3.5') + ' ' + t.shortTitle + '</button>';
+                }).join('')}</div>
+              </div>
+              <button type="button" data-action="mock-start" class="btn-primary w-full !py-3 !text-sm">${ic('play', 'w-4 h-4')} Bắt đầu thi thử</button>
+            </div>
+          </div>
+          ${hist}
+        </section>`;
+      }
+      if (!m.submitted) {
+        const it = m.items[m.cursor];
+        const q = findMcq(it.t, it.id);
+        const answeredCount = Object.keys(m.answers).length;
+        const pctDone = Math.round(answeredCount / m.items.length * 100);
+        const cells = m.items.map((x, i) => {
+          const cur = i === m.cursor;
+          const ans = m.answers[i] !== undefined;
+          return '<button type="button" data-action="mock-goto" data-idx="' + i + '" class="navcell ' +
+            (cur ? 'bg-ink-800 dark:bg-ink-200 text-white dark:text-ink-900 border-transparent ring-2 ring-pine-500' : ans ? 'bg-pine-600 text-white border-pine-600' : 'bg-paper-100 dark:bg-ink-800 text-ink-500 dark:text-ink-300 border-ink-200 dark:border-ink-700') + '">' + (i + 1) + '</button>';
+        }).join('');
+        const opts = q.opts.map((opt, idx) => {
+          const chosen = m.answers[m.cursor] === idx;
+          return '<button type="button" data-action="mock-answer" data-idx="' + idx + '" class="optbtn ' +
+            (chosen ? 'bg-pine-600 text-white border-pine-600 font-semibold' : 'bg-white dark:bg-ink-800/60 border-ink-200 dark:border-ink-700 hover:border-pine-400') + '">' +
+            '<span class="w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ' + (chosen ? 'bg-white text-pine-700' : 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-300') + '">' + OPTION_LABELS[idx] + '</span><span class="flex-1 text-sm leading-relaxed">' + opt + '</span></button>';
+        }).join('');
+        const t = getTopic(it.t);
+        return `
+        <section class="max-w-3xl mx-auto">
+          <div class="card p-3.5 flex flex-wrap items-center gap-3">
+            <div class="flex-1 min-w-[140px]">
+              <div class="flex items-center justify-between text-xs font-semibold mb-1.5"><span>Câu <span class="font-mono">${m.cursor + 1}</span>/${m.items.length}</span><span class="text-ink-400">${answeredCount} đã làm</span></div>
+              <div class="h-1.5 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full bg-gradient-to-r from-teal-600 to-teal-400 transition-all duration-300" style="width:${pctDone}%"></div></div>
+            </div>
+            <div id="mockTimer" class="chip font-mono text-sm !px-3 !py-1.5 ${m.durationSec && m.remaining <= 60 ? 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-200' : 'bg-ink-100 dark:bg-ink-800 text-ink-700 dark:text-ink-200'}">${m.durationSec ? ic('hourglass', 'w-3.5 h-3.5') + ' ' + formatTime(m.remaining) : ic('timer', 'w-3.5 h-3.5') + ' ' + formatTime(m.elapsed)}</div>
+            <button type="button" data-action="mock-submit" class="btn-primary">${ic('send', 'w-4 h-4')} Nộp bài</button>
+            <button type="button" data-action="mock-exit" title="Thoát bài thi" class="iconbtn !w-8 !h-8">${ic('x', 'w-4 h-4')}</button>
+          </div>
+          <article class="card p-5 mt-4">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="chip bg-gradient-to-r ${t.color} text-white">${ic(t.icon, 'w-3 h-3')} ${t.shortTitle}</span>
+              <span class="text-xs text-ink-400">Câu ${m.cursor + 1} / ${m.items.length}</span>
+            </div>
+            <h3 class="font-serif font-semibold text-base sm:text-lg leading-relaxed text-ink-900 dark:text-white">${q.q}</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-4">${opts}</div>
+          </article>
+          <div class="flex items-center justify-between mt-4">
+            <button type="button" data-action="mock-goto" data-idx="${m.cursor - 1}" class="btn-outline ${m.cursor === 0 ? 'opacity-40 pointer-events-none' : ''}">${ic('chevL', 'w-4 h-4')} Câu trước</button>
+            <span class="hidden md:flex items-center gap-1.5 text-xs text-ink-400">${ic('keyboard', 'w-3.5 h-3.5')} A–D chọn đáp án · ← → chuyển câu</span>
+            <button type="button" data-action="mock-goto" data-idx="${m.cursor + 1}" class="btn-outline ${m.cursor === m.items.length - 1 ? 'opacity-40 pointer-events-none' : ''}">Câu sau ${ic('chevR', 'w-4 h-4')}</button>
+          </div>
+          <div class="card p-4 mt-4">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-ink-400 mb-3">Bảng câu hỏi</h3>
+            <div class="grid grid-cols-8 sm:grid-cols-10 gap-1.5">${cells}</div>
+          </div>
+        </section>`;
+      }
+      const r = m.result;
+      const verdict = r.pct >= 90 ? { label: 'Xuất sắc', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' }
+        : r.pct >= 80 ? { label: 'Tốt lắm', cls: 'bg-pine-100 dark:bg-pine-900/50 text-pine-700 dark:text-pine-300' }
+        : r.pct >= 65 ? { label: 'Khá', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' }
+        : r.pct >= 50 ? { label: 'Trung bình', cls: 'bg-brass-100 dark:bg-brass-800/40 text-brass-700 dark:text-brass-300' }
+        : { label: 'Cần ôn thêm', cls: 'bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-300' };
+      const timeUsed = m.durationSec ? m.durationSec - m.remaining : m.elapsed;
+      const topicRows = Object.keys(r.byTopic).map(tid => {
+        const x = r.byTopic[tid];
+        const t = getTopic(tid);
+        const p = Math.round(x.c / x.t * 100);
+        return '<div class="flex items-center gap-3 text-xs"><span class="w-14 font-semibold flex items-center gap-1 shrink-0">' + ic(t.icon, 'w-3.5 h-3.5') + t.shortTitle + '</span><div class="flex-1 h-2 rounded-full bg-ink-100 dark:bg-ink-800 overflow-hidden"><div class="h-full rounded-full bg-gradient-to-r ' + t.color + '" style="width:' + p + '%"></div></div><span class="font-mono w-12 text-right">' + x.c + '/' + x.t + '</span></div>';
+      }).join('');
+      const wrongList = m.items.map((it, i) => {
+        const q = findMcq(it.t, it.id);
+        const chosen = m.answers[i];
+        if (chosen !== undefined && chosen === q.ans) return '';
+        const t = getTopic(it.t);
+        return '<div class="card p-4"><div class="flex items-center gap-2 mb-2"><span class="chip bg-gradient-to-r ' + t.color + ' text-white">' + t.shortTitle + '</span><span class="text-xs text-ink-400">Câu ' + (i + 1) + '</span></div>' +
+          '<p class="text-sm font-medium text-ink-900 dark:text-white leading-relaxed">' + q.q + '</p>' +
+          '<div class="mt-2.5 grid gap-1.5 text-xs">' +
+          (chosen !== undefined
+            ? '<div class="flex items-start gap-2 text-clay-700 dark:text-clay-300">' + ic('x', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Bạn chọn:</strong> ' + OPTION_LABELS[chosen] + '. ' + q.opts[chosen] + '</span></div>'
+            : '<div class="flex items-start gap-2 text-ink-400">' + ic('x', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Bỏ qua câu này.</strong></span></div>') +
+          '<div class="flex items-start gap-2 text-pine-700 dark:text-pine-300">' + ic('check', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span><strong>Đáp án đúng:</strong> ' + OPTION_LABELS[q.ans] + '. ' + q.opts[q.ans] + '</span></div>' +
+          '<div class="flex items-start gap-2 text-ink-600 dark:text-ink-300">' + ic('bulb', 'w-3.5 h-3.5 mt-0.5 shrink-0') + '<span>' + q.exp + '</span></div>' +
+          '</div></div>';
+      }).join('');
+      return `
+      <section class="max-w-3xl mx-auto space-y-4">
+        <div class="card p-6 sm:p-8 text-center relative overflow-hidden">
+          <div class="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-teal-600 via-pine-500 to-brass-400"></div>
+          <div class="chip mx-auto ${verdict.cls}">${ic('award', 'w-3.5 h-3.5')} ${verdict.label}</div>
+          <div class="mt-3 font-serif text-5xl font-bold text-ink-900 dark:text-white">${r.pct}<span class="text-2xl">%</span></div>
+          <p class="mt-1.5 text-sm text-ink-500 dark:text-ink-400">Trả lời đúng <strong class="font-mono text-pine-600 dark:text-pine-400">${r.correct}/${r.total}</strong> câu${m.reason === 'time' ? ' · hết giờ làm bài' : ''} · thời gian <span class="font-mono">${formatTime(timeUsed)}</span></p>
+          <div class="mt-5 max-w-md mx-auto space-y-2">${topicRows}</div>
+          <div class="mt-6 flex flex-wrap justify-center gap-2">
+            <button type="button" data-action="mock-again" class="btn-primary">${ic('play', 'w-4 h-4')} Thi lại đề mới</button>
+            <button type="button" data-action="mock-home" class="btn-outline">${ic('house', 'w-4 h-4')} Về tổng quan</button>
+          </div>
+        </div>
+        ${r.correct < r.total ? '<div class="space-y-3"><h3 class="font-serif font-bold text-lg flex items-center gap-2 text-ink-900 dark:text-white">' + ic('bulb', 'w-4 h-4 text-brass-500') + ' Xem lại các câu chưa đúng</h3>' + wrongList + '</div>' : ''}
+      </section>`;
+    }
+
+    // =========================================================================
+    // 9. HÀNH ĐỘNG
+    // =========================================================================
+    // Vòng sáng quanh thẻ câu vừa được trả lời — phản hồi rõ ràng mà không gây nhấp nháy toàn trang
+    function flashAnsweredCard(key) {
+      const unit = document.querySelector('.q-unit[data-key="' + cssEscape(key) + '"]');
+      const card = unit ? (unit.classList.contains('q-card') ? unit : unit.closest('.q-card')) : null;
+      if (card) {
+        card.classList.add('flash-card');
+        setTimeout(() => card.classList.remove('flash-card'), 1400);
+      }
+    }
+    function answerMcq(key, idx) {
+      hideToast(); // đang bấm đáp án → ẩn ngay thông báo cũ để không vướng màn hình
+      const parts = key.split('_');
+      const topicId = parts[0];
+      const q = findMcq(topicId, parts[1]);
+      if (!q) return;
+      state.mcqAnswers[key] = idx;
+      const revealed = state.mode === 'instant' || !!state.submittedParts[topicId + '_mcq'];
+      if (revealed) {
+        const ok = idx === q.ans;
+        if (!ok) state.wrongCounts[key] = (state.wrongCounts[key] || 0) + 1;
+        handleStreak(ok);
+      } else {
+        SoundEngine.select();
+      }
+      saveState();
+      render(true);
+      flashAnsweredCard(key);
+    }
+    function answerTf(key, val) {
+      hideToast(); // đang bấm đáp án → ẩn ngay thông báo cũ để không vướng màn hình
+      const parts = key.split('_');
+      const topic = getTopic(parts[0]);
+      const p = topic.tf.find(x => String(x.id) === parts[1]);
+      const it = p && p.items.find(x => x.key === parts[2]);
+      if (!it) return;
+      state.tfAnswers[key] = val;
+      const revealed = state.mode === 'instant' || !!state.submittedParts[parts[0] + '_tf'];
+      if (revealed) {
+        const ok = val === it.ans;
+        if (!ok) state.wrongCounts[key] = (state.wrongCounts[key] || 0) + 1;
+        handleStreak(ok);
+      } else {
+        SoundEngine.select();
+      }
+      saveState();
+      render(true);
+      flashAnsweredCard(key);
+    }
+    function toggleFlag(key) {
+      if (state.flags[key]) { delete state.flags[key]; SoundEngine.unflag(); }
+      else { state.flags[key] = true; SoundEngine.flag(); }
+      saveState();
+      render(true);
+    }
+    function applySearch(raw, quiet) {
+      state.searchQuery = raw;
+      const nq = noAccent(raw).trim();
+      let visible = 0;
+      document.querySelectorAll('#appView .q-card').forEach(card => {
+        const show = !nq || (card.dataset.search || '').indexOf(nq) !== -1;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      const res = byId('searchResult');
+      if (res) res.textContent = nq ? visible + ' kết quả' : '';
+      const clr = byId('clearSearchBtn');
+      if (clr) clr.classList.toggle('hidden', !raw);
+      if (!quiet) saveState();
+    }
+    function jumpToQuestion(key) {
+      const parts = key.split('_');
+      state.activeTab = parts[0];
+      state.subTab = parts.length === 2 ? 'mcq' : 'tf';
+      state.filterMode = 'all';
+      state.searchQuery = '';
+      saveState();
+      render();
+      const cardId = parts.length === 2 ? 'mcq-card-' + parts[1] : 'tf-card-' + parts[1];
+      setTimeout(() => {
+        const el = byId(cardId);
+        if (el) {
+          el.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+          el.classList.add('flash-card');
+          setTimeout(() => el.classList.remove('flash-card'), 1400);
+        }
+        state.focusedQuestionKey = key;
+        updateFocusClasses();
+      }, 80);
+    }
+    function cssEscape(s) { return (window.CSS && CSS.escape) ? CSS.escape(s) : String(s).replace(/"/g, '\\"'); }
+    function updateFocusClasses() {
+      document.querySelectorAll('.q-unit.q-focused').forEach(el => { el.classList.remove('q-focused', 'ring-2', 'ring-pine-500/70'); });
+      const hint = byId('focusHint');
+      if (state.activeTab === 'overview' || state.activeTab === 'mock' || !state.focusedQuestionKey) {
+        if (hint) hint.classList.add('hidden');
+        return;
+      }
+      const el = document.querySelector('.q-unit[data-key="' + cssEscape(state.focusedQuestionKey) + '"]');
+      if (el) el.classList.add('q-focused', 'ring-2', 'ring-pine-500/70');
+      if (hint) {
+        const isMcqUnit = state.focusedQuestionKey.split('_').length === 2;
+        byId('focusHintText').textContent = isMcqUnit ? 'Câu này: A–D để chọn đáp án' : 'Ý này: Đ / S để trả lời, M đánh dấu';
+        hint.classList.remove('hidden');
+      }
+    }
+    function computeFocusedCard() {
+      const cards = Array.prototype.slice.call(document.querySelectorAll('.q-unit'));
+      if (!cards.length) return;
+      const line = window.innerHeight * 0.32;
+      let best = null, bestDist = Infinity;
+      for (let i = 0; i < cards.length; i++) {
+        const r = cards[i].getBoundingClientRect();
+        if (r.bottom < 90 || r.top > window.innerHeight) continue;
+        const d = Math.abs(r.top - line);
+        if (d < bestDist) { bestDist = d; best = cards[i]; }
+      }
+      if (best && best.dataset.key && best.dataset.key !== state.focusedQuestionKey) {
+        state.focusedQuestionKey = best.dataset.key;
+        updateFocusClasses();
+      }
+    }
+    function moveFocus(dir) {
+      const units = Array.prototype.slice.call(document.querySelectorAll('.q-unit')).filter(u => !u.classList.contains('hidden') && u.closest('.q-card:not(.hidden)'));
+      if (!units.length) return;
+      let idx = -1;
+      for (let i = 0; i < units.length; i++) if (units[i].dataset.key === state.focusedQuestionKey) { idx = i; break; }
+      if (idx === -1) idx = 0;
+      const next = units[Math.min(units.length - 1, Math.max(0, idx + dir))];
+      state.focusedQuestionKey = next.dataset.key;
+      next.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+      updateFocusClasses();
+    }
+    function nextTopic(dir) {
+      const tabs = TOPICS_DATA.map(t => t.id);
+      let i = tabs.indexOf(state.activeTab);
+      if (i === -1) i = 0;
+      state.activeTab = tabs[(i + dir + tabs.length) % tabs.length];
+      saveState();
+      SoundEngine.tab();
+      render();
+    }
+    function submitPart() {
+      const topic = getTopic(state.activeTab);
+      const part = state.subTab;
+      const isMcq = part === 'mcq';
+      const total = isMcq ? topic.mcq.length : topic.tf.reduce((n, p) => n + p.items.length, 0);
+      const answered = isMcq
+        ? topic.mcq.filter(q => state.mcqAnswers[mcqKey(topic.id, q.id)] !== undefined).length
+        : topic.tf.reduce((n, p) => n + p.items.filter(it => state.tfAnswers[tfKey(topic.id, p.id, it.key)] !== undefined).length, 0);
+      if (state.mode === 'exam' && answered < total) {
+        openConfirm('Nộp bài khi chưa làm hết?', 'Bạn còn ' + (total - answered) + ' câu chưa trả lời. Nộp bài sẽ chấm điểm với số câu đã làm.', () => doSubmitPart(topic, part, isMcq), 'Nộp bài');
+        return;
+      }
+      doSubmitPart(topic, part, isMcq);
+    }
+    function doSubmitPart(topic, part, isMcq) {
+      state.submittedParts[topic.id + '_' + part] = true;
+      saveState();
+      const s = getTopicStats(topic);
+      const pct = isMcq ? s.mcqPct : s.tfPct;
+      const text = isMcq ? s.mcqCorrect + '/' + s.mcqTotal + ' câu' : s.tfCorrect + '/' + s.tfTotal + ' ý';
+      render();
+      SoundEngine.submit();
+      showToast('Kết quả ' + topic.shortTitle + ' · ' + (isMcq ? 'Trắc nghiệm' : 'Đúng/Sai') + ': <strong class="font-mono">' + text + ' (' + pct + '%)</strong>', pct >= 80 ? 'success' : 'info', pct >= 80 ? 'trophy' : 'info');
+      if (pct >= 80) { triggerConfetti(); SoundEngine.complete(); }
+    }
+    function resetPart() {
+      const topic = getTopic(state.activeTab);
+      const isMcq = state.subTab === 'mcq';
+      openConfirm('Làm lại phần này?', 'Toàn bộ đáp án của phần ' + (isMcq ? 'Trắc nghiệm' : 'Đúng / Sai') + ' trong ' + topic.shortTitle + ' sẽ bị xóa.', () => {
+        if (isMcq) {
+          Object.keys(state.mcqAnswers).forEach(k => { if (k.indexOf(topic.id + '_') === 0 && k.split('_').length === 2) delete state.mcqAnswers[k]; });
+        } else {
+          Object.keys(state.tfAnswers).forEach(k => { if (k.indexOf(topic.id + '_') === 0 && k.split('_').length === 3) delete state.tfAnswers[k]; });
+        }
+        delete state.submittedParts[topic.id + '_' + state.subTab];
+        state.filterMode = 'all';
+        state.searchQuery = '';
+        saveState();
+        SoundEngine.reset();
+        render();
+        showToast('Đã làm mới phần ' + (isMcq ? 'Trắc nghiệm' : 'Đúng / Sai') + ' của ' + topic.shortTitle + '.', 'info', 'reset');
+      }, 'Làm lại');
+    }
+    function exportJson() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const d = new Date();
+      a.href = url;
+      a.download = 'tien-do-gdkt-pl-12d1-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      SoundEngine.tap();
+      showToast('Đã xuất file tiến độ JSON — lưu lại để khôi phục trên máy khác.', 'success', 'download');
+    }
+    function importJson(input) {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          if (!parsed || typeof parsed !== 'object' || (parsed.mcqAnswers === undefined && parsed.tfAnswers === undefined && parsed.v === undefined)) throw new Error('bad');
+          state = normalizeState(parsed);
+          saveState();
+          render();
+          SoundEngine.submit();
+          showToast('Đã khôi phục tiến độ học tập từ file JSON.', 'success', 'upload');
+        } catch (e) {
+          showToast('File JSON không đúng định dạng tiến độ của ứng dụng.', 'error');
+        }
+      };
+      reader.readAsText(file);
+      input.value = '';
+    }
+
+    // =========================================================================
+    // 10. SỰ KIỆN TOÀN CỤC (ủy quyền — không cần gắn lại sau mỗi lần vẽ)
+    // =========================================================================
+    document.addEventListener('click', (e) => {
+      const pop = byId('volumePop');
+      if (pop && !pop.classList.contains('hidden')) {
+        const inside = e.target.closest('#volumePop') || e.target.closest('#soundToggleBtn');
+        if (!inside) pop.classList.add('hidden');
+      }
+      const btn = e.target.closest('[data-action]');
+      if (!btn) return;
+      const a = btn.dataset.action;
+      switch (a) {
+        case 'set-mode': {
+          if (state.mode === btn.dataset.mode) return;
+          state.mode = btn.dataset.mode;
+          if (state.mode === 'exam') {
+            state.examElapsedSec = 0;
+            showToast('Đã bật chế độ thi: đáp án sẽ ẩn đến khi bạn nộp bài.', 'info', 'hourglass');
+          } else {
+            showToast('Đã bật chế độ xem đáp án ngay sau khi chọn.', 'info', 'badge');
+          }
+          saveState(); renderHeaderControls(); updateTimerPill(); SoundEngine.tap();
+          break;
+        }
+        case 'set-tab': {
+          if (state.activeTab === btn.dataset.tab) return;
+          state.activeTab = btn.dataset.tab;
+          state.filterMode = 'all';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'jump-topic': {
+          state.activeTab = btn.dataset.topic;
+          state.subTab = btn.dataset.sub || 'mcq';
+          state.filterMode = 'all';
+          state.searchQuery = '';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'set-subtab': {
+          state.subTab = btn.dataset.sub;
+          state.filterMode = 'all';
+          state.searchQuery = '';
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'set-filter': {
+          state.filterMode = btn.dataset.filter;
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'clear-search': {
+          const inp = byId('searchInput');
+          if (inp) inp.value = '';
+          applySearch('');
+          saveState(); SoundEngine.tap();
+          break;
+        }
+        case 'toggle-mobile-nav': {
+          state.showMobileNav = !state.showMobileNav;
+          saveState(); SoundEngine.tap(); render();
+          break;
+        }
+        case 'toggle-theme': state.darkMode = !state.darkMode; saveState(); applyTheme(); SoundEngine.tap(); break;
+        case 'toggle-sound': {
+          state.soundEnabled = !state.soundEnabled;
+          saveState(); renderHeaderControls();
+          if (state.soundEnabled) { SoundEngine.unlock(); SoundEngine.tap(); }
+          break;
+        }
+        case 'toggle-volume-ui': {
+          pop.classList.toggle('hidden');
+          SoundEngine.tap();
+          break;
+        }
+        case 'test-sound': {
+          if (!state.soundEnabled) { state.soundEnabled = true; saveState(); renderHeaderControls(); }
+          SoundEngine.unlock();
+          SoundEngine.correct(3);
+          break;
+        }
+        case 'toggle-focus': {
+          state.focusMode = !state.focusMode;
+          saveState(); renderHeaderControls(); SoundEngine.tap();
+          break;
+        }
+        case 'toggle-help': toggleHelp(); break;
+        case 'hide-toast': hideToast(); break;
+        case 'confirm-ok': { const fn = pendingConfirm; closeConfirm(); if (fn) fn(); break; }
+        case 'confirm-cancel': closeConfirm(); break;
+        case 'mcq-answer': answerMcq(btn.dataset.key, Number(btn.dataset.idx)); break;
+        case 'tf-answer': answerTf(btn.dataset.key, btn.dataset.val === 'true'); break;
+        case 'toggle-flag': toggleFlag(btn.dataset.key); break;
+        case 'nav-jump': {
+          const el = byId(btn.dataset.target);
+          if (el) {
+            el.scrollIntoView({ behavior: REDUCED_MOTION ? 'auto' : 'smooth', block: 'center' });
+            const unit = el.classList.contains('q-unit') ? el : el.querySelector('.q-unit');
+            if (unit && unit.dataset.key) { state.focusedQuestionKey = unit.dataset.key; updateFocusClasses(); }
+            el.classList.add('flash-card');
+            setTimeout(() => el.classList.remove('flash-card'), 1400);
+          }
+          SoundEngine.tap();
+          break;
+        }
+        case 'jump-question': jumpToQuestion(btn.dataset.key); break;
+        case 'shuffle': {
+          const topic = getTopic(state.activeTab);
+          state.mcqOrder[topic.id] = shuffleArr(topic.mcq.map(q => q.id)).slice();
+          saveState(); SoundEngine.shuffle(); render();
+          showToast('Đã xáo trộn thứ tự ' + topic.mcq.length + ' câu trắc nghiệm.', 'info', 'shuffle');
+          break;
+        }
+        case 'submit-part': submitPart(); break;
+        case 'reset-part': resetPart(); break;
+        case 'quick-start': {
+          state.activeTab = 'cd3'; state.subTab = 'mcq'; state.filterMode = 'all';
+          saveState(); SoundEngine.tab(); render();
+          break;
+        }
+        case 'go-mock': { state.activeTab = 'mock'; saveState(); SoundEngine.tab(); render(); break; }
+        case 'review-wrong': {
+          const found = TOPICS_DATA.find(t => t.mcq.some(q => { const v = state.mcqAnswers[mcqKey(t.id, q.id)]; return v !== undefined && v !== q.ans; }))
+            || TOPICS_DATA.find(t => t.tf.some(p => p.items.some(it => { const v = state.tfAnswers[tfKey(t.id, p.id, it.key)]; return v !== undefined && v !== it.ans; })));
+          if (found) {
+            const hasMcqWrong = found.mcq.some(q => { const v = state.mcqAnswers[mcqKey(found.id, q.id)]; return v !== undefined && v !== q.ans; });
+            state.activeTab = found.id;
+            state.subTab = hasMcqWrong ? 'mcq' : 'tf';
+            state.filterMode = 'wrong';
+            saveState(); SoundEngine.tab(); render();
+          } else showToast('Chưa có câu nào sai để ôn lại — quá đỉnh!', 'success', 'trophy');
+          break;
+        }
+        case 'export-json': exportJson(); break;
+        case 'reset-all': {
+          openConfirm('Đặt lại toàn bộ tiến độ?', 'Mọi đáp án, điểm số, đánh dấu và lịch sử thi thử sẽ bị xóa vĩnh viễn trên trình duyệt này.', () => {
+            const keep = { darkMode: state.darkMode, soundEnabled: state.soundEnabled, volume: state.volume };
+            state = defaultState();
+            Object.assign(state, keep);
+            saveState(); SoundEngine.reset(); render();
+            showToast('Đã đặt lại toàn bộ tiến độ. Bắt đầu lại từ đầu nhé!', 'info', 'reset');
+          }, 'Đặt lại');
+          break;
+        }
+        case 'mock-count': mockCfg.count = Number(btn.dataset.val); SoundEngine.tap(); render(); break;
+        case 'mock-dur': mockCfg.minutes = Number(btn.dataset.val); SoundEngine.tap(); render(); break;
+        case 'mock-topic': {
+          const tid = btn.dataset.topic;
+          mockCfg.topics[tid] = !mockCfg.topics[tid];
+          SoundEngine.tap(); render();
+          break;
+        }
+        case 'mock-start': mockStart(); break;
+        case 'mock-answer': if (state.mock) mockAnswer(state.mock.cursor, Number(btn.dataset.idx)); break;
+        case 'mock-goto': mockGoto(Number(btn.dataset.idx)); break;
+        case 'mock-submit': {
+          const m = state.mock;
+          const unanswered = m ? m.items.length - Object.keys(m.answers).length : 0;
+          if (m && unanswered > 0) {
+            openConfirm('Nộp bài?', 'Bạn còn ' + unanswered + ' câu chưa trả lời. Chắc chắn nộp bài chứ?', () => mockSubmit('manual'), 'Nộp bài');
+          } else mockSubmit('manual');
+          break;
+        }
+        case 'mock-again': { state.mock = null; saveState(); mockStart(); break; }
+        case 'mock-home': { state.mock = null; saveState(); state.activeTab = 'overview'; SoundEngine.tab(); render(); break; }
+        case 'mock-exit': mockExit(); break;
+      }
+    });
+
+    document.addEventListener('input', (e) => {
+      if (!e.target) return;
+      if (e.target.id === 'searchInput') applySearch(e.target.value);
+      else if (e.target.id === 'volumeRange') {
+        state.volume = Number(e.target.value) / 100;
+        SoundEngine.applyVolume();
+        const vl = byId('volLabel');
+        if (vl) vl.textContent = e.target.value + '%';
+        saveState();
+      }
+    });
+    document.addEventListener('change', (e) => {
+      if (e.target && e.target.id === 'importJsonInput') importJson(e.target);
+    });
+
+    // Phím tắt
+    document.addEventListener('keydown', (e) => {
+      if (document.querySelector('dialog[open]')) return;
+      const tag = document.activeElement ? document.activeElement.tagName : '';
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      const k = (e.key || '').toLowerCase();
+      if (k === 'h' || e.key === '?') { toggleHelp(); e.preventDefault(); return; }
+      const m = state.mock;
+      if (state.activeTab === 'mock' && m && !m.submitted) {
+        const map = { '1': 0, a: 0, '2': 1, b: 1, '3': 2, c: 2, '4': 3, d: 3 };
+        if (k in map) { mockAnswer(m.cursor, map[k]); e.preventDefault(); return; }
+        if (e.key === 'ArrowRight') { mockGoto(m.cursor + 1); e.preventDefault(); return; }
+        if (e.key === 'ArrowLeft') { mockGoto(m.cursor - 1); e.preventDefault(); return; }
+        return;
+      }
+      if (state.activeTab === 'overview') return;
+      const key = state.focusedQuestionKey;
+      if (key && key.split('_').length === 2) {
+        const map = { '1': 0, a: 0, '2': 1, b: 1, '3': 2, c: 2, '4': 3, d: 3 };
+        if (k in map) { answerMcq(key, map[k]); e.preventDefault(); return; }
+      } else if (key) {
+        if (k === 't' || k === 'đ') { answerTf(key, true); e.preventDefault(); return; }
+        if (k === 's' || k === 'f') { answerTf(key, false); e.preventDefault(); return; }
+      }
+      if (k === 'm' && key) { toggleFlag(key); e.preventDefault(); return; }
+      if (e.shiftKey && e.key === 'ArrowRight') { nextTopic(1); e.preventDefault(); return; }
+      if (e.shiftKey && e.key === 'ArrowLeft') { nextTopic(-1); e.preventDefault(); return; }
+      if (e.key === 'ArrowRight') { moveFocus(1); e.preventDefault(); return; }
+      if (e.key === 'ArrowLeft') { moveFocus(-1); e.preventDefault(); return; }
+    });
+
+    // Mở khóa AudioContext từ lần chạm/phím đầu tiên — trình duyệt yêu cầu tương tác của người dùng
+    ['pointerdown', 'keydown', 'touchstart'].forEach(evt => {
+      document.addEventListener(evt, () => SoundEngine.unlock(), { passive: true });
+    });
+
+    // Theo dõi câu đang xem (khi cuộn)
+    let scrollTicking = false;
+    window.addEventListener('scroll', () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        scrollTicking = false;
+        if (state.activeTab !== 'overview' && state.activeTab !== 'mock') computeFocusedCard();
+      });
+    }, { passive: true });
+
+    // Đồng hồ: chế độ thi (đếm lên) + thi thử (đếm ngược, tự nộp khi hết giờ)
+    let timerDirty = false;
+    function updateMockTimerDom() {
+      const m = state.mock;
+      const el = byId('mockTimer');
+      if (!el || !m) return;
+      el.innerHTML = m.durationSec ? ic('hourglass', 'w-3.5 h-3.5') + ' ' + formatTime(m.remaining) : ic('timer', 'w-3.5 h-3.5') + ' ' + formatTime(m.elapsed);
+      if (m.durationSec && m.remaining <= 60) el.className = 'chip font-mono text-sm !px-3 !py-1.5 bg-clay-100 dark:bg-clay-800/40 text-clay-700 dark:text-clay-200';
+    }
+    setInterval(() => {
+      if (state.mode === 'exam' && state.activeTab !== 'mock') {
+        state.examElapsedSec++;
+        updateTimerPill();
+        timerDirty = true;
+      }
+      const m = state.mock;
+      if (m && !m.submitted) {
+        if (m.durationSec > 0) {
+          m.remaining = Math.max(0, m.remaining - 1);
+          if (m.remaining <= 10 && m.remaining > 0) SoundEngine.tick();
+          if (m.remaining === 0) {
+            SoundEngine.timeUp();
+            mockSubmit('time');
+            showToast('Hết giờ làm bài — hệ thống đã tự động nộp bài.', 'warn', 'hourglass');
+          } else {
+            updateMockTimerDom();
+            timerDirty = true;
+          }
+        } else {
+          m.elapsed++;
+          updateMockTimerDom();
+          timerDirty = true;
+        }
+      }
+      if (timerDirty && Date.now() - lastAutoSave > 4000) {
+        saveState();
+        lastAutoSave = Date.now();
+        timerDirty = false;
+      }
+    }, 1000);
+
+    // =========================================================================
+    // 11. KHỞI ĐỘNG
+    // =========================================================================
+    (function init() {
+      document.querySelectorAll('[data-icon]').forEach(el => {
+        el.innerHTML = ic(el.dataset.icon, el.dataset.iconCls || 'w-4 h-4');
+      });
+      // Chuyển người dùng bản cũ sang giao diện tối đúng một lần (lựa chọn sau đó được tôn trọng)
+      if (!state.themeV2) {
+        state.themeV2 = true;
+        state.darkMode = true;
+        saveState();
+      }
+      applyTheme();
+      render();
+      if (!state.onboarded) {
+        state.onboarded = true;
+        saveState();
+        setTimeout(() => showToast('Chào mừng đến với bộ đề của Công Nghệ — lớp 12D1! Tiến độ được lưu tự động trên máy.', 'info', 'bookOpen'), 700);
+      }
+    })();
+  </script>
+</body>
+</html>
